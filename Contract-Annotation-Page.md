@@ -9,7 +9,7 @@ It provide the annotations according to page.
 |Property|Description   |
 |---|---|
 |id   |A 34 character string that uniquely identifies this Contract.   |
-|page_no|A 34 character string that uniquely identifies this contract Annotaion Page.|
+|page_no|A 34 character string that uniquely identifies this contract Annotation Page.|
 
 **HTTP GET**
 
