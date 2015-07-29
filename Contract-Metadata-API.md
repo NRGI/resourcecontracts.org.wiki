@@ -12,7 +12,9 @@ It provides the metadata of contract .
 |id   |A 34 character string that uniquely identifies this Metadata.   |
 
 **HTTP GET**
+
 Request
+
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/metadata`
 
 Response
