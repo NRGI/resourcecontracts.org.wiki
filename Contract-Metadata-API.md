@@ -12,10 +12,13 @@ It provides the metadata of contract .
 |id   |A 34 character string that uniquely identifies this Metadata.   |
 
 **HTTP GET**
-
+Request
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/metadata`
 
-`{`
+Response
+
+
+```{`
 `contract_id: "32",`
 `metadata: {`
 `contract_name: "Mongolia Contract - Updated",`
@@ -80,4 +83,4 @@ It provides the metadata of contract .
 `created_user_email: "admin@nrgi.app",`
 `created_at: "2015-07-24T03:35:40",`
 `updated_at: "2015-07-24T03:42:09"`
-`}`
+`}```
