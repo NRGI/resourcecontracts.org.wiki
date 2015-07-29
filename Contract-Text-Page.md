@@ -15,7 +15,7 @@ It provide the text of contract according to page.
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/metadata`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/text/1/page`
 
 Response
 
