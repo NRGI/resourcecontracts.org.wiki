@@ -18,7 +18,7 @@ Request
 Response
 
 
-```{`
+`{`
 `contract_id: "32",`
 `metadata: {`
 `contract_name: "Mongolia Contract - Updated",`
@@ -83,4 +83,4 @@ Response
 `created_user_email: "admin@nrgi.app",`
 `created_at: "2015-07-24T03:35:40",`
 `updated_at: "2015-07-24T03:42:09"`
-`}```
+`}`
