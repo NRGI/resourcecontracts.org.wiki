@@ -17,8 +17,7 @@ Request
 
 Response
 
-```
-[
+```[
 {
 quote: "Rio Tinto International Holdings Limited",
 text: "Company",
