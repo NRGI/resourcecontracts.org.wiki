@@ -1,8 +1,8 @@
-###Contract Metadata API###
 
 It provides the metadata of contract .
 
 **Resource URI**
+
 `/contracts/{id}/metadata`
 
 **Resource Properties**
