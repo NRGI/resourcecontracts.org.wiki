@@ -17,74 +17,79 @@ Request
 
 Response
 
-```[
-{
-quote: "Rio Tinto International Holdings Limited",
-text: "Company",
-tag: [
-"Local-Company-Name",
-"holdings",
-"limited"
-],
-page_no: 2,
-ranges: {
-endOffset: 41,
-start: "/div[1]/div[2]/div[1]/div[14]",
-end: "/div[1]/div[2]/div[1]/div[14]",
-startOffset: 1
-}
-},
-{
-quote: "MONGOLIA",
-text: "country",
-tag: [ ],
-page_no: 1,
-ranges: {
-start: "/div[1]/div[2]/div[1]/div[4]",
-startOffset: 19,
-end: "/div[1]/div[2]/div[1]/div[4]",
-endOffset: 27
-}
-},
-{
-quote: "October 2009",
-text: "",
-tag: [
-"2009",
-"date"
-],
-page_no: 2,
-ranges: {
-endOffset: 65,
-start: "/div[1]/div[2]/div[1]/div[15]",
-end: "/div[1]/div[2]/div[1]/div[15]",
-startOffset: 53
-}
-},
-{
-quote: "respectively",
-text: "xxxx",
-tag: [ ],
-page_no: 2,
-ranges: {
-start: "/div[1]/div[2]/div[1]/div[4]",
-startOffset: 20,
-end: "/div[1]/div[2]/div[1]/div[4]",
-endOffset: 32
-}
-},
-{
-quote: "INTERNATIONAL",
-text: "International",
-tag: [
-"Local-Company-Name"
-],
-page_no: 1,
-ranges: {
-endOffset: 24,
-start: "/div[1]/div[2]/div[1]/div[10]",
-end: "/div[1]/div[2]/div[1]/div[10]",
-startOffset: 11
-}
-}
+```
+[  
+   {  
+      quote:"Rio Tinto International Holdings Limited",
+      text:"Company",
+      tag:[  
+         "Local-Company-Name",
+         "holdings",
+         "limited"
+      ],
+      page_no:2,
+      ranges:{  
+         endOffset:41,
+         start:"/div[1]/div[2]/div[1]/div[14]",
+         end:"/div[1]/div[2]/div[1]/div[14]",
+         startOffset:1
+      }
+   },
+   {  
+      quote:"MONGOLIA",
+      text:"country",
+      tag:[  
+
+      ],
+      page_no:1,
+      ranges:{  
+         start:"/div[1]/div[2]/div[1]/div[4]",
+         startOffset:19,
+         end:"/div[1]/div[2]/div[1]/div[4]",
+         endOffset:27
+      }
+   },
+   {  
+      quote:"October 2009",
+      text:"",
+      tag:[  
+         "2009",
+         "date"
+      ],
+      page_no:2,
+      ranges:{  
+         endOffset:65,
+         start:"/div[1]/div[2]/div[1]/div[15]",
+         end:"/div[1]/div[2]/div[1]/div[15]",
+         startOffset:53
+      }
+   },
+   {  
+      quote:"respectively",
+      text:"xxxx",
+      tag:[  
+
+      ],
+      page_no:2,
+      ranges:{  
+         start:"/div[1]/div[2]/div[1]/div[4]",
+         startOffset:20,
+         end:"/div[1]/div[2]/div[1]/div[4]",
+         endOffset:32
+      }
+   },
+   {  
+      quote:"INTERNATIONAL",
+      text:"International",
+      tag:[  
+         "Local-Company-Name"
+      ],
+      page_no:1,
+      ranges:{  
+         endOffset:24,
+         start:"/div[1]/div[2]/div[1]/div[10]",
+         end:"/div[1]/div[2]/div[1]/div[10]",
+         startOffset:11
+      }
+   }
 ]
