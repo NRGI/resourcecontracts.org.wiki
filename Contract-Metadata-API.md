@@ -3,7 +3,7 @@
 It provides the metadata of contract .
 
 **Resource URI**
-    /contracts/{id}/metadata
+`/contracts/{id}/metadata`
 
 **Resource Properties**
 
