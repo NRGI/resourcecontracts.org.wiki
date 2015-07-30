@@ -1,5 +1,5 @@
 
-It provides the metadata of contract .
+It gives the metadata of contract like contract title, year of signature, country and so on.
 
 **Resource URI**
 
@@ -19,6 +19,7 @@ Request
 
 Response
 
+HTTP Status Code: 200
 ```
 {  
    contract_id:"32",
@@ -77,9 +78,9 @@ Response
       file_size:69132,
       amla_url:"",
       file_url:"https://rc-demo.s3-us-west-2.amazonaws.com/0f45a8b794e63a6fae66b9a35906df47cda4df85.pdf"
+   total_pages:"2",
    },
    updated_user_name:"admin",
-   total_pages:"2",
    updated_user_email:"admin@nrgi.app",
    created_user_name:"admin",
    created_user_email:"admin@nrgi.app",
