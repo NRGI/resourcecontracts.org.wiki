@@ -1,3 +1,3 @@
 ``Welcome to the resourcecontracts.org wiki!
 
-[[API]]
+[[Resource Contracts API | API]]
