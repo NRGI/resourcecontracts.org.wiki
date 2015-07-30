@@ -11,6 +11,30 @@ It provide the text of contract according to page.
 |id   |A 34 character string that uniquely identifies this Contract.   |
 |page_no|A 34 character string that uniquely identifies this contract Text Page.|
 
+**Response Attribute**
+
+```
+{  
+   "metadata":{  
+      "contract_name": String,
+      "country":{  
+         "code": String,
+         "name": String
+      },
+      "resource": Array,
+      "signature_date": String,
+      "category": Array,
+      "file_size": Integer,
+      "file_url": String,
+      "signature_year": String
+   },
+   "page_no": Integer,
+   "contract_id": Integer,
+   "text": String,
+   "pdf_url": String
+}
+```
+
 **HTTP GET**
 
 Request
