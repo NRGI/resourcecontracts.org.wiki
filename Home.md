@@ -2,4 +2,4 @@
 
 [[Resource Contracts API | API]]
 
-[[xxx]]
+
