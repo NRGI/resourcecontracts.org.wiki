@@ -9,6 +9,25 @@ It provide all the annotations of contract text.
 |---|---|
 |id   |A 34 character string that uniquely identifies this Annotations.   |
 
+Response Attribute
+
+```
+[  
+   {  
+      quote: String,
+      text: String,
+      tag: Array,
+      page_no: Integer,
+      ranges:{  
+         endOffset: Integer,
+         start: String,
+         end: String,
+         startOffset:Integer
+      }
+   },
+]
+```
+
 **HTTP GET**
 
 Request
