@@ -1,4 +1,4 @@
-Table: *contract*
+Table: *contracts*
 
 Field Name | Data Type | Remarks
 --------------- | -------------- | -------------
