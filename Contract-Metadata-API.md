@@ -9,7 +9,7 @@ It provides the metadata of contract .
 
 |Property|Description   |
 |---|---|
-|id   |A 34 character string that uniquely identifies this Metadata.   |
+|id   |An integer that uniquely identifies the contract.   |
 
 **HTTP GET**
 
