@@ -59,6 +59,9 @@ Request
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/page/1/annotations`
 
 Response
+
+HTTP Status Code 200
+
 ```
 {  
    metadata:{  
