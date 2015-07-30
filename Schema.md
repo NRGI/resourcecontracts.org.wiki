@@ -1,4 +1,4 @@
-##We are using Postgresql and database structure have following tables.
+We are using Postgresql and database structure have following tables.
 
 ###Tables
 
