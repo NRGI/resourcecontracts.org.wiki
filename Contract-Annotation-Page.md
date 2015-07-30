@@ -11,6 +11,47 @@ It provide the annotations according to page.
 |id   |A 34 character string that uniquely identifies this Contract.   |
 |page_no|A 34 character string that uniquely identifies this contract Annotation Page.|
 
+Response Attribute
+
+```
+{  
+   metadata:{  
+      contract_name: String,
+      country:{  
+         code: String,
+         name: String
+      },
+      resource: Array ,
+      signature_date: String,
+      category: Array,
+      file_size: Integer,
+      file_url: String,
+      signature_year: String
+   },
+   rows:[  
+      {  
+         ranges:[  
+            {  
+               start: String,
+               startOffset: Integer,
+               end: String,
+               endOffset: Integer
+            }
+         ],
+         quote: String,
+         text: String,
+         tags: Array,
+         category: Integer,
+         contract_id: Integer,
+         page_no: Integer,
+         id: Integer
+      },
+      
+   ],
+   total:Integer
+}
+```
+
 **HTTP GET**
 
 Request
