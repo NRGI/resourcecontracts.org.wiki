@@ -2,7 +2,7 @@ Table: *contract*
 
 Field Name | Data Type | Remarks
 --------------- | -------------- | -------------
-id | INT | 
+id | INT | Unique auto incremental value
 metadata | JSON | 
 file | TEXT |  Pdf File Name
 filehash | VARCHAR (100) | MD5 hash of pdf file
