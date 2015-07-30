@@ -43,6 +43,8 @@ Request
 
 Response
 
+HTTP Status Code 200
+
 ```
 {  
    "metadata":{  
