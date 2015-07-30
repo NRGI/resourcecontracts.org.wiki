@@ -6,8 +6,8 @@ id | INT | Unique auto incremental value
 metadata | JSON | 
 file | TEXT |  Pdf File Name
 filehash | VARCHAR (100) | MD5 hash of pdf file
-created_datetime | DATETIME | Created date time of the contract
-last_updated_datetime | DATETIME | last updated date time of the contract
+created_datetime | TIMESTAMP | Created date time of the contract
+last_updated_datetime | TIMESTAMP | last updated date time of the contract
 user_id | INT |  ID of user who created the contract
 updated_by | INT |  ID of user who last updated the contract
 pdf_structure | ENUM | Pdf structure type  options draft|completed|published|rejected
