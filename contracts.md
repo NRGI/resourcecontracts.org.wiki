@@ -16,3 +16,60 @@ metadata_status |ENUM | Metadata update status [options draft, completed, publis
 text_status |ENUM | Pdf text update status [options draft, completed, published, rejected]
 pdf_process_status |ENUM | Pdf Processing status [options 0=pipeline, 1=processing, 2=completed, 3=failed]
 mturk_status |ENUM | Mechanical Turk processing status [options null=mturk not required 1=sent to mturk, 2=mturk completed
+
+
+
+{
+    "contract_name": string | name of the contract,
+    "contract_identifier": string | identifier of the contract,
+    "language": string | language code,
+    "country": {
+        "code": string | country code,
+        "name": string | country name
+    },
+    "resource": array | resource type,
+    "government_entity": string | Government Entity,
+    "government_identifier": string | Government Identifier,
+    "type_of_contract": string | type of contract,
+    "signature_date": date | yyy-mm-dd,
+    "document_type": string Document Type,
+    "translation_from_original": Int | Translation form original [options 1 = yes or 0 = no],
+    "translation_parent": string | Transalation parent,
+    "company": object | Company,
+    "project_title": string | Project Title,
+    "project_identifier": sring | Project Identifier,
+    "concession": object | Concession/License,
+    "source_url": string | Source URL,
+    "disclosure_mode": string | Disclosure mode,
+    "date_retrieval": date | yyy-mm-dd,
+    "category": array |  Category,
+    "signature_year": year | Signature year,
+    "file_size": int | pdf file size in byte
+}
+
+
+Company object
+
+{
+        "0": {
+            "name": string | company name,
+            "participation_share": int | Participation share,
+            "jurisdiction_of_incorporation": int | Country code | Jurisdiction of incorporation,
+            "registration_agency": string | Registration Agency",
+            "company_founding_date":  date | yyy-mm-dd,
+            "company_address": string | Company Address,
+            "company_number": string | Company Number,
+            "parent_company": string | Corporate Grouping,
+            "open_corporate_id": string | Open corporate id",
+            "operator": int | operator
+        }
+}
+
+concession object 
+{
+        "0": {
+            "license_name": string | Concession/License Name,
+            "license_identifier": string | Concession / License Identifier
+        }
+}
+
