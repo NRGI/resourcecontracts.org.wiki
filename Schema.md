@@ -1,9 +1,11 @@
+##We are using Postgresql and database structure have following tables.
+
 ###Tables
 
-contract_annotations
+[[contract_annotations]]
 
-contract_comments
+[[contract_comments]]
 
-contract_pages
+[[contract_pages]]
 
-contracts
+[[contracts]]
