@@ -17,8 +17,8 @@ text_status |ENUM | Pdf text update status [options draft, completed, published,
 pdf_process_status |ENUM | Pdf Processing status [options 0=pipeline, 1=processing, 2=completed, 3=failed]
 mturk_status |ENUM | Mechanical Turk processing status [options null=mturk not required 1=sent to mturk, 2=mturk completed
 
-
-
+JSON: Metadata
+```
 {
     "contract_name": string | name of the contract,
     "contract_identifier": string | identifier of the contract,
@@ -46,10 +46,10 @@ mturk_status |ENUM | Mechanical Turk processing status [options null=mturk not r
     "signature_year": year | Signature year,
     "file_size": int | pdf file size in byte
 }
+```
 
-
-Company object
-
+JSON: Company:
+```
 {
         "0": {
             "name": string | company name,
@@ -64,12 +64,13 @@ Company object
             "operator": int | operator
         }
 }
-
-concession object 
+```
+JSON: concession: 
+```
 {
         "0": {
             "license_name": string | Concession/License Name,
             "license_identifier": string | Concession / License Identifier
         }
 }
-
+```
