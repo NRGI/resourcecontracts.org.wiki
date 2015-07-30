@@ -2,6 +2,8 @@
 
 ResourceContracts APIs are based on HTTP methods, which make it easy to write applications. These are only GET APIs which retrieves only published contracts information. 
 
+[[Get All Contracts | All Contracts]]
+
 [[Get Contract Metadata | Contract Metadata API]]
 
 [[Get Contract Annotations | Contract Annotation Pull API]]
