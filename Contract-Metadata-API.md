@@ -87,3 +87,67 @@ HTTP Status Code: 200
    created_at:"2015-07-24T03:35:40",
    updated_at:"2015-07-24T03:42:09"
 }
+
+**Response Attribute**
+
+{  
+   contract_id: String,
+   metadata:{  
+      contract_name: String,
+      contract_identifier:String,
+      language:String,
+      country:{  
+         code:String,
+         name:String
+      },
+      resource: Array,
+      government_entity:String,
+      government_identifier:String,
+      type_of_contract: String,
+      signature_date: String,
+      document_type: String,
+      translation_from_original:String,
+      translation_parent:String,
+      participation_share: String,
+      company:[  
+         {  
+            name:String0,
+            jurisdiction_of_incorporation: String,
+            registration_agency: String,
+            company_founding_date:String,
+            company_address: String,
+            company_number: String,
+            parent_company: String,
+            open_corporate_id: String
+         },
+         {  
+            name: String,
+            registration_agency: String,
+            company_founding_date: String,
+            company_address: String,
+            company_number: String,
+            parent_company: String,
+            open_corporate_id: String
+         }
+      ],
+      license_name: String,
+      license_identifier: String,
+      project_title: String,
+      project_identifier: String,
+      source_url: String,
+      disclosure_mode:String,
+      date_retrieval: String,
+      category: Array,
+      signature_year: String,
+      file_size: Integer,
+      amla_url: String,
+      file_url: String
+      total_pages: String,
+   },
+   updated_user_name: String,
+   updated_user_email: String,
+   created_user_name: String,
+   created_user_email: String,
+   created_at: String,
+   updated_at: String
+}
