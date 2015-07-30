@@ -86,7 +86,8 @@ HTTP Status Code: 200
    created_user_email:"admin@nrgi.app",
    created_at:"2015-07-24T03:35:40",
    updated_at:"2015-07-24T03:42:09"
-}
+} 
+```
 
 **Response Attribute**
 
