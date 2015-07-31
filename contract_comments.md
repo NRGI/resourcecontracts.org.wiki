@@ -2,7 +2,7 @@ Table: *contract_comments*
 
 Field Name | Data Type | Remarks
 --------------- | -------------- | -------------
-id | INT | Unique auto incremental value
+id | INT | Auto increment ID
 contract_id | INT | ID of Contract
 message | TEXT | Comment added by user
 user_id | INT | ID of user
