@@ -2,14 +2,14 @@ Table: *contract_annotations*
 
 Field Name | Data Type | Remarks
 --------------- | -------------- | -------------
-id | INT | Unique auto incremental value
+id | INT | Auto increment ID
 contract_id | INT | ID of contract
 annotation | JSON |
 user_id | INT | ID of user 
 document_page_no | INT | Page Number of pdf
 created_at | TIMESTAMP | Annotation created date
 updated_at | TIMESTAMP | Annotation updated date
-status | ENUM | status of annotation [options - draft, completed, rejected, published] 
+status | ENUM | Status of annotation [options - draft, completed, rejected, published] 
 
 
 JSON : Annotation
