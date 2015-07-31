@@ -2,10 +2,10 @@ Table: *contracts*
 
 Field Name | Data Type | Remarks
 --------------- | -------------- | -------------
-id | INT | Unique auto incremental value
+id | INT | Auto increment ID
 metadata | JSON | 
 file | TEXT |  Pdf File Name
-filehash | VARCHAR (100) | MD5 hash of pdf file
+filehash | VARCHAR | MD5 hash of pdf file
 created_datetime | TIMESTAMP | Created date time of the contract
 last_updated_datetime | TIMESTAMP | last updated date time of the contract
 user_id | INT |  ID of user who created the contract
