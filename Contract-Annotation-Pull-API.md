@@ -7,7 +7,7 @@ It provide all the annotations of contract text.
 
 |Property|Description   |
 |---|---|
-|id   |A 34 character string that uniquely identifies this Annotations.   |
+|id   |A integer that uniquely identifies this Annotations.   |
 
 Response Attribute
 
