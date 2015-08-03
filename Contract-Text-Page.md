@@ -8,8 +8,8 @@ It provide the text of contract according to page.
 
 |Property|Description   |
 |---|---|
-|id   |A 34 character string that uniquely identifies this Contract.   |
-|page_no|A 34 character string that uniquely identifies this contract Text Page.|
+|id   |A integer that uniquely identifies this Contract.   |
+|page_no|A integer uniquely identifies this contract Text Page.|
 
 **Response Attribute**
 
