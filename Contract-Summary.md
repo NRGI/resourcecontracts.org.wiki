@@ -1,4 +1,5 @@
 **What is a contract summary**
+
 A contract summary provides is brief text which has been drafted by researchers contributing to the ResourceContracts site 
 
 **Resource URI**
