@@ -1,2 +1,7 @@
-API
-Schema
+##Welcome to the resourcecontracts.org wiki!
+
+[[Resource Contracts API | API]]
+
+[[Resource Contracts database schema | schema]]
+
+
