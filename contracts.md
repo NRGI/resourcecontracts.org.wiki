@@ -22,55 +22,46 @@ JSON: Metadata
 {
     "contract_name": string,
     "contract_identifier": string,
-    "language": string | Language code,
+    "language": string|Languagecode,
     "country": {
-        "code": string | Country code,
-        "name": string | Country name
+        "code": string|Countrycode,
+        "name": string|Countryname
     },
     "resource": array,
     "government_entity": string,
     "government_identifier": string,
     "type_of_contract": string,
-    "signature_date": date | yyyy-mm-dd,
+    "signature_date": date|yyyy-mm-dd,
     "document_type": string,
-    "translation_from_original": Int [options 1 = yes or 0 = no],
+    "translation_from_original": Int [options 1=yes or 0=no],
     "translation_parent": string,
-    "company": object,
+    "company": [
+                 {
+                    "name": string,
+                    "participation_share": int,
+                    "jurisdiction_of_incorporation": int|Countrycode,
+                    "registration_agency": string,
+                    "company_founding_date": date|yyyy-mm-dd,
+                    "company_address": string,
+                    "company_number": string,
+                    "parent_company": string,
+                    "open_corporate_id": string,
+                    "operator": int
+                 }
+              ],
     "project_title": string,
     "project_identifier": string,
-    "concession": object,
+    "concession": [
+                     {
+                        "license_name": string,
+                        "license_identifier": string
+                     }
+                 ],
     "source_url": string,
     "disclosure_mode": string,
-    "date_retrieval": date | yyyy-mm-dd,
+    "date_retrieval": date|yyyy-mm-dd,
     "category": array,
     "signature_year": year,
     "file_size": int
-}
-```
-
-JSON: Company:
-```
-{
-        "0": {
-            "name": string,
-            "participation_share": int,
-            "jurisdiction_of_incorporation": int | Country code,
-            "registration_agency": string,
-            "company_founding_date":  date | yyyy-mm-dd,
-            "company_address": string,
-            "company_number": string,
-            "parent_company": string,
-            "open_corporate_id": string,
-            "operator": int
-        }
-}
-```
-JSON: concession: 
-```
-{
-        "0": {
-            "license_name": string,
-            "license_identifier": string
-        }
 }
 ```
