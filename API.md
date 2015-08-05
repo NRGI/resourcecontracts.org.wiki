@@ -10,6 +10,7 @@ ResourceContracts APIs are based on HTTP methods, which make it easy to write ap
 
 [[Get Contract Text | Get Contract Text]]
 
-[[Search Contract Pdf Text || Search Contract Pdf Text]]
+[[Search Contract | Search Contract]]
 
-[[Fulltext Search]]
+[[Search Contract Pdf Text | Search Contract Pdf Text]]
+
