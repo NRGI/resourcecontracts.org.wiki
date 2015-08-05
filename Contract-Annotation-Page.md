@@ -1,53 +1,35 @@
-It provide the annotations according to page.
+It gives all the annotations for the given contract, there is a page filter option to filter the annotations for the given page only. 
 
 **Resource URI**
 
-`contracts/{id}/page/{page_no}/annotations`
+`contract/{id}/annotations?page={page_no}`
 
 **Resource Properties**
 
 |Property|Description   |
 |---|---|
-|id   |A 34 character string that uniquely identifies this Contract.   |
-|page_no|A 34 character string that uniquely identifies this contract Annotation Page.|
+|id   |A integer that uniquely identifies this Contract.   |
+|page_no| Optional page number |
 
 Response Attribute
 
 ```
-{  
-   metadata:{  
-      contract_name: String,
-      country:{  
-         code: String,
-         name: String
-      },
-      resource: Array ,
-      signature_date: String,
-      category: Array,
-      file_size: Integer,
-      file_url: String,
-      signature_year: String
-   },
-   rows:[  
-      {  
-         ranges:[  
-            {  
-               start: String,
-               startOffset: Integer,
-               end: String,
-               endOffset: Integer
-            }
-         ],
-         quote: String,
-         text: String,
-         tags: Array,
-         category: Integer,
-         contract_id: Integer,
-         page_no: Integer,
-         id: Integer
-      },
-      
-   ],
+{
+  results: [{  
+      contract_id: Integer,
+      id: Integer
+      quote: String,
+      text: String,
+      tags: Array,
+      category: String,
+      page_no: Integer,
+      ranges: [{  
+         start: String,
+         startOffset: Integer,
+         end: String,
+         endOffset: Integer
+      }]
+   }],
    total:Integer
 }
 ```
@@ -56,7 +38,7 @@ Response Attribute
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/page/1/annotations`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/annotations`
 
 Response
 
@@ -64,63 +46,5 @@ HTTP Status Code 200
 
 ```
 {  
-   metadata:{  
-      contract_name:"Mongolia Contract - Updated",
-      country:{  
-         code:"NP",
-         name:"Nepal"
-      },
-      resource:[  
-         "Base metals",
-         "Cobalt"
-      ],
-      signature_date:"1978-07-20",
-      category:[  
-         "rc"
-      ],
-      file_size:69132,
-      file_url:"https://rc-demo.s3-us-west-2.amazonaws.com/0f45a8b794e63a6fae66b9a35906df47cda4df85.pdf",
-      signature_year:"1978"
-   },
-   rows:[  
-      {  
-         ranges:[  
-            {  
-               start:"/div[1]/div[2]/div[1]/div[4]",
-               startOffset:19,
-               end:"/div[1]/div[2]/div[1]/div[4]",
-               endOffset:27
-            }
-         ],
-         quote:"MONGOLIA",
-         text:"country",
-         tags:[  
-
-         ],
-         category:"Country",
-         contract_id:32,
-         page_no:1,
-         id:30
-      },
-      {  
-         ranges:[  
-            {  
-               endOffset:24,
-               start:"/div[1]/div[2]/div[1]/div[10]",
-               end:"/div[1]/div[2]/div[1]/div[10]",
-               startOffset:11
-            }
-         ],
-         quote:"INTERNATIONAL",
-         text:"International",
-         tags:[  
-            "Local-Company-Name"
-         ],
-         contract_id:32,
-         page_no:1,
-         category:"Legal Enterprise Identifier",
-         id:27
-      }
-   ],
-   total:2
+    Need to update this. 
 }
