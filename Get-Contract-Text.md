@@ -2,7 +2,7 @@ It provide the text of contract according to page.
 
 **Resource URI**
 
-`/contracts/{id}/text?page={page_no}`
+`/contract/{id}/text?page={page_no}`
 
 **Resource Properties**
 
