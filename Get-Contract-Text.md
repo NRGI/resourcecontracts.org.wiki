@@ -1,4 +1,4 @@
-It provide the text of contract according to page.
+It gives the page-wise text of contract pdf. There's an optional page filter, which is used to get the page text of that particular page. In absence of the page filter, it gives all the pages in one call. 
 
 **Resource URI**
 
