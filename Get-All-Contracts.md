@@ -18,7 +18,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
       signature_year: Integer,
       resources: Array,
       language: String,
-      category: String (OLC or RC),
+      category: Array (OLC or RC),
       file_size: Integer
    }],
    per_page: Integer,
@@ -47,7 +47,7 @@ HTTP Status Code 200
       signature_year: 2012,
       resources: ["coal","oil"],
       language: "EN",
-      category: "OLC",
+      category: ["OLC"],
       file_size: 22100
    },
    {  
@@ -58,7 +58,7 @@ HTTP Status Code 200
       signature_year: 2013,
       resources: ["Oil"],
       language: "EN",
-      category: "RC",
+      category: ["RC"],
       file_size: 301092
    }],
    per_page: 10,
