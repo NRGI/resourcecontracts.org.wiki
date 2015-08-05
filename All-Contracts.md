@@ -1,21 +1,30 @@
-It provide all the contract .
+It gives all the contracts in the system with the basic metadata. The purpose is to do the listing of the contracts. It will allow basic optional filters for different subsites like for OLC,RC or for specific country. The filter will be limited to country, year and category (OLC or RC). 
+
+`TODO: Need to implement pagination and filter`
 
 **Resource URI**
 
-`/contracts`
+`/contracts?country={country_code}&year={year}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
 
 **Response Attributes**
 
 ```
-[  
-   {  
+{   
+   results: [{  
       contract_id: String,
       contract_name: String,
+      country: String,
+      country_code: String,
+      signature_year: Integer,
+      resources: Array,
       language: String,
-      file_size: Integer,
-      signature_date: String
-   }
-]
+      category: String (OLC or RC),
+      file_size: Integer
+   }],
+   per_page: Integer,
+   total: Integer,
+   from: Integer
+}
 ```
 
 **HTTP GET**
@@ -29,12 +38,30 @@ Response
 HTTP Status Code 200
 
 ```
-[  
+{   
+   results: [{  
+      contract_id: 12,
+      contract_name: "Contract 1",
+      country: "Liberia",
+      country_code: "LI",
+      signature_year: 2012,
+      resources: ["coal","oil"],
+      language: "EN",
+      category: "OLC",
+      file_size: 22100
+   },
    {  
-      contract_id:"13",
-      contract_name:"Smaple Contract",
-      language:"fr",
-      file_size:54932,
-      signature_date:null
-   }
-]
+      contract_id: 13,
+      contract_name: "Contract 2",
+      country: "Kenya",
+      country_code: "KE",
+      signature_year: 2013,
+      resources: ["Oil"],
+      language: "EN",
+      category: "RC",
+      file_size: 301092
+   }],
+   per_page: 10,
+   total: 2,
+   from: 0
+}
