@@ -13,7 +13,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 |group| Search group to search the Query text, could be one or all of the following options - metadata, annotation, and text|
 |sort_by|It sorts the result according to country or year.(Optional)|
 |order|It order the result in ascending or descending.(optional) |
-|per_page|It limit the search.Default is 1000.|
+|per_page|It limit the search.Default is 25.|
 |from|Offset of next page result.Default is 0.|
 
 **Response Attribute**
