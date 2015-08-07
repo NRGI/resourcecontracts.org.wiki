@@ -6,6 +6,16 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 `/contracts?country={country_code}&year={year}&resource={resource}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
 
+|Parameter|Description   |
+|---|---|
+|country| Filters the search result by country which can be multiple and is separated by comma  i.e country=NP,US. (Optional)|
+|year| Filters the search result by year which can be multiple and is separated by comma i.e year=2010,2011. (Optional)|
+|resource| Filters the search result by resource which can be multiple and is separated by comma i.e year=coal,oil. (Optional)|
+|sort_by|It sorts the result according to country or year.(Optional)|
+|order|It order the result in ascending or descending.(optional) |
+|per_page|It limit the search.Default is 1000.|
+|from|Offset of next page result.Default is 0.|
+
 **Response Attributes**
 
 ```
