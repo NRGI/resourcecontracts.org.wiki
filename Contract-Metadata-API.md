@@ -64,13 +64,66 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/metadata`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/32/metadata`
 
 Response
 
 HTTP Status Code: 200
 ```
 {  
-   Need to update this after update
+   total_pages:"57",
+   created_at:"2015-08-10T04:08:41",
+   contract_id:"44",
+   disclosure_mode:"Corporate",
+   type_of_contract:"",
+   concession:[  
+      {  
+         license_name:"demo license ",
+         license_identifier:"09876"
+      }
+   ],
+   contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
+   file_size:844236,
+   government_identifier:"",
+   source_url:"",
+   resource:[  
+      "Aluminium",
+      "Base metals",
+      "Bauxite"
+   ],
+   contract_identifier:"",
+   word_file:"https://rc-demo.s3-us-west-2.amazonaws.com/44/55010c755f0f681c00bc0f537a1945b313d08b53.docx",
+   government_entity:"",
+   document_type:"Contract",
+   file_url:"https://rc-demo.s3-us-west-2.amazonaws.com/44/55010c755f0f681c00bc0f537a1945b313d08b53.pdf",
+   translation_parent:"",
+   country:{  
+      name:"United States",
+      code:"US"
+   },
+   project_identifier:"12345",
+   category:[  
+      "rc"
+   ],
+   date_retrieval:"2015-08-10",
+   project_title:"abc ",
+   amla_url:"",
+   company:[  
+      {  
+         jurisdiction_of_incorporation:"CM",
+         open_corporate_id:"",
+         company_address:"",
+         name:"Abc pvt ltd",
+         registration_agency:"",
+         company_founding_date:"2015-08-10",
+         company_number:"",
+         parent_company:"",
+         operator:"1",
+         participation_share:"1"
+      }
+   ],
+   signature_year:"2015",
+   language:"en",
+   signature_date:"2015-08-10"
 }
 ```
