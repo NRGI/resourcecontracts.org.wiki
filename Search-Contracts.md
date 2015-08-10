@@ -44,7 +44,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/search?q=mongolia&type=metadata,text`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/search?q=Petroleum&group=text,metadata,annotations&country=us&resource=bauxite`
 
 Response
 
@@ -52,30 +52,39 @@ HTTP Status Code 200
 
 ```
 {  
+ 
    "country":[  
-      "NP"
+      "US"
    ],
    "year":[  
-      "1978"
+      "2015"
+   ],
+   "resource":[  
+      "Aluminium",
+      "Base metals",
+      "Bauxite"
    ],
    "result":[  
       {  
-         "contract_id":"32",
-         "contract_name":"Mongolia Contract - Updated",
-         "signature_year":"1978",
-         "country":"NP",
-         "file_size":69132,
+         "contract_id":"44",
+         "contract_name":"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
+         "signature_year":"2015",
+         "country":"US",
+         "file_size":844236,
          "language":"en",
-         "type":[  
+         "group":[  
             "Text",
-            "Metadata"
+            "Metadata",
+            "Annotation"
          ],
-         "text":"INVESTMENT AGREEMENT - 1 BETWEEN THE GOVERNMENT OF MONGOLIA<\/strong> AND IVANHOE MINES MONGOLIA<\/strong> INC LLC AND IVANHOE MINES LTD AND RIO TINTO INTERNATIONAL HOLDINGS LIMITED INVESTMENT AGREEMENT\nIn accordance",
-         "annotations":""
+         "text":"Petroleum<\/strong> Agreement\nFor the Development and Production of Petroleum<\/strong> in\nCakran-Mollaj Field\ndated 8 August, 2007\n\n- between -\n\nAlbpetrol Sh.A.\n\n- and -\n\nStream Oil & Gas Limited\n\n\f -8-\n\n1.58 \"US $\" or",
+         "annotations":" Petroleum<\/strong>",
+         "metadata":" Petroleum<\/strong>"
       }
    ],
-   "per_page":1,
    "total":1,
+   "per_page":25,
    "from":0
 }
+```
 
