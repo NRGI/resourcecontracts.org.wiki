@@ -36,7 +36,7 @@ Response Attribute
 
 **HTTP GET**
 
-Request
+*Default Request*
 
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations`
 
@@ -91,3 +91,36 @@ HTTP Status Code 200
 }
 
 ```
+*Filter Request*
+
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations?page=1`
+
+```
+{  
+   total:1,
+   result:[  
+      {  
+         contract_id:44,
+         id:"33",
+         quote:"Petroleum",
+         text:"petroleum",
+         tags:[  
+            "Local-Company-Name",
+            "Company-structure"
+         ],
+         category:"Legal Enterprise Identifier",
+         page_no:1,
+         ranges:[  
+            {  
+               start:"/div[1]/div[2]/div[1]/div[1]",
+               startOffset:0,
+               end:"/div[1]/div[2]/div[1]/div[1]",
+               endOffset:9
+            }
+         ]
+      }
+   ]
+}
+
+```
+
