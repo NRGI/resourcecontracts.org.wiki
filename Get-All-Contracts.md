@@ -95,3 +95,31 @@ HTTP Status Code 200
 *Parameterized Request*
 
  `curl -XGET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts?country_code=us&year=2015&resource=bauxite&category=rc&sort_by=country&per_page=25&from=0`
+
+
+```
+{  
+   total:1,
+   per_page:25,
+   from:0,
+   results:[  
+      {  
+         contract_id:44,
+         contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
+         country:"United States",
+         country_code:"US",
+         signature_year:"2015",
+         language:"en",
+         resources:[  
+            "Aluminium",
+            "Base metals",
+            "Bauxite"
+         ],
+         file_size:844236,
+         category:[  
+            "rc"
+         ]
+      }
+   ]
+}
+```
