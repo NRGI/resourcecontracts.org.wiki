@@ -71,8 +71,6 @@ Response
 HTTP Status Code: 200
 ```
 {  
-   total_pages:"57",
-   created_at:"2015-08-10T04:08:41",
    contract_id:"44",
    disclosure_mode:"Corporate",
    type_of_contract:"",
@@ -124,6 +122,9 @@ HTTP Status Code: 200
    ],
    signature_year:"2015",
    language:"en",
-   signature_date:"2015-08-10"
+   signature_date:"2015-08-10",
+   total_pages:"57",
+   created_at:"2015-08-10T04:08:41"
 }
+
 ```
