@@ -95,6 +95,10 @@ HTTP Status Code 200
 
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations?page=1`
 
+Response
+
+HTTP Status Code 200
+
 ```
 {  
    total:1,
@@ -123,4 +127,3 @@ HTTP Status Code 200
 }
 
 ```
-
