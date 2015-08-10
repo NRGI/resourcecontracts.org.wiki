@@ -40,6 +40,8 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 Request
 
+*Default*
+
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts`
 
 Response
@@ -47,30 +49,46 @@ Response
 HTTP Status Code 200
 
 ```
-{   
-   results: [{  
-      contract_id: 12,
-      contract_name: "Contract 1",
-      country: "Liberia",
-      country_code: "LI",
-      signature_year: 2012,
-      resources: ["coal","oil"],
-      language: "EN",
-      category: ["OLC"],
-      file_size: 22100
-   },
-   {  
-      contract_id: 13,
-      contract_name: "Contract 2",
-      country: "Kenya",
-      country_code: "KE",
-      signature_year: 2013,
-      resources: ["Oil"],
-      language: "EN",
-      category: ["RC"],
-      file_size: 301092
-   }],
-   per_page: 10,
-   total: 2,
-   from: 0
+{  
+   total:2,
+   per_page:25,
+   from:0,
+   results:[  
+     
+      {  
+         contract_id:32,
+         contract_name:"Mongolia Contract - Updated",
+         country:"Nepal",
+         country_code:"NP",
+         signature_year:"1978",
+         language:"en",
+         resources:[  
+            "Base metals",
+            "Cobalt"
+         ],
+         file_size:69132,
+         category:[  
+            "rc"
+         ]
+      },
+      {  
+         contract_id:44,
+         contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
+         country:"United States",
+         country_code:"US",
+         signature_year:"2015",
+         language:"en",
+         resources:[  
+            "Aluminium",
+            "Base metals",
+            "Bauxite"
+         ],
+         file_size:844236,
+         category:[  
+            "rc"
+         ]
+      }
+
+   ]
 }
+```
