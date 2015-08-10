@@ -27,7 +27,7 @@ It provides the contract pdf search result for the given contract.
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/pdfsearch?q=mongolia&contract_id=32`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/searchtext?q=petroleum`
 
 Response
 
@@ -35,5 +35,22 @@ HTTP Status Code 200
 
 
 ```
-
-Need to update 
+{  
+   total:46,
+   results:[  
+      {  
+         page_no:1,
+         contract_id:44,
+         text:"Petroleum Agreement For the Development and Production of Petroleum in Cakran-Mollaj Field dated 8 August, 2007 - between - Albpetrol Sh.A. - and - Stream Oil & Gas Limited "
+      },
+      {  
+         page_no:25,
+         contract_id:44,
+         text:"- 23 - 12.4 Contractor shall endeavour to achieve the efficient use and safe development for and production of Petroleum and optimise the ultimate economic recovery of Petroleum"
+      },
+     .
+     .
+     .
+   ]
+}
+```
