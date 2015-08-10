@@ -38,7 +38,7 @@ Response Attribute
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/32/annotations`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations`
 
 Response
 
@@ -46,7 +46,48 @@ HTTP Status Code 200
 
 ```
 {  
-    Need to update this. 
+   total:2,
+   result:[  
+      {  
+         contract_id:44,
+         id:"33",
+         quote:"Petroleum",
+         text:"petroleum",
+         tags:[  
+            "Local-Company-Name",
+            "Company-structure"
+         ],
+         category:"Legal Enterprise Identifier",
+         page_no:1,
+         ranges:[  
+            {  
+               start:"/div[1]/div[2]/div[1]/div[1]",
+               startOffset:0,
+               end:"/div[1]/div[2]/div[1]/div[1]",
+               endOffset:9
+            }
+         ]
+      },
+      {  
+         contract_id:44,
+         id:"34",
+         quote:"Petroleum Operations",
+         text:"operations",
+         tags:[  
+            "Location-longitude-and-latitude"
+         ],
+         category:"Name of company executing the document and composition of the shareholders",
+         page_no:5,
+         ranges:[  
+            {  
+               start:"/div[1]/div[2]/div[1]/div[9]",
+               startOffset:50,
+               end:"/div[1]/div[2]/div[1]/div[9]",
+               endOffset:70
+            }
+         ]
+      }
+   ]
 }
 
-Need another example using page filter.
+```
