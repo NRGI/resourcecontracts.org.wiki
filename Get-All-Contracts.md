@@ -38,9 +38,8 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 **HTTP GET**
 
-Request
+Default Request
 
-*Default*
 
 `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts`
 
