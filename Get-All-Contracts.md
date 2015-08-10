@@ -94,6 +94,10 @@ HTTP Status Code 200
 
 *Parameterized Request*
 
+Response
+
+HTTP Status Code 200
+
  `curl -XGET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts?country_code=us&year=2015&resource=bauxite&category=rc&sort_by=country&per_page=25&from=0`
 
 
