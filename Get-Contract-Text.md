@@ -2,7 +2,7 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 
 **Resource URI**
 
-`/contract/{id}/text?page={page_no}`
+`/contract/{id}/text?page_no={page_no}`
 
 **Resource Properties**
 
@@ -30,7 +30,7 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 
 *Default Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/text`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text`
 
 Response
 
@@ -122,7 +122,7 @@ HTTP Status Code 200
 
 *Filter Request*
 
-`http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/text?page=10`
+`http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text?page_no=10`
 
 Response
 
