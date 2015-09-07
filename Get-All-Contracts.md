@@ -3,13 +3,13 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 **Resource URI**
 
-`/contracts?country_code={country_code}&year={year}&resource={resource}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
+`/contracts?country_code={country_code}&year={year}&resources={resource}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
 
 |Parameter|Description   |
 |---|---|
 |country_code| Filters the search result by country i.e country=NP. (Optional)|
 |year| Filters the search result by year i.e year=2010. (Optional)|
-|resource| Filters the search result by resource i.e resource=coal. (Optional)|
+|resources| Filters the search result by resource i.e resources=coal. (Optional)|
 |sort_by|It sorts the result according to country or year.(Optional)|
 |order|It order the result in asc(ascending) or desc(descending). Default is asc(ascending).(optional) |
 |per_page|It limit the search.Default is 25.|
