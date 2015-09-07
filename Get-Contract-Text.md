@@ -122,7 +122,7 @@ HTTP Status Code 200
 
 *Filter Request*
 
-`http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text?page_no=10`
+` `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text?page_no=10`
 
 Response
 
