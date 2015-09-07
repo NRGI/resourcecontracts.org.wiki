@@ -7,8 +7,8 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 |Parameter|Description   |
 |---|---|
-|country_code| Filters the search result by country i.e country_code=NP. (Optional)|
-|year| Filters the search result by year  Eg. contracts?year=2005 (Optional)|
+|country_code| Filters the search result by country i.e country_code=cd. (Optional)|
+|year| Filters the search result by year  i.e year=2005 (Optional)|
 |resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive Eg. contracts?resource=Gold  (Optional). |
 |sort_by|It sorts the result according to country or year.(Optional) Eg. contracts?resource=Gold&&sort_by=country |
 |order|It orders the result in asc(ascending) or desc(descending).Default is asc(ascending).(optional). Eg. contracts?sort_by=country&&order=desc |
