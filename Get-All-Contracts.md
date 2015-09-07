@@ -9,7 +9,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 |---|---|
 |country_code| Filters the search result by country i.e country=NP. (Optional)|
 |year| Filters the search result by year i.e year=2010. (Optional)|
-|resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive and search with multiple resources can be done by adding , to the resources. Eg. resource=Gold,coal  (Optional). |
+|resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive Eg. resource=Gold  (Optional). |
 |sort_by|It sorts the result according to country or year.(Optional)|
 |order|It order the result in asc(ascending) or desc(descending). Default is asc(ascending).(optional) |
 |per_page|It limit the search.Default is 25.|
