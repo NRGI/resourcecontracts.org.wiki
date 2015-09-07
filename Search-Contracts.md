@@ -44,7 +44,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contracts/search?q=Petroleum&group=text,metadata,annotations&country=us&resource=bauxite&from=0&per_page=25`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contracts/search?q=Petroleum&group=text,metadata,annotations&country=us&resource=bauxite&from=0&per_page=25`
 
 Response
 
