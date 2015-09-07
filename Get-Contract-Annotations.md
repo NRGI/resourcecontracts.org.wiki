@@ -9,7 +9,7 @@ It gives all the annotations for the given contract, there is a page filter opti
 |Property|Description   |
 |---|---|
 |id   |A integer that uniquely identifies this Contract.   |
-|page_no| Optional page number |
+|page_no| Optional page number, to display the annotation for given page number.|
 
 Response Attribute
 
@@ -38,7 +38,7 @@ Response Attribute
 
 *Default Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/annotations`
 
 Response
 
@@ -93,7 +93,7 @@ HTTP Status Code 200
 ```
 *Filter Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/annotations?page=1`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/annotations?page=1`
 
 Response
 
