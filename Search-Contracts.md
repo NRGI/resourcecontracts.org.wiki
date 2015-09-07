@@ -1,4 +1,4 @@
-It searches query term in the all the contracts metadata, annotation and text and returns the results. It also filter the results based on various filter parameters - country, year, resource. It also allows to search in one of the three search groups - metadata, annotation and text. 
+It searches query term in the all the contracts metadata, annotation and text and returns the results. It also filters the results based on various filter parameters like country, year, resource. It also allows to search in one of the three search groups - metadata, annotation and text. 
 
 **Resource URI**
 
