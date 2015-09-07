@@ -3,7 +3,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 **Resource URI**
 
-`/contracts?country={country_code}&year={year}&resource={resource}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
+`/contracts?country_code={country_code}&year={year}&resource={resource}&category={category}&sort_by={sort_by}&order={order}&per_page={per_page}&from={from}`
 
 |Parameter|Description   |
 |---|---|
