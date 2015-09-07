@@ -12,7 +12,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 |resource| Filters the search result by resource which can be multiple and is separated by comma i.e year=coal,oil. (Optional)|
 |group| Search group to search the Query text, could be one or all of the following options - metadata, annotation, and text. Its mandatory. i.e /contracts/search?group=annotations,text&q={query}|
 |sort_by|It sorts the result according to country or year.(Optional)|
-|order|It order the result in ascending or descending.(optional) |
+|order|It order the result in ascending (asc) or descending (desc).(optional) |
 |per_page|It limit the search.Default is 25.|
 |from|Offset of next page result.Default is 0.|
 
