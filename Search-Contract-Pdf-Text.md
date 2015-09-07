@@ -27,7 +27,7 @@ It provides the contract pdf search result for the given contract.
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/es/contract/44/searchtext?q=petroleum`
+`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/searchtext?q=petroleum`
 
 Response
 
