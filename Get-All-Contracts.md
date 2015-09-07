@@ -7,7 +7,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 |Parameter|Description   |
 |---|---|
-|country| Filters the search result by country i.e country=NP. (Optional)|
+|country_code| Filters the search result by country i.e country=NP. (Optional)|
 |year| Filters the search result by year i.e year=2010. (Optional)|
 |resource| Filters the search result by resource i.e resource=coal. (Optional)|
 |sort_by|It sorts the result according to country or year.(Optional)|
