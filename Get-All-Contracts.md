@@ -7,13 +7,13 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 
 |Parameter|Description   |
 |---|---|
-|country_code| Filters the search result by country i.e country=NP. (Optional)|
-|year| Filters the search result by year i.e year=2010. (Optional)|
-|resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive Eg. resource=Gold  (Optional). |
-|sort_by|It sorts the result according to country or year.(Optional)|
-|order|It order the result in asc(ascending) or desc(descending). Default is asc(ascending).(optional) |
-|per_page|It limit the search.Default is 25.|
-|from|Offset of next page result.Default is 0.|
+|country_code| Filters the search result by country i.e country_code=NP. (Optional)|
+|year| Filters the search result by year  Eg. contracts?year=2005 (Optional)|
+|resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive Eg. contracts?resource=Gold  (Optional). |
+|sort_by|It sorts the result according to country or year.(Optional) Eg. contracts?resource=Gold&&sort_by=country |
+|order|It orders the result in asc(ascending) or desc(descending).Default is asc(ascending).(optional). Eg. contracts?sort_by=country&&order=desc |
+|per_page|It limit the search.Default is 25. Eg. contracts?sort_by=country&per_page=10 |
+|from|Offset of next page result.Default is 0. Eg. contracts?sort_by=country&per_page=10&from=20 |
 
 **Response Attributes**
 
