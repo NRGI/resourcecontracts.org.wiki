@@ -1,1 +1,1 @@
-This is where the administrator guide
+This is where the administrator guide will be added. 
