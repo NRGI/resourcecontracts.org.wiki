@@ -27,6 +27,8 @@ It searches query term in the all the contracts metadata, annotation and text an
       contract_id: String,
       contract_name:String,
       signature_year: String,
+      contract_type: String,
+      resource: Array 
       country: String,
       file_size: Integer,
       language: String,
@@ -35,6 +37,9 @@ It searches query term in the all the contracts metadata, annotation and text an
       annotations: String,
       metadata: String
    }],
+   contract_type: Array,
+   company_name: Array,
+   corporate_group: Array, 
    per_page: Integer,
    total: Integer,
    from: Integer
