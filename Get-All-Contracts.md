@@ -24,7 +24,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
       contract_name: String,
       country: String,
       country_code: String,
-      signature_date: Integer,
+      signature_date: String,
       contract_type: String,
       language: String,
       resources: Array, 
