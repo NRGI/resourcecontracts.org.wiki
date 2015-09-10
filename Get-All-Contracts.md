@@ -49,48 +49,48 @@ Response
 HTTP Status Code 200
 
 ```
-{  
-   total:2,
-   per_page:25,
-   from:0,
-   results:[  
-     
-      {  
-         contract_id:32,
-         contract_name:"Mongolia Contract - Updated",
-         country:"Nepal",
-         country_code:"NP",
-         signature_year:"1978",
-         language:"en",
-         resources:[  
-            "Base metals",
-            "Cobalt"
-         ],
-         file_size:69132,
-         category:[  
-            "rc"
-         ]
-      },
-      {  
-         contract_id:44,
-         contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
-         country:"United States",
-         country_code:"US",
-         signature_year:"2015",
-         language:"en",
-         resources:[  
-            "Aluminium",
-            "Base metals",
-            "Bauxite"
-         ],
-         file_size:844236,
-         category:[  
-            "rc"
-         ]
-      }
-
-   ]
+{
+total: 30,
+per_page: 25,
+from: 0,
+results: [
+{
+contract_id: 129,
+contract_name: "Iraqi Kurdistan Akri-Bijeel-Block Kalegran LTD PSC",
+country: "Iraq",
+country_code: "IQ",
+signature_date: "2007-11-06",
+contract_type: "Production or Profit Sharing Agreement",
+language: "en",
+resources: [
+"Hydrocarbons"
+],
+file_size: 10871673,
+category: [
+"rc"
+]
+},
+{
+contract_id: 150,
+contract_name: "Kenya Production Sharing Contract Between the Government of the Republic of Kenya and ERHC AGC Profond LTD. (Block 11A)",
+country: "Kenya",
+country_code: "KE",
+signature_date: null,
+contract_type: "Production or Profit Sharing Agreement",
+language: "en",
+resources: [
+"Hydrocarbons"
+],
+file_size: 1633293,
+category: [
+"rc"
+]
 }
+.
+.
+.
+
+
 ```
 
 *Parameterized Request*
