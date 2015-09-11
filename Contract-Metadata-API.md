@@ -16,13 +16,16 @@ It gives the metadata of contract like contract title, year of signature, countr
 ```
 {  
    contract_id: Integer,
+   created_at: String,
    contract_name: String,
+   concession: Array,    
    contract_identifier:String,
    language: String,
    country: {  
       code: String,
       name: String
    },
+   resource_law: Array,
    resource: Array,
    government_entity: String,
    government_identifier: String,
@@ -55,7 +58,9 @@ It gives the metadata of contract like contract title, year of signature, countr
    amla_url: String,
    file_url: String
    total_pages: String,
-   created_at: String
+   parent_document: Array,
+   supporting_contracts: Array
+   
 }
 ```
 
