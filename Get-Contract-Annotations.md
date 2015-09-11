@@ -14,6 +14,7 @@ It gives all the annotations for the given contract, there is a page filter opti
 Response Attribute
 
 ```
+** In case of Text Annotations. **
 {
   results: [{  
       contract_id: Integer,
@@ -32,6 +33,29 @@ Response Attribute
    }],
    total:Integer
 }
+
+** In case of PDF Annotations. **
+{
+  results: [{  
+      contract_id: Integer,
+      id: Integer
+      quote: String,
+      text: String,
+      tags: Array,
+      category: String,
+      page_no: Integer,
+      shapes: [{  
+         type: String,
+         geometry: {
+               x: Float,
+               width: Float,
+               y: Float,
+               height: Float
+               }]
+         }],
+   total:Integer
+}
+
 ```
 
 **HTTP GET**
