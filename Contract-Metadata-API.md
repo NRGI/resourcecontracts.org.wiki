@@ -68,67 +68,71 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/metadata`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/1025/metadata`
 
 Response
 
 HTTP Status Code: 200
 ```
-{  
-   contract_id:"44",
-   disclosure_mode:"Corporate",
-   type_of_contract:"",
-   concession:[  
-      {  
-         license_name:"demo license ",
-         license_identifier:"09876"
-      }
-   ],
-   contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
-   file_size:844236,
-   government_identifier:"",
-   source_url:"",
-   resource:[  
-      "Aluminium",
-      "Base metals",
-      "Bauxite"
-   ],
-   contract_identifier:"",
-   word_file:"https://rc-demo.s3-us-west-2.amazonaws.com/44/55010c755f0f681c00bc0f537a1945b313d08b53.docx",
-   government_entity:"",
-   document_type:"Contract",
-   file_url:"https://rc-demo.s3-us-west-2.amazonaws.com/44/55010c755f0f681c00bc0f537a1945b313d08b53.pdf",
-   translation_parent:"",
-   country:{  
-      name:"United States",
-      code:"US"
-   },
-   project_identifier:"12345",
-   category:[  
-      "rc"
-   ],
-   date_retrieval:"2015-08-10",
-   project_title:"abc ",
-   amla_url:"",
-   company:[  
-      {  
-         jurisdiction_of_incorporation:"CM",
-         open_corporate_id:"",
-         company_address:"",
-         name:"Abc pvt ltd",
-         registration_agency:"",
-         company_founding_date:"2015-08-10",
-         company_number:"",
-         parent_company:"",
-         operator:"1",
-         participation_share:"1"
-      }
-   ],
-   signature_year:"2015",
-   language:"en",
-   signature_date:"2015-08-10",
-   total_pages:"57",
-   created_at:"2015-08-10T04:08:41"
+{
+      total_pages: "7",
+      created_at: "2015-08-26T09:45:04",
+      contract_id: "1025",
+      resource_raw: [
+            "Teak (Tectona grandis)"
+            ],
+      disclosure_mode: "",
+      type_of_contract: "Concession",
+      contract_name: "Global Agricultural Development (Cambodia) Co Ltd_Cambodia",
+      concession: [
+            {
+            license_name: null,
+            license_identifier: ""
+            }
+            ],
+      file_size: 512637,
+      government_identifier: "",
+      source_url: "",
+      resource: [
+            "Teak (Tectona grandis)"
+            ],
+      translation_from_original: "",
+      contract_identifier: null,
+      word_file: "https://rc-stage.s3-us-west-2.amazonaws.com/1025/1025-global-agricultural-development-cambodia-co-ltd-cambodia.txt",
+      government_entity: "The Ministry of Agriculture, Forestry and Fisheries",
+      file_url: "https://rc-stage.s3-us-west-2.amazonaws.com/1025/1025-global-agricultural-development-cambodia-co-ltd-cambodia.pdf",
+      document_type: "",
+      country: {
+            name: "Cambodia",
+            code: "KH"
+            },
+      translation_parent: "",
+      project_identifier: "",
+      category: [
+            "olc"
+            ],
+      date_retrieval: null,
+      project_title: null,
+      documentcloud_url: "",
+      amla_url: "",
+      company: [
+            {
+            jurisdiction_of_incorporation: "",
+            open_corporate_id: "",
+            company_address: "",
+            name: "Global Agricultural Development (Cambodia) Co",
+            registration_agency: "",
+            company_founding_date: null,
+            company_number: "",
+            parent_company: "",
+            operator: "",
+            participation_share: ""
+            }
+            ],
+      signature_year: 2006,
+      language: "en",
+      signature_date: "2006-03-15",
+      parent_document: [ ],
+      supporting_contracts: [ ]
 }
-
 ```
