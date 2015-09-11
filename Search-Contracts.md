@@ -11,9 +11,9 @@ It searches query term in the all the contracts metadata, annotation and text an
 |year| Filters the search result by year which can be multiple and is separated by comma i.e year=2010,2011. (Optional)|
 |resource| Filters the search result by resource which can be multiple and is separated by comma i.e year=coal,oil. (Optional)|
 |group| Search group to search the Query text, could be one or all of the following options - metadata, annotation, and text. Its mandatory. i.e /contracts/search?group=annotations,text&q={query}|
-|contract_type| It sorts the result according to contract type. |
-|company_name| It sorts the result according to the company name. |
-|corporate_group| It sorts the results according to corporate group. |
+|contract_type| It filters the result according to contract type. |
+|company_name| It filters the result according to the company name. |
+|corporate_group| It filters the results according to corporate group. |
 |sort_by|It sorts the result according to country or year.(Optional)|
 |order|It order the result in ascending (asc) or descending (desc).(optional) |
 |per_page|It limit the search.Default is 25.|
