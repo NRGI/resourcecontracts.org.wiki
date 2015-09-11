@@ -30,7 +30,7 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 
 *Default Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text`
 
 Response
 
@@ -38,22 +38,12 @@ HTTP Status Code 200
 
 ```
 {  
-   "total":57,
+   "total":7,
    "result":[
-      .
-      .
-      .  
       {  
-         "contract_id":44,
-         "id":"2948",
-         "text":"-8-
-            \n 
-            \n1.58 \"US $\" or \"US Dollars\" means United States Dollars, being the legal currency of the 
-            \nUnited States of America. 
-            \nArticle 2 
-            \nScope of Agreement, Annexes to the Agreement 
-            \n2.1 
-            \nThis Agreement is an evaluation, development and production operations arrangement 
+         "contract_id":999,
+         "id":"33559",
+         "text":"valuation, development and production operations arrangement 
             \nand it shall cover Petroleum Operations in the Contract Area. The rights and obligations of 
             \nthe Parties under this Agreement shall take effect from the Effective Date. Albpetrol shall 
             \nnotify Contractor of the date of the approval of the Council of Ministers within five (5) 
@@ -111,10 +101,8 @@ HTTP Status Code 200
          "pdf_url":"https:\/\/rc-demo.s3-us-west-2.amazonaws.com\/44\/10.pdf",
          "page_no":10
       },
-      .
-      .
-      .
       
+     
    ]
 }
 
@@ -133,8 +121,8 @@ HTTP Status Code 200
    "total":1,
    "result":[
       {  
-         "contract_id":44,
-         "id":"2948",
+         "contract_id":999,
+         "id":"33559",
          "text":"-8-
             \n 
             \n1.58 \"US $\" or \"US Dollars\" means United States Dollars, being the legal currency of the 
