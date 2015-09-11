@@ -27,7 +27,7 @@ It provides the contract pdf search result for the given contract.
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/searchtext?q=petroleum`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/977/searchtext?q=Congo`
 
 Response
 
@@ -35,22 +35,20 @@ HTTP Status Code 200
 
 
 ```
-{  
-   total:46,
-   results:[  
-      {  
-         page_no:1,
-         contract_id:44,
-         text:"Petroleum Agreement For the Development and Production of Petroleum in Cakran-Mollaj Field dated 8 August, 2007 - between - Albpetrol Sh.A. - and - Stream Oil & Gas Limited "
-      },
-      {  
-         page_no:25,
-         contract_id:44,
-         text:"- 23 - 12.4 Contractor shall endeavour to achieve the efficient use and safe development for and production of Petroleum and optimise the ultimate economic recovery of Petroleum"
-      },
-     .
-     .
-     .
+{
+   total: 21,
+   results: [
+         {
+            page_no: 27,
+            contract_id: 977,
+            text: " Impôt sur les Sociétés et la soumettra au Congo avec toute la documentation requise à titre de pièces justificatives de ses obligations en matière d'Impôt sur les Sociétés Afin de permettre"
+         },
+         {
+            page_no: 22,
+            contract_id: 977,
+            text: "22 CHAPITRE VI - VERIFICATION DES COMPTES ARTICLE 22 Le Congo peut vérifier la comptabilité des Coûts Pétroliers, soit par ses propres agents, soit par l'intermédiaire"
+         }
    ]
+
 }
 ```
