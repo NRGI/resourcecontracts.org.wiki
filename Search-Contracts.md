@@ -52,7 +52,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contracts/search?q=Petroleum&group=text,metadata,annotations&country=us&resource=bauxite&from=0&per_page=25`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contracts/search?q=co&group=metadata,annotations&year=2006&from=0&per_page=25`
 
 Response
 
@@ -60,38 +60,69 @@ HTTP Status Code 200
 
 ```
 {  
- 
-   "country":[  
-      "US"
-   ],
+   "total":2,
+   "per_page":25,
+   "from":"0",
+   "country":{  
+      "1":"CO",
+      "0":"KH"
+   		},
    "year":[  
-      "2015"
+      2006
    ],
-   "resource":[  
-      "Aluminium",
-      "Base metals",
-      "Bauxite"
-   ],
-   "result":[  
+   "resource":{  
+      "1":"Hydrocarbons",
+      "0":"Teak (Tectona grandis)"
+   },
+   "results":[  
       {  
-         "contract_id":"44",
-         "contract_name":"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
-         "signature_year":"2015",
-         "country":"US",
-         "file_size":844236,
+         "contract_id":1025,
+         "contract_name":"Global Agricultural Development (Cambodia) Co Ltd_Cambodia",
+         "signature_year":2006,
+         "contract_type":"Concession",
+         "resource":[  
+            "Teak (Tectona grandis)"
+         ],
+         "country":"KH",
+         "file_size":512637,
          "language":"en",
          "group":[  
-            "Text",
-            "Metadata",
-            "Annotation"
+            "Metadata"
          ],
-         "text":"Petroleum<\/strong> Agreement\nFor the Development and Production of Petroleum<\/strong> in\nCakran-Mollaj Field\ndated 8 August, 2007\n\n- between -\n\nAlbpetrol Sh.A.\n\n- and -\n\nStream Oil & Gas Limited\n\n\f -8-\n\n1.58 \"US $\" or",
-         "annotations":" Petroleum<\/strong>",
-         "metadata":" Petroleum<\/strong>"
+         "text":"",
+         "annotations":"",
+         "metadata":") Co<\/strong>"
+      },
+      {  
+         "contract_id":776,
+         "contract_name":"ANH, Harken - Colombia, 2006",
+         "signature_year":2006,
+         "contract_type":"Service Contract",
+         "resource":[  
+            "Hydrocarbons"
+         ],
+         "country":"CO",
+         "file_size":289135,
+         "language":"en",
+         "group":[  
+            "Metadata"
+         ],
+         "text":"",
+         "annotations":"",
+         "metadata":" CO<\/strong>"
       }
    ],
-   "total":1,
-   "per_page":25,
-   "from":0
+   "contract_type":[  
+      "Concession",
+      "Service Contract"
+   ],
+   "company_name":[  
+      "Global Agricultural Development (Cambodia) Co"
+   ],
+   "corporate_group":[  
+
+   ]
+   
 }
+
 ```
