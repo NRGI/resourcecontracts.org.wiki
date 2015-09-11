@@ -63,92 +63,94 @@ Response Attribute
 
 *Default Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/annotations`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/annotations`
 
 Response
 
 HTTP Status Code 200
 
 ```
-{  
-   total:2,
-   result:[  
-      {  
-         contract_id:44,
-         id:"33",
-         quote:"Petroleum",
-         text:"petroleum",
-         tags:[  
-            "Local-Company-Name",
-            "Company-structure"
-         ],
-         category:"Legal Enterprise Identifier",
-         page_no:1,
-         ranges:[  
-            {  
-               start:"/div[1]/div[2]/div[1]/div[1]",
-               startOffset:0,
-               end:"/div[1]/div[2]/div[1]/div[1]",
-               endOffset:9
-            }
-         ]
+{
+   total: 2,
+   result: [
+      {
+      contract_id: 999,
+      id: "4418",
+      quote: null,
+      text: "Peru",
+      tags: [ ],
+      category: "Country",
+      page_no: 1,
+      shapes: [
+         {
+            type: "rect",
+            geometry: {
+                  x: 0.59428571428571,
+                  width: 0.054285714285714,
+                  y: 0.16057007125891,
+                  height: 0.030106888361045
+                     }
+         }
+            ]
       },
-      {  
-         contract_id:44,
-         id:"34",
-         quote:"Petroleum Operations",
-         text:"operations",
-         tags:[  
-            "Location-longitude-and-latitude"
-         ],
-         category:"Name of company executing the document and composition of the shareholders",
-         page_no:5,
-         ranges:[  
-            {  
-               start:"/div[1]/div[2]/div[1]/div[9]",
-               startOffset:50,
-               end:"/div[1]/div[2]/div[1]/div[9]",
-               endOffset:70
-            }
-         ]
+       {
+      contract_id: 999,
+      id: "4420",
+      quote: null,
+      text: "2013",
+      tags: [ ],
+      category: "Year of contract signature",
+      page_no: 1,
+      shapes: [
+         {
+            type: "rect",
+            geometry: {
+                  x: 0.59428571428571,
+                  width: 0.054285714285714,
+                  y: 0.16057007125891,
+                  height: 0.030106888361045
+                     }
+         }
+            ]
       }
-   ]
+
+      ]
 }
 
 ```
 *Filter Request*
 
-`curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/annotations?page=1`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/annotations?page=1`
 
 Response
 
 HTTP Status Code 200
 
 ```
-{  
-   total:1,
-   result:[  
-      {  
-         contract_id:44,
-         id:"33",
-         quote:"Petroleum",
-         text:"petroleum",
-         tags:[  
-            "Local-Company-Name",
-            "Company-structure"
-         ],
-         category:"Legal Enterprise Identifier",
-         page_no:1,
-         ranges:[  
-            {  
-               start:"/div[1]/div[2]/div[1]/div[1]",
-               startOffset:0,
-               end:"/div[1]/div[2]/div[1]/div[1]",
-               endOffset:9
-            }
-         ]
+{
+   total: 2,
+   result: [
+      {
+      contract_id: 999,
+      id: "4418",
+      quote: null,
+      text: "Peru",
+      tags: [ ],
+      category: "Country",
+      page_no: 1,
+      shapes: [
+         {
+            type: "rect",
+            geometry: {
+                  x: 0.59428571428571,
+                  width: 0.054285714285714,
+                  y: 0.16057007125891,
+                  height: 0.030106888361045
+                     }
+         }
+            ]
       }
-   ]
+  ]
 }
 
 ```
