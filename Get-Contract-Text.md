@@ -123,13 +123,7 @@ HTTP Status Code 200
       {  
          "contract_id":999,
          "id":"33559",
-         "text":"-8-
-            \n 
-            \n1.58 \"US $\" or \"US Dollars\" means United States Dollars, being the legal currency of the 
-            \nUnited States of America. 
-            \nArticle 2 
-            \nScope of Agreement, Annexes to the Agreement 
-            \n2.1 
+         "text":"
             \nThis Agreement is an evaluation, development and production operations arrangement 
             \nand it shall cover Petroleum Operations in the Contract Area. The rights and obligations of 
             \nthe Parties under this Agreement shall take effect from the Effective Date. Albpetrol shall 
@@ -147,32 +141,9 @@ HTTP Status Code 200
             \n(a) 
             \n 
             \nto conduct Petroleum Operations in the Contract Area; 
-            \n 
-            \n(b) 
-            \n 
-            \nto treat, store and transport the Petroleum extracted from the Contract Area; 
-            \n 
-            \n(c) 
-            \n 
-            \nto construct and install all facilities and equipment (including storage, 
-            \ntreatment, pipelines and other means of transportation) required for the 
-            \nPetroleum Operations; and 
-            \n 
-            \n(d) 
-            \n 
-            \nto use for its own account, sell, exchange, export, realize or possess the 
-            \nPetroleum extracted from the Contract Area, and take Profit from and title to 
-            \nsuch extracted Petroleum subject to a right of requisition in the event of an 
-            \nemergency to supply or contribute to the supply of local market at 
-            \ninternational prices at the time of request. 
-            \n 
-            \nIn accordance with the Section 3.2 of the Licence Agreement, and notwithstanding Article 
-            \n2.3(a), (b), (c), and (d), any other contractor may conduct petroleum operations for 
-            \ndevelopment and production of Petroleum outside of the Contract Area in accordance with 
-            \nany agreement reached between a contractor and AKBN. The Ministry, Albpetrol, AKBN 
-            \nand the contractor shall ensure that those petroleum operations will not interfere and 
-            \nunreasonably prevent the normal development of Petroleum Operations of the Contractor in 
-            \nthe Contract Area, nor shall Contractor unreasonably prevent or interfere with the petroleum 
+           
+         
+         
             \noperations of such other contractor. 
             \n2.4 
             \nAlbpetrol has the right to conduct petroleum operations for its own account on any 
@@ -186,7 +157,7 @@ HTTP Status Code 200
             \n 
             \n\f",
          "pdf_url":"https:\/\/rc-demo.s3-us-west-2.amazonaws.com\/44\/10.pdf",
-         "page_no":10
+         "page_no":5
       },
    ]
 }
