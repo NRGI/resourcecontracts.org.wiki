@@ -33,6 +33,7 @@ Response Attribute
    }],
    total:Integer
 }
+
 ```
 ** In case of PDF Annotations. **
 {
@@ -56,6 +57,7 @@ Response Attribute
    total:Integer
 }
 
+```
 
 
 **HTTP GET**
