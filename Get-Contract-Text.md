@@ -110,7 +110,7 @@ HTTP Status Code 200
 
 *Filter Request*
 
- `curl -GET http://rc-site-demo.elasticbeanstalk.com/api/contract/44/text?page_no=10`
+ `curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text?page_no=5`
 
 Response
 
