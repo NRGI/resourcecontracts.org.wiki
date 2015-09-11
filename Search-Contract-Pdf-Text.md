@@ -36,7 +36,7 @@ HTTP Status Code 200
 
 ```
 {
-   total: 21,
+   total: 2,
    results: [
          {
             page_no: 27,
