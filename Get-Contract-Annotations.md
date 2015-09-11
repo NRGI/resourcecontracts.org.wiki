@@ -56,7 +56,7 @@ Response Attribute
    total:Integer
 }
 
-```
+
 
 **HTTP GET**
 
