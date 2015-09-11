@@ -50,44 +50,45 @@ HTTP Status Code 200
 
 ```
 {
-	total: 1,
+	total: 2,
 	per_page: 25,
 	from: 0,
 	results: [
-		{
-		contract_id: 1,
-		contract_name: "Iraqi Kurdistan Akri-Bijeel-Block Kalegran LTD PSC",
-		country: "Iraq",
-		country_code: "IQ",
-		signature_date: "2007-11-06",
-		contract_type: "Production or Profit Sharing Agreement",
-		language: "en",
-		resources: [
-			"Hydrocarbons"
-			],
-		file_size: 10871673,
-			category: [
-			"rc"
+				{
+					contract_id: 1,
+					contract_name: "Iraqi Kurdistan Akri-Bijeel-Block Kalegran LTD PSC",
+					country: "Iraq",
+					country_code: "IQ",
+					signature_date: "2007-11-06",
+					contract_type: "Production or Profit Sharing Agreement",
+					language: "en",
+					resources: [
+					"Hydrocarbons"
+					],
+					file_size: 10871673,
+					category: [
+					"rc"
+					]
+				},
+				{
+					contract_id: 2,
+					contract_name: "Group ZETAH, Procedure Comptable - Congo-Brazzaville, 1996",
+					country: "Congo",
+					country_code: "CG",
+					signature_date: null,
+					contract_type: "Production Sharing Contract",
+					language: "en",
+					resources: [
+					"Hydrocarbons"
+					],
+					file_size: 8836254,
+					category: [
+					"rc"
+					]
+				}
 			]
-		},
+}				
 
-		{
-		contract_id: 2,
-		contract_name: "Group ZETAH, Procedure Comptable - Congo-Brazzaville, 1996",
-		country: "Congo",
-		country_code: "CG",
-		signature_date: null,
-		contract_type: "Production Sharing Contract",
-		language: "en",
-		resources: [
-			"Hydrocarbons"
-			],
-		file_size: 8836254,
-		category: [
-			"rc"
-			]
-	}
-}
 
 ```
 
