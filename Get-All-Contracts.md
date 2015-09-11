@@ -98,32 +98,49 @@ Response
 
 HTTP Status Code 200
 
- `curl -XGET http://rc-site-demo.elasticbeanstalk.com/api/contracts?country_code=us&year=2015&resource=bauxite&category=rc&sort_by=country&per_page=25&from=0`
+ `curl -XGET http://rc-elasticsearch.elasticbeanstalk.com/api/contracts?year=2005&country_code=lr&resource=Gold&per_page=5&from=0&sort_by=country&order=desc`
 
 
 ```
-{  
-   total:1,
-   per_page:25,
-   from:0,
-   results:[  
-      {  
-         contract_id:44,
-         contract_name:"Petroleum Agreement for the Development and Production of Petroleum in Cakran-Mollaj Field",
-         country:"United States",
-         country_code:"US",
-         signature_year:"2015",
-         language:"en",
-         resources:[  
-            "Aluminium",
-            "Base metals",
-            "Bauxite"
-         ],
-         file_size:844236,
-         category:[  
-            "rc"
-         ]
-      }
-   ]
+{
+	total: 2,
+	per_page: 5,
+	from: "0",
+	results: [
+	{
+			contract_id: 866,
+			contract_name: "Golden Ventures - Liberia, 2005",
+			country: "Liberia",
+			country_code: "LR",
+			signature_date: "2007-02-10",
+			contract_type: "Exploration Permit/License",
+			language: "en",
+			resources: [
+			"Gold",
+			"Diamonds",
+			"Other minerals"
+			],
+			file_size: 1774472,
+			category: [
+			"rc"
+			]
+	},
+	{
+			contract_id: 874,
+			contract_name: "Deveton Mining - Liberia, 2005",
+			country: "Liberia",
+			country_code: "LR",
+			signature_date: "2006-10-09",
+			contract_type: "Exploration Permit/License",
+			language: "en",
+			resources: [
+			"Gold",
+			"Diamonds"
+			],
+			file_size: 1428997,
+			category: [
+			"rc"
+			]
+	}
 }
 ```
