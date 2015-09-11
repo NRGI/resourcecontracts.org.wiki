@@ -12,7 +12,6 @@ It gives all the annotations for the given contract, there is a page filter opti
 |page_no| Optional page number, to display the annotation for given page number.|
 
 Response Attribute
-
 ```
 ** In case of Text Annotations. **
 {
@@ -33,6 +32,7 @@ Response Attribute
    }],
    total:Integer
 }
+```
 
 ```
 ** In case of PDF Annotations. **
@@ -56,7 +56,6 @@ Response Attribute
          }],
    total:Integer
 }
-
 ```
 
 
