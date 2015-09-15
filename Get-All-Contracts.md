@@ -9,6 +9,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 |---|---|
 |country_code| Filters the search result by country i.e country_code=cd. (Optional)|
 |year| Filters the search result by year  i.e year=2005 (Optional)|
+|category| It filters the search result by the category. We have two options for this a)rc b) olc. i.e category=rc / olc. |
 |resource| Filters the search result by resource i.e resource=coal. The parameter to be passed is case sensitive Eg. contracts?resource=Gold  (Optional). |
 |sort_by|It sorts the result according to country or year.(Optional) Eg. contracts?resource=Gold&&sort_by=country |
 |order|It orders the result in asc(ascending) or desc(descending).Default is asc(ascending).(optional). Eg. contracts?sort_by=country&&order=asc |
