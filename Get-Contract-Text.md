@@ -2,14 +2,14 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 
 **Resource URI**
 
-`/contract/{id}/text?page_no={page_no}`
+`/contract/{id}/text?page={page_no}`
 
 **Resource Properties**
 
 |Property|Description   |
 |---|---|
 |id   |A integer that uniquely identifies this Contract.   |
-|page_no|Optional page number. |
+|page|Optional page number. |
 
 **Response Attribute**
 
@@ -110,7 +110,7 @@ HTTP Status Code 200
 
 *Filter Request*
 
- `curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text?page_no=5`
+ `curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text?page=5`
 
 Response
 
