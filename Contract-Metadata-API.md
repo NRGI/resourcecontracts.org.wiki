@@ -50,11 +50,13 @@ It gives the metadata of contract like contract title, year of signature, countr
    project_title: String,
    project_identifier: String,
    source_url: String,
+   open_contracting_id: String,
    disclosure_mode: String,
    date_retrieval: String,
    category: Array,
    signature_year: String,
    file_size: Integer,
+   show_pdf_text: Integer,
    amla_url: String,
    file_url: String
    total_pages: String,
@@ -68,71 +70,83 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 Request
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/1025/metadata`
+`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/1199/metadata`
 
 Response
 
 HTTP Status Code: 200
 ```
 {
-      total_pages: "7",
-      created_at: "2015-08-26T09:45:04",
-      contract_id: "1025",
-      resource_raw: [
-            "Teak (Tectona grandis)"
-            ],
-      disclosure_mode: "",
-      type_of_contract: "Concession",
-      contract_name: "Global Agricultural Development (Cambodia) Co Ltd_Cambodia",
-      concession: [
-            {
-            license_name: null,
-            license_identifier: ""
-            }
-            ],
-      file_size: 512637,
-      government_identifier: "",
-      source_url: "",
-      resource: [
-            "Teak (Tectona grandis)"
-            ],
-      translation_from_original: "",
-      contract_identifier: null,
-      word_file: "https://rc-stage.s3-us-west-2.amazonaws.com/1025/1025-global-agricultural-development-cambodia-co-ltd-cambodia.txt",
-      government_entity: "The Ministry of Agriculture, Forestry and Fisheries",
-      file_url: "https://rc-stage.s3-us-west-2.amazonaws.com/1025/1025-global-agricultural-development-cambodia-co-ltd-cambodia.pdf",
-      document_type: "",
-      country: {
-            name: "Cambodia",
-            code: "KH"
-            },
-      translation_parent: "",
-      project_identifier: "",
-      category: [
-            "olc"
-            ],
-      date_retrieval: null,
-      project_title: null,
-      documentcloud_url: "",
-      amla_url: "",
-      company: [
-            {
-            jurisdiction_of_incorporation: "",
-            open_corporate_id: "",
-            company_address: "",
-            name: "Global Agricultural Development (Cambodia) Co",
-            registration_agency: "",
-            company_founding_date: null,
-            company_number: "",
-            parent_company: "",
-            operator: "",
-            participation_share: ""
-            }
-            ],
-      signature_year: 2006,
-      language: "en",
-      signature_date: "2006-03-15",
-      parent_document: [ ],
-      supporting_contracts: [ ]
+  total_pages: "2",
+  created_at: "2015-10-06T04:43:51",
+  contract_id: "1199",
+  resource_raw: [
+    "Oil"
+  ],
+  disclosure_mode: "Corporate",
+  type_of_contract: "Concession Agreement",
+  concession: [
+    {
+      license_name: "",
+      license_identifier: ""
+    }
+  ],
+  contract_name: "Amendment to Poland Petrobaltic B3 Concession Agreement 1994",
+  file_size: 1583692,
+  show_pdf_text: 1,
+  source_url: "http://www.lotos.pl/1610/grupa_kapitalowa/nasze_spolki/lotos_petrobaltic/koncesje/koncesja_b4",
+  open_contracting_id: "ocds-591adf-PL6717919961RC",
+  resource: [
+    "Oil"
+  ],
+  contract_identifier: "Poland B3",
+  word_file: "https://rc-stage.s3-us-west-2.amazonaws.com/1199/1199-amendment-to-poland-petrobaltic-b3-concession-agreement-1994.txt",
+  government_entity: [
+    {
+      entity: "Ministry of Environment, Natural Resources and Forestry",
+      identifier: ""
+    }
+  ],
+  document_type: "Contract",
+  file_url: "https://rc-stage.s3-us-west-2.amazonaws.com/1199/1199-amendment-to-poland-petrobaltic-b3-concession-agreement-1994.pdf",
+  project_identifier: "B3",
+  country: {
+    name: "Poland",
+    code: "PL"
+  },
+  category: [
+    "rc"
+  ],
+  date_retrieval: "2015-10-06",
+  project_title: "",
+  amla_url: "",
+  company: [
+    {
+      jurisdiction_of_incorporation: "PL",
+      open_corporate_id: "",
+      company_address: "",
+      name: "Przedsiębiorstwo Poszukiwań i Eksploatacji Złóż Ropy i Gazu ("
+      Petrobaltic
+      ")",
+      registration_agency: "",
+      company_founding_date: "2001-07-30",
+      company_number: "0000030965",
+      parent_company: "",
+      operator: "1",
+      participation_share: ""
+    }
+  ],
+  signature_year: "1994",
+  language: "pl",
+  signature_date: "1994-07-29",
+  parent_document: [
+    {
+      id: "1193",
+      contract_name: "Poland Petrobaltic B3 Concession Agreement 1994",
+      status: "published"
+    }
+  ],
+  supporting_contracts: []
 }
+
 ```
