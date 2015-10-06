@@ -33,7 +33,6 @@ It gives the metadata of contract like contract title, year of signature, countr
       identifier: String
     }
   ],
-  government_identifier: String,
   type_of_contract: String,
   signature_date: String,
   document_type: String,
