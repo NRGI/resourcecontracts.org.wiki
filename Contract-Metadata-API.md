@@ -27,7 +27,12 @@ It gives the metadata of contract like contract title, year of signature, countr
    },
    resource_law: Array,
    resource: Array,
-   government_entity: String,
+government_entity: [
+{
+entity: String,
+identifier: String
+}
+],
    government_identifier: String,
    type_of_contract: String,
    signature_date: String,
