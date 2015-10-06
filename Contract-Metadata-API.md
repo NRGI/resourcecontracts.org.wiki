@@ -25,7 +25,7 @@ It gives the metadata of contract like contract title, year of signature, countr
   license_name: "",
   license_identifier: ""
   }
-],
+  ],
   contract_identifier: String,
   language: String,
   country: {
