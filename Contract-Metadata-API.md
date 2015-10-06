@@ -20,7 +20,12 @@ It gives the metadata of contract like contract title, year of signature, countr
   contract_id: Integer,
   created_at: String,
   contract_name: String,
-  concession: Array,
+  concession: [
+  {
+  license_name: "",
+  license_identifier: ""
+  }
+],
   contract_identifier: String,
   language: String,
   country: {
