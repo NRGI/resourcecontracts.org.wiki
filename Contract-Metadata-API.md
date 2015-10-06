@@ -1,3 +1,5 @@
+
+***
 It gives the metadata of contract like contract title, year of signature, country and so on.
 
 **Resource URI**
@@ -66,8 +68,20 @@ It gives the metadata of contract like contract title, year of signature, countr
   amla_url: String,
   file_url: String
   total_pages: String,
-  parent_document: Array,
-  supporting_contracts: Array
+  parent_document: [
+    {
+      id: String,
+      contract_name: String,
+      status: String
+    }
+  ],
+  supporting_contracts:[
+    {
+      id: String,
+      contract_name: String,
+      status: String
+    }
+  ],
 }
 ```
 
