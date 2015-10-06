@@ -14,33 +14,34 @@ It gives the metadata of contract like contract title, year of signature, countr
 **Response Attribute**
 
 ```
-{  
-   contract_id: Integer,
-   created_at: String,
-   contract_name: String,
-   concession: Array,    
-   contract_identifier:String,
-   language: String,
-   country: {  
-      code: String,
-      name: String
-   },
-   resource_law: Array,
-   resource: Array,
-government_entity: [
 {
-entity: String,
-identifier: String
-}
-],
-   government_identifier: String,
-   type_of_contract: String,
-   signature_date: String,
-   document_type: String,
-   translation_from_original: String,
-   translation_parent: String,
-   participation_share: String,
-   company: [{  
+  contract_id: Integer,
+  created_at: String,
+  contract_name: String,
+  concession: Array,
+  contract_identifier: String,
+  language: String,
+  country: {
+    code: String,
+    name: String
+  },
+  resource_law: Array,
+  resource: Array,
+  government_entity: [
+    {
+      entity: String,
+      identifier: String
+    }
+  ],
+  government_identifier: String,
+  type_of_contract: String,
+  signature_date: String,
+  document_type: String,
+  translation_from_original: String,
+  translation_parent: String,
+  participation_share: String,
+  company: [
+    {
       name: String,
       jurisdiction_of_incorporation: String,
       registration_agency: String,
@@ -49,25 +50,25 @@ identifier: String
       company_number: String,
       parent_company: String,
       open_corporate_id: String
-   }],
-   license_name: String,
-   license_identifier: String,
-   project_title: String,
-   project_identifier: String,
-   source_url: String,
-   open_contracting_id: String,
-   disclosure_mode: String,
-   date_retrieval: String,
-   category: Array,
-   signature_year: String,
-   file_size: Integer,
-   show_pdf_text: Integer,
-   amla_url: String,
-   file_url: String
-   total_pages: String,
-   parent_document: Array,
-   supporting_contracts: Array
-   
+    }
+  ],
+  license_name: String,
+  license_identifier: String,
+  project_title: String,
+  project_identifier: String,
+  source_url: String,
+  open_contracting_id: String,
+  disclosure_mode: String,
+  date_retrieval: String,
+  category: Array,
+  signature_year: String,
+  file_size: Integer,
+  show_pdf_text: Integer,
+  amla_url: String,
+  file_url: String
+  total_pages: String,
+  parent_document: Array,
+  supporting_contracts: Array
 }
 ```
 
