@@ -14,7 +14,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 |contract_type| It filters the result according to contract type. |
 |company_name| It filters the result according to the company name. |
 |corporate_group| It filters the results according to corporate group. |
-|sort_by|It sorts the result according to country or year.(Optional)|
+|sort_by|It sorts the result according to contract name , contract type , resource , country and year.(Optional)|
 |order|It order the result in ascending (asc) or descending (desc).(optional) |
 |per_page|It limit the search.Default is 25.|
 |from|Offset of next page result.Default is 0.|
