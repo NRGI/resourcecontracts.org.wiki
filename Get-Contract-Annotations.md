@@ -63,7 +63,7 @@ Response Attribute
 
 *Default Request*
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/annotations`
+`curl -GET http://end-point-uri/contract/999/annotations`
 
 Response
 
@@ -120,7 +120,7 @@ HTTP Status Code 200
 ```
 *Filter Request*
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/annotations?page=1`
+`curl -GET http://end-point-uri/contract/999/annotations?page=1`
 
 Response
 
