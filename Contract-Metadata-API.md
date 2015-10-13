@@ -94,7 +94,7 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 Request
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/1199/metadata`
+`curl -GET http://end-point-uri/contract/1199/metadata`
 
 Response
 
