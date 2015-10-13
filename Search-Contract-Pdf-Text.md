@@ -27,7 +27,7 @@ It provides the contract pdf search result for the given contract.
 
 Request
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/977/searchtext?q=Congo`
+`curl -GET http://end-point-uri/contract/977/searchtext?q=Congo`
 
 Response
 
