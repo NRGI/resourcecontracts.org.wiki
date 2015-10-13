@@ -43,7 +43,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 *Default Request*
 
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contracts`
+`curl -GET http://end-point-uri/contracts`
 
 Response
 
@@ -99,7 +99,7 @@ Response
 
 HTTP Status Code 200
 
- `curl -XGET http://rc-elasticsearch.elasticbeanstalk.com/api/contracts?year=2005&country_code=lr&resource=Gold&per_page=5&from=0&sort_by=country&order=desc`
+ `curl -XGET http://end-point-uri/contracts?year=2005&country_code=lr&resource=Gold&per_page=5&from=0&sort_by=country&order=desc`
 
 
 ```
