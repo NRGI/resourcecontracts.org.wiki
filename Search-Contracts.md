@@ -52,7 +52,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET "http://rc-elasticsearch.elasticbeanstalk.com/api/contracts/search?q=co&group=metadata,annotations&year=2006&from=0&per_page=25"`
+`curl -GET "http://end-point-uri/contracts/search?q=co&group=metadata,annotations&year=2006&from=0&per_page=25"`
 
 Response
 
