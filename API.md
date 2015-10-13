@@ -2,6 +2,8 @@
 
 ResourceContracts APIs are based on HTTP methods, which make it easy to write applications. These are GET APIs which retrieves only published contracts information. 
 
+API Endpoint: http://54.173.9.19/api/
+
 [[Get All Contracts | Get All Contracts]] `/contracts`
 
 [[Search All Contracts | Search Contracts]] `/contracts/search`
@@ -13,4 +15,3 @@ ResourceContracts APIs are based on HTTP methods, which make it easy to write ap
 [[Get Contract Text | Get Contract Text]] `/contract/{id}/text?page={page_no}`
 
 [[Search Contract Pdf Text | Search Contract Pdf Text]] `/contract/{id}/searchtext`
-
