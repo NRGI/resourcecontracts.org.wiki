@@ -30,7 +30,7 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 
 *Default Request*
 
-`curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text`
+`curl -GET http://end-point-uri/contract/999/text`
 
 Response
 
@@ -110,7 +110,7 @@ HTTP Status Code 200
 
 *Filter Request*
 
- `curl -GET http://rc-elasticsearch.elasticbeanstalk.com/api/contract/999/text?page=5`
+ `curl -GET http://end-point-uri/contract/999/text?page=5`
 
 Response
 
