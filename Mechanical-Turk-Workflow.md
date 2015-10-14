@@ -33,6 +33,5 @@ The following process is suggested based on the existing MTurk workflow. There w
 2. "Contract Task list" page
  * The task list page will show the the time when each task is created and the worker id who completed the task (if the task is completed). Need to see if we could pull information about the worker who has accepted the task but not submitted yet.
  * Worker id is clickable and will show all the tasks that the worker has completed and time. (later we could see if we could whitelist this worker and auto-approve the task once it completed by that particular worker)
-3. (**new**) "All Tasks" page
- * There will be page with the list of all tasks and in default view, show only those tasks that are completed but not yet approved. Right now we don't have that view and we need to manually check each contract if there are any remaining tasks to take the action on. This should expedite the approval process. Ideally there should be 0 tasks left on any day. 
-
+3. (**new**) "All Tasks" page with filter by task status option
+ * There will be page with the list of all tasks in chronological order. In default view, it will show the tasks that are completed but not yet approved. Right now we don't have that view and we need to manually check each contract if there are any remaining tasks to take the action on. This should expedite the approval process. Ideally there should be 0 tasks left on any day. 
