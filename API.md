@@ -2,7 +2,7 @@
 
 ResourceContracts APIs are based on HTTP methods, which make it easy to write applications. These are GET APIs which retrieves only published contracts information. 
 
-API Endpoint: http://54.173.9.19/api/
+API Endpoint: http://rc-elasticsearch-api.elasticbeanstalk.com/api
 
 [[Get All Contracts | Get All Contracts]] `/contracts`
 
