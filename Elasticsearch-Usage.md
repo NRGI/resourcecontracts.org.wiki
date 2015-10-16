@@ -1,3 +1,5 @@
+## Info
+
 Elasticsearch Endpoint: If you are using ES locally, it will be localhost:9200
 
 Current Index: rc_nrgi1
@@ -8,9 +10,13 @@ Document Types:
 * annotations
 * pdf_text
 
+## Usage 
+
 **Get the document by id**
 
 The get API allows to get a typed JSON document from the index based on its id.  
+
+Usage:
 
 `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
 
@@ -26,7 +32,9 @@ Example:
 
 The search API allows to execute a search query and get back search hits that match the query.
 
-syntax: `curl -XGET localhost:9200/{index_name}/{type_name}/_search?q={search_text}`
+Usage:
+
+`curl -XGET localhost:9200/{index_name}/{type_name}/_search?q={search_text}`
 
 Example: 
 
