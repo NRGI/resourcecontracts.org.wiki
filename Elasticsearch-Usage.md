@@ -5,6 +5,7 @@ syntax: `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
 
 
 Example:
+
 index_name : rc_nrgi
 
 type_name : metadata,pdf_text,annotations
@@ -20,4 +21,12 @@ type_name : metadata,pdf_text,annotations
 The search API allows to execute a search query and get back search hits that match the query.
 
 syntax: `curl -XGET localhost:9200/{index_name}/{type_name}/_search?q={search_text}`
+
+Example: 
+   `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=mining` 
+    It get all the metadata document of matched search text.
+    
+    `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
+    It get all the document of metadata where metadata.contract_name has 'mining' text.
+
 
