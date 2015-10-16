@@ -28,7 +28,7 @@ Example:
     =>It get all the metadata document of matched search text.
     
 
-    `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
+    curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining
      =>It get all the document of metadata where metadata.contract_name has 'mining' text.
 
 
