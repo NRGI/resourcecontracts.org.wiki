@@ -30,6 +30,7 @@ The following process is suggested based on the existing MTurk workflow. There w
  * The contract list page will show when the contract is sent to Mturk, so it gives the idea about how many days it has been since the contract is sent to MTurk. 
  * It will show the name of the uploader who sent the contract to Mturk, which can be seen now in the Activity Logs only.
  * It will show the tasks that have been completed but action not taken yet and if there are any such numbers, that will get highlighted.
+ * It will show the contract category (RC or OLC) for the researchers to review the MTurk pages quickly. Could be included as a part of filter options as well.
 2. "Contract Task list" page
  * The task list page will show the the time when each task is created and the worker id who completed the task (if the task is completed). Need to see if we could pull information about the worker who has accepted the task but not submitted yet.
  * Worker id is clickable and will show all the tasks that the worker has completed and time. (later we could see if we could whitelist this worker and auto-approve the task once it completed by that particular worker)
