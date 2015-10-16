@@ -30,22 +30,25 @@ syntax: `curl -XGET localhost:9200/{index_name}/{type_name}/_search?q={search_te
 
 Example: 
 
-   `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=mining`
-    =>It get all the metadata document of matched search text.
+`curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=mining`
+=>It get all the metadata document of matched search text.
     
 
-    `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
-    =>It get all the document of metadata where metadata.contract_name has 'mining' text.
+`curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
+
+=> gets all the document of metadata where metadata.contract_name has 'mining' text.
 
 **Query**
 
 Example:
    
-      `curl 'localhost:9200/rc_nrgi/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
-      =>Get all the metadata of specific country
+`curl 'localhost:9200/rc_nrgi/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
+
+=> gets all the metadata of specific country
       
-     `curl 'localhost:9200/rc_nrgi/pdf_text/_search?pretty' -d '{"query":{"term":{"contract_id":679}}}'`
-     =>Get all the pdf text of specific contract_id
+`curl 'localhost:9200/rc_nrgi/pdf_text/_search?pretty' -d '{"query":{"term":{"contract_id":679}}}'`
+
+=> gets all the pdf text of specific contract_id
      
 
 
