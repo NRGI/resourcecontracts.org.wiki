@@ -36,8 +36,9 @@ Example:
 
 Example:
    
-      Get all the metadata of specific country
       `curl 'localhost:9200/rc_nrgi/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
-
-     Get all the pdf text of specific contract_id
+      =>Get all the metadata of specific country
+      
      `curl 'localhost:9200/rc_nrgi/pdf_text/_search?pretty' -d '{"query":{"term":{"contract_id":679}}}'`
+     =>Get all the pdf text of specific contract_id
+     
