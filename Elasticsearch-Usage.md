@@ -1,3 +1,13 @@
 **Get the document by id**
+The get API allows to get a typed JSON document from the index based on its id.  
 
-`curl localhost:9200/{index_name}/{type_name}/{id}`
+ie `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
+
+
+Example:
+index_name : rc_nrgi
+type_name : metadata,pdf_text,annotations
+
+`curl -XGET localhost:9200/rc_nrgi/metadata/1`
+`curl -XGET localhost:9200/rc_nrgi/pdf_text/1`
+`curl -XGET localhost:9200/rc_nrgi/annotations/1`
