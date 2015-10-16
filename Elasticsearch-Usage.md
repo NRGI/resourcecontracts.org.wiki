@@ -1,6 +1,6 @@
 **Get the document by id**
 
-Elasticsearch EndPoint : localhosT:9200
+Elasticsearch EndPoint : localhost:9200
 
 The get API allows to get a typed JSON document from the index based on its id.  
 
