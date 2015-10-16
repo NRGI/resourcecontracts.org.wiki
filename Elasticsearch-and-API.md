@@ -5,4 +5,4 @@ All the contracts when published are indexed in Elasticsearch which are then ser
 
 [Contract published](https://github.com/NRGI/resourcecontracts.org) -> [Index API](https://github.com/younginnovations/resourcecontracts-elasticsearch) -> [Elasticsearch](https://aws.amazon.com/elasticsearch-service/) -> [RC API](https://github.com/younginnovations/resourcecontracts-api)
 
-[Elasticsearch Usage]
+[[Elasticsearch Usage]]
