@@ -1,4 +1,5 @@
 **Get the document by id**
+
 The get API allows to get a typed JSON document from the index based on its id.  
 
 syntax: `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
@@ -36,4 +37,7 @@ Example:
 Example:
    
       Get all the metadata of specific country
-      `curl 'localhost:9200/nrgitest4/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
+      `curl 'localhost:9200/rc_nrgi/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
+
+     Get all the pdf text of specific contract_id
+     `curl 'localhost:9200/rc_nrgi/pdf_text/_search?pretty' -d '{"query":{"term":{"contract_id":679}}}'`
