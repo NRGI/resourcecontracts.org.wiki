@@ -25,12 +25,10 @@ syntax: `curl -XGET localhost:9200/{index_name}/{type_name}/_search?q={search_te
 Example: 
 
    `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=mining`
-
-    It get all the metadata document of matched search text.
+    =>It get all the metadata document of matched search text.
     
 
     `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
-
-    It get all the document of metadata where metadata.contract_name has 'mining' text.
+     =>It get all the document of metadata where metadata.contract_name has 'mining' text.
 
 
