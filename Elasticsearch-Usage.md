@@ -31,4 +31,9 @@ Example:
     `curl -XGET localhost:9200/rc_nrgi/metadata/_search?q=metadata.contract_name:mining`
     =>It get all the document of metadata where metadata.contract_name has 'mining' text.
 
+**Query**
 
+Example:
+   
+      Get all the metadata of specific country
+      `curl 'localhost:9200/nrgitest4/metadata/_search?pretty' -d '{"query":{"term":      {"metadata.country.code":"dz"}}}'`
