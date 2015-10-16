@@ -1,5 +1,7 @@
 **Get the document by id**
 
+Elasticsearch EndPoint : localhosT:9200
+
 The get API allows to get a typed JSON document from the index based on its id.  
 
 syntax: `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
@@ -42,5 +44,6 @@ Example:
      `curl 'localhost:9200/rc_nrgi/pdf_text/_search?pretty' -d '{"query":{"term":{"contract_id":679}}}'`
      =>Get all the pdf text of specific contract_id
      
+
 
 For more information go to [Elasticsearch documentation](https://www.elastic.co/) .
