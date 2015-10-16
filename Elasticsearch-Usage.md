@@ -1,17 +1,20 @@
-**Get the document by id**
+Elasticsearch Endpoint: If you are using ES locally, it will be localhost:9200
 
-Elasticsearch EndPoint : localhost:9200
+Current Index: rc_nrgi1
+
+Document Types: 
+
+* metadata
+* annotations
+* pdf_text
+
+**Get the document by id**
 
 The get API allows to get a typed JSON document from the index based on its id.  
 
-syntax: `curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
-
+`curl -XGET 'localhost:9200/{index_name}/{type_name}/{id}'`
 
 Example:
-
-index_name : rc_nrgi
-
-type_name : metadata,pdf_text,annotations
 
 `curl -XGET localhost:9200/rc_nrgi/metadata/1`
 
