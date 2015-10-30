@@ -1,5 +1,7 @@
 The following process is suggested based on the existing MTurk workflow. There were several shortcomings which make it difficult to complete the transcriptions for the contracts quickly. 
 
+See flow [here](https://docs.google.com/drawings/d/1hD2fSWYq-6J_hVmF7mIfZRARSUXAD5Ub4tgGWRQ8g10/edit)
+
 ## Current MTurk workflow
 
 (As of Oct 14, 2015)
