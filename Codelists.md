@@ -1,5 +1,3 @@
-This page lists the issues and the documents where the codelists are maintained. 
-
 ### Type of contracts 
 
 https://docs.google.com/spreadsheets/d/1tRRcib0VNynipkk83m4Be1vRaSslCKHzoIxmmC1oPLQ/edit#gid=0
