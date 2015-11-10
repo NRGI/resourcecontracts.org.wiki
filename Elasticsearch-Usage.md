@@ -2,7 +2,7 @@
 
 Elasticsearch Endpoint: If you are using ES locally, it will be localhost:9200
 
-Current Index: rc_nrgi1
+Current Index: rc_nrgi2
 
 Document Types: 
 
