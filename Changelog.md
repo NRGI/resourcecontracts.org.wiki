@@ -1,7 +1,5 @@
 #### Sprint 11A
 
-[See all the issues](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
-
 Major Changes
 
 * Implemented Associated Document Workflow, associated documents now pull metadata info from the parent contract [#624](../issues/624)
@@ -10,7 +8,7 @@ Major Changes
 * Mturk Interface and process improvement #632
  * Auto-email when the Mturk balance gets below $50 #549
  * Setup MTurk HIT price to 30 cents #608
-* Implement new CMS editor for subsite pages #619
+* Setup new CMS editor for subsite pages #619
 * Contracts CSV download now includes all the fields and annotations if selected #607
 * Subsite UI fixes
  * sorting countries/resources #663, #652
@@ -22,13 +20,16 @@ Major Changes
 * API fixes
  * API search query now allows / and other chars #591
 * Data/codelist errors/fixes
- * Resource list fix #629
- * Fixing annotations page #572
+ * Resource list fix and 2 resources deleted from the list #629
+ * Manually fixed pages for annotations for one OLC contract #572
  * Changed "corporate" to "company" in disclosure mode #558 
 * Admin section
  * Enabled text box for "other" in disclosure mode #558
  * Enabled text box for "other" in corporate group #329
  * Activity logs is now hyperlinked to appropriate contracts #515
+
+[See all the issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
+
 
  
 
