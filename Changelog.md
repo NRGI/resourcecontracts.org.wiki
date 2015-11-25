@@ -28,7 +28,7 @@ Major Changes
  * Enabled text box for "other" in corporate group #329
  * Activity logs is now hyperlinked to appropriate contracts #515
 
-[See all the issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
+[See all Sprint 11A issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
 
 
  
