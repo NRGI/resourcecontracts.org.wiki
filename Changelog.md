@@ -4,7 +4,7 @@
 
 Major Changes
 
-* Implemented Associated Document Workflow [#624](../issues/624)
+* Implemented Associated Document Workflow, associated documents now pull metadata info from the parent contract [#624](../issues/624)
  * OCID generation for main contracts and associated documents #583
 * Contracts Import template includes all the metadata fields #585
 * Mturk Interface and process improvement #632
@@ -15,4 +15,21 @@ Major Changes
 * Subsite UI fixes
  * sorting countries/resources #663, #652
  * PDF/word download visibility based on show-pdf-text option #674
+ * Links fixes in resource/country pages #592
+ * Fix safari bug #591
+ * Font size change based on the screensize #545
+ * Other minor UI fixes #616, #594 
+* API fixes
+ * API search query now allows / and other chars #591
+* Data/codelist errors/fixes
+ * Resource list fix #629
+ * Fixing annotations page #572
+ * Changed "corporate" to "company" in disclosure mode #558 
+* Admin section
+ * Enabled text box for "other" in disclosure mode #558
+ * Enabled text box for "other" in corporate group #329
+ * Activity logs is now hyperlinked to appropriate contracts #515
+
+ 
+
  
