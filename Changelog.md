@@ -27,6 +27,7 @@ Major Changes
  * Enabled text box for "other" in disclosure mode #558
  * Enabled text box for "other" in corporate group #329
  * Activity logs now hyperlinked to appropriate contracts #515
+ * Added more mandatory metadata fields #59
 
 [See all Sprint 11A issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
 
