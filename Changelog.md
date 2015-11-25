@@ -5,7 +5,7 @@ Major Changes
 * Implemented Associated Document Workflow, associated documents now pull metadata info from the parent contract [#624](../issues/624)
  * OCID generation for main contracts and associated documents #583
 * Contracts Import template includes all the metadata fields #585
-* Mturk Interface and process improvement #632
+* Mturk Interface and process improvement as per the proposed [workflow](https://github.com/NRGI/resourcecontracts.org/wiki/Mechanical-Turk-Workflow) #632
  * Auto-email when the Mturk balance gets below $50 #549
  * Setup MTurk HIT price to 30 cents #608
 * Setup new CMS editor for subsite pages #619
