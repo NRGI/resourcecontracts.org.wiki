@@ -14,7 +14,7 @@ Major Changes
  * sorting countries/resources #663, #652
  * PDF/word download visibility based on show-pdf-text option #674
  * Links fixes in resource/country pages #592
- * Fix safari bug #591
+ * Fixed safari bug #591
  * Font size change based on the screensize #545
  * Other minor UI fixes #616, #594 
 * API fixes
@@ -26,7 +26,7 @@ Major Changes
 * Admin section
  * Enabled text box for "other" in disclosure mode #558
  * Enabled text box for "other" in corporate group #329
- * Activity logs is now hyperlinked to appropriate contracts #515
+ * Activity logs now hyperlinked to appropriate contracts #515
 
 [See all Sprint 11A issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
 
