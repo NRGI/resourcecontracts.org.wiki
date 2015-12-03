@@ -44,11 +44,13 @@ Major Changes
  * Included localized instructions in HIT transcription page #553, #690
 * Metadata related
  * Added new metadata Land Matrix ID and Land Matrix Page for OLC only #684
+ * Added new metadata Note (Description) to describe the contract #605
 * Subsite UI fixes
  * Few metadata fields hidden from OLC site #684
  * Land Matrix ID and Land Matrix Page displayed in the subsite for OLC only and also updated the CSV download to include the Land Matrix ID and Page #684
+ * Note (Description) field displayed in the contract view and contract summary page #605
  * Added reset button in the Advanced search to remove the selections if any #333
 * API fixes
  * Updated API to include Land Matrix ID and Deal Number #684
-
+ * Updated API to include the Note field #605
 
