@@ -38,10 +38,12 @@ Major Changes
 
 Major Changes
 
+* Admin
+ * Separate commenting feature for metadata and annotations in the admin during data entry process #101
 * Mechanical Turk
  * Included localized instructions in HIT transcription page #553, #690
-* Metadata 
- * Added Land Matrix ID and Land Matrix Page in the metadata for OLC only #684
+* Metadata related
+ * Added new metadata Land Matrix ID and Land Matrix Page for OLC only #684
 * Subsite UI fixes
  * Few metadata fields hidden from OLC site #684
  * Land Matrix ID and Land Matrix Page displayed in the subsite for OLC only and also updated the CSV download to include the Land Matrix ID and Page #684
