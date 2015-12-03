@@ -33,3 +33,20 @@ Major Changes
  * Added more mandatory metadata fields [#59](../issues/59)
 
 [See all Sprint 11A issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
+
+#### Sprint 11B
+
+Major Changes
+
+* Mechanical Turk
+ * Included localized instructions in HIT transcription page #553, #690
+* Metadata 
+ * Added Land Matrix ID and Land Matrix Page in the metadata for OLC only #684
+* Subsite UI fixes
+ * Few metadata fields hidden from OLC site #684
+ * Land Matrix ID and Land Matrix Page displayed in the subsite for OLC only and also updated the CSV download to include the Land Matrix ID and Page #684
+ * Added reset button in the Advanced search to remove the selections if any #333
+* API fixes
+ * Updated API to include Land Matrix ID and Deal Number #684
+
+
