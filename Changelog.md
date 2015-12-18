@@ -56,6 +56,7 @@ Major Changes
  * Updated the mobile view for the contract view page #689
  * Minor UI fixes like comma #699
  * OLC frontpage image/style finalized and fixed #479
+ * Js optimized in contract view page #485
 * API fixes
  * Updated API to include Land Matrix ID and Deal Number #684
  * Updated API to include the Note field #605
