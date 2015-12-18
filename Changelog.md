@@ -39,28 +39,27 @@ Major Changes
 Major Changes
 
 * Admin
- * Separate commenting feature for metadata and annotations in the admin during data entry process #101
- * Configuration updates in the server to fix the large file upload #718
- * CSV download enabled in Admin #676
- * Bug fixed in Contract Quality issue #661
+ * Separate commenting feature for metadata and annotations in the admin during data entry process [#101](../issues/101)
+ * Configuration updates in the server to fix the large file upload [#718](../issues/718)
+ * CSV download enabled in Admin [#676](../issues/676)
+ * Bug fixed in Contract Quality issue [#661](../issues/661)
 * Mechanical Turk
- * Included localized instructions in HIT transcription page #553, #690
+ * Included localized instructions in HIT transcription page [#553](../issues/553), [#690](../issues/690)
 * Metadata related
- * Added new metadata Land Matrix ID and Land Matrix Page for OLC only #684
- * Added new metadata Note (Description) to describe the contract #605
+ * Added new metadata Land Matrix ID and Land Matrix Page for OLC only [#684](../issues/684)
+ * Added new metadata Note (Description) to describe the contract [#605](../issues/605)
 * Subsite fixes
- * Few metadata fields hidden from OLC site #684
- * Land Matrix ID and Land Matrix Page displayed in the subsite for OLC only and also updated the CSV download to include the Land Matrix ID and Page #684
- * Note (Description) field displayed in the contract view and contract summary page #605
- * Added reset button in the Advanced search to remove the selections if any #333
- * Message updated in case of system down #547
- * Updated the mobile view for the contract view page #689
- * Minor UI fixes like comma #699
- * OLC frontpage image/style finalized and fixed #479
- * Js optimized in contract view page #485
+ * Few metadata fields hidden from OLC site [#684](../issues/684)
+ * Land Matrix ID and Land Matrix Page displayed in the subsite for OLC only and also updated the CSV download to include the Land Matrix ID and Page [#684](../issues/684)
+ * Note (Description) field displayed in the contract view and contract summary page [#605](../issues/605)
+ * Added reset button in the Advanced search to remove the selections if any [#333](../issues/333)
+ * Message updated in case of system down [#547](../issues/547)
+ * Updated the mobile view for the contract view page [#689](../issues/689)
+ * Minor UI fixes like comma [#699](../issues/699)
+ * OLC frontpage image/style finalized and fixed [#479](../issues/479)
+ * Js optimized in contract view page [#485](../issues/485)
 * API fixes
- * Updated API to include Land Matrix ID and Deal Number #684
- * Updated API to include the Note field #605
+ * Updated API to include Land Matrix ID and Deal Number [#684](../issues/684)
+ * Updated API to include the Note field [#605](../issues/605)
 * Data fixes
- * Contracts with no document type mentioned now tagged as Contract #707
- 
+ * Contracts with no document type mentioned now tagged as Contract [#707](../issues/707)
