@@ -42,6 +42,7 @@ Major Changes
  * Separate commenting feature for metadata and annotations in the admin during data entry process #101
  * Configuration updates in the server to fix the large file upload #718
  * CSV download enabled in Admin #676
+ * Bug fixed in Contract Quality issue #661
 * Mechanical Turk
  * Included localized instructions in HIT transcription page #553, #690
 * Metadata related
