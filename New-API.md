@@ -6,9 +6,9 @@ API Endpoint: http://rc-api-stage.elasticbeanstalk.com/api
 
 [[Get All Contracts | Get-All-Contracts-(new)]] `/contracts`
 
-[[Search All Contracts | Search Contracts]] `/contracts/search`
+[[Search All Contracts | Search--Contracts-(New)]] `/contracts/search`
 
-[[Get Contract Metadata | Contract Metadata API]] `/contract/{id}/metadata`
+[[Get Contract Metadata | Contract-Metadata-API-(New)]] `/contract/{id}/metadata`
 
 [[Get Contract Annotations | Get Contract Annotations]] `contract/{id}/annotations?page={page_no}`
 
