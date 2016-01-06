@@ -62,70 +62,81 @@ Response
 HTTP Status Code 200
 
 ```
-{  
-   "total":2,
-   "per_page":25,
-   "from":"0",
-   "country":{  
-      "1":"CO",
-      "0":"KH"
-   		},
-   "year":[  
-      2006
-   ],
-   "resource":{  
-      "1":"Hydrocarbons",
-      "0":"Teak (Tectona grandis)"
-   },
-   "results":[  
-      {  
-         "contract_id":1025,
-         "contract_name":"Global Agricultural Development (Cambodia) Co Ltd_Cambodia",
-         "signature_year":2006,
-         "contract_type":"Concession",
-         "resource":[  
-            "Teak (Tectona grandis)"
-         ],
-         "country":"KH",
-         "file_size":512637,
-         "language":"en",
-         "group":[  
-            "Metadata"
-         ],
-         "text":"",
-         "annotations":"",
-         "metadata":") Co<\/strong>"
-      },
-      {  
-         "contract_id":776,
-         "contract_name":"ANH, Harken - Colombia, 2006",
-         "signature_year":2006,
-         "contract_type":"Service Contract",
-         "resource":[  
-            "Hydrocarbons"
-         ],
-         "country":"CO",
-         "file_size":289135,
-         "language":"en",
-         "group":[  
-            "Metadata"
-         ],
-         "text":"",
-         "annotations":"",
-         "metadata":" CO<\/strong>"
-      }
-   ],
-   "contract_type":[  
-      "Concession",
-      "Service Contract"
-   ],
-   "company_name":[  
-      "Global Agricultural Development (Cambodia) Co"
-   ],
-   "corporate_group":[  
-
-   ]
-   
+{
+  "total": 2,
+  "country": [
+    "CD"
+  ],
+  "year": [
+    2006
+  ],
+  "resource": [
+    "Cobalt",
+    "Copper"
+  ],
+  "results": [
+    {
+      "id": 1359,
+      "open_contracting_id": "ocds-591adf-CD5243111554RC",
+      "name": "DRC, G\u00e9camines, COVEC [COMILU] - Luisha - JVA, 2006",
+      "year_signed": 2006,
+      "contract_type": [
+        "Joint Venture Agreement"
+      ],
+      "resource": [
+        "Cobalt",
+        "Copper"
+      ],
+      "country_code": "CD",
+      "language": "fr",
+      "category": [
+        "rc"
+      ],
+      "is_ocr_reviewed": 1,
+      "group": [
+        "Metadata"
+      ],
+      "text": "",
+      "annotations": "",
+      "metadata": " B.P. 450, Lubumbashi, DRC 453 -1 China<\/strong> National"
+    },
+    {
+      "id": 1381,
+      "open_contracting_id": "ocds-591adf-CD7534919628RC",
+      "name": "DRC, Sodimico, Western Mining - Kimpe Sud-Nord et Interm\u00e9diaire - JVA, 2006",
+      "year_signed": 2006,
+      "contract_type": [
+        "Joint Venture Agreement"
+      ],
+      "resource": [
+        "Cobalt",
+        "Copper"
+      ],
+      "country_code": "CD",
+      "language": "fr",
+      "category": [
+        "rc"
+      ],
+      "is_ocr_reviewed": 1,
+      "group": [
+        "Metadata"
+      ],
+      "text": "",
+      "annotations": "",
+      "metadata": " Street Xining, Qinghai Beijing, China<\/strong> -1 Kimpe Sud"
+    }
+  ],
+  "contract_type": [
+    "Joint Venture Agreement"
+  ],
+  "company_name": {
+    "1": "China National Overseas Engineering Corporation",
+    "0": "G\u00e9n\u00e9rale des Carri\u00e8res et des Mines",
+    "2": "Soci\u00e9t\u00e9 de D\u00e9veloppement Industriel et Minier du Congo",
+    "3": "Western MIning Sprl"
+  },
+  "corporate_group": [],
+  "from": "0",
+  "per_page": "25"
 }
-
 ```
