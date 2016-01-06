@@ -54,46 +54,50 @@ HTTP Status Code 200
 
 ```
 {
-	total: 2,
-	per_page: 25,
-	from: 0,
-	results: [
-				{
-					contract_id: 1,
-					contract_name: "Iraqi Kurdistan Akri-Bijeel-Block Kalegran LTD PSC",
-					country: "Iraq",
-					country_code: "IQ",
-					signature_date: "2007-11-06",
-					contract_type: "Production or Profit Sharing Agreement",
-					language: "en",
-					resources: [
-					"Hydrocarbons"
-					],
-					file_size: 10871673,
-					category: [
-					"rc"
-					]
-				},
-				{
-					contract_id: 2,
-					contract_name: "Group ZETAH, Procedure Comptable - Congo-Brazzaville, 1996",
-					country: "Congo",
-					country_code: "CG",
-					signature_date: null,
-					contract_type: "Production Sharing Contract",
-					language: "en",
-					resources: [
-					"Hydrocarbons"
-					],
-					file_size: 8836254,
-					category: [
-					"rc"
-					]
-				}
-			]
-}				
-
-
+  "total": 2,
+  "per_page": 25,
+  "from": 0,
+  "results": [
+    {
+      "id": 701,
+      "open_contracting_id": "ocds-591adf-SL0498783225RC",
+      "name": "African Minerals, Tonkolili, Sierra Leone, 2010",
+      "country_code": "SL",
+      "year_signed": 2010,
+      "date_signed": "2010-06-08",
+      "contract_type": [
+        "Concession Agreement"
+      ],
+      "language": "en",
+      "resource": [
+        "Iron Ore"
+      ],
+      "category": [
+        "rc"
+      ],
+      "is_ocr_reviewed": 1
+    },
+    {
+      "id": 698,
+      "open_contracting_id": "ocds-591adf-SL8360674726RC",
+      "name": "London Mining Company Limited, Sierra Leone, 2012",
+      "country_code": "SL",
+      "year_signed": 2012,
+      "date_signed": "2014-03-02",
+      "contract_type": [
+        "-"
+      ],
+      "language": "en",
+      "resource": [
+        "Iron Ore"
+      ],
+      "category": [
+        "rc"
+      ],
+      "is_ocr_reviewed": 1
+    }
+}
+  
 ```
 
 *Parameterized Request*
