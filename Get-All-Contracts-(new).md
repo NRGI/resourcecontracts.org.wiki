@@ -1,0 +1,1 @@
+We will teach how to get all contracts.
