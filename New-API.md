@@ -4,7 +4,7 @@ ResourceContracts APIs are based on HTTP methods, which make it easy to write ap
 
 API Endpoint: http://rc-api-stage.elasticbeanstalk.com/api
 
-[[Get All Contracts | Get All Contracts]] `/contracts`
+[[Get All Contracts | Get-All-Contracts-(new)]] `/contracts`
 
 [[Search All Contracts | Search Contracts]] `/contracts/search`
 
