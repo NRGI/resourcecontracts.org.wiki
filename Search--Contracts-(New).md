@@ -55,7 +55,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET "http://end-point-uri/contracts/search?q=co&group=metadata,annotations&year=2006&from=0&per_page=25"`
+`curl -GET "http://end-point-uri/contracts/search?group=metadata,annotations,text&country_code=ph&per_page=2"`
 
 Response
 
@@ -63,80 +63,77 @@ HTTP Status Code 200
 
 ```
 {
-  "total": 2,
-  "country": [
-    "CD"
+  total: 93,
+  country: [
+    "PH"
   ],
-  "year": [
-    2006
+  year: [
+    1999,
+    2001
   ],
-  "resource": [
-    "Cobalt",
-    "Copper"
+  resource: [
+    "Copper",
+    "Gold",
+    "Silver"
   ],
-  "results": [
+  results: [
     {
-      "id": 1359,
-      "open_contracting_id": "ocds-591adf-CD5243111554RC",
-      "name": "DRC, G\u00e9camines, COVEC [COMILU] - Luisha - JVA, 2006",
-      "year_signed": 2006,
-      "contract_type": [
-        "Joint Venture Agreement"
+      id: 1084,
+      open_contracting_id: "ocds-591adf-PH3030287885RC",
+      name: "Johson Gold Mining Corporation - Annex of MPSA No. 139-99-V, 1999",
+      year_signed: 1999,
+      contract_type: [
+        "Production or Profit Sharing Agreement"
       ],
-      "resource": [
-        "Cobalt",
-        "Copper"
+      resource: [
+        "Copper",
+        "Gold",
+        "Silver"
       ],
-      "country_code": "CD",
-      "language": "fr",
-      "category": [
+      country_code: "PH",
+      language: "en",
+      category: [
         "rc"
       ],
-      "is_ocr_reviewed": 1,
-      "group": [
-        "Metadata"
-      ],
-      "text": "",
-      "annotations": "",
-      "metadata": " B.P. 450, Lubumbashi, DRC 453 -1 China<\/strong> National"
+      is_ocr_reviewed: 1,
+      group: [ ],
+      text: "",
+      annotations: "",
+      metadata: ""
     },
     {
-      "id": 1381,
-      "open_contracting_id": "ocds-591adf-CD7534919628RC",
-      "name": "DRC, Sodimico, Western Mining - Kimpe Sud-Nord et Interm\u00e9diaire - JVA, 2006",
-      "year_signed": 2006,
-      "contract_type": [
-        "Joint Venture Agreement"
+      id: 1185,
+      open_contracting_id: "ocds-591adf-PH6493643447RC",
+      name: "Rapu-Rapu Minerals, Incorporated - MPSA No. 168-2001-V, 2001",
+      year_signed: 2001,
+      contract_type: [
+        "Production or Profit Sharing Agreement"
       ],
-      "resource": [
-        "Cobalt",
-        "Copper"
+      resource: [
+        "Copper",
+        "Gold"
       ],
-      "country_code": "CD",
-      "language": "fr",
-      "category": [
+      country_code: "PH",
+      language: "en",
+      category: [
         "rc"
       ],
-      "is_ocr_reviewed": 1,
-      "group": [
-        "Metadata"
-      ],
-      "text": "",
-      "annotations": "",
-      "metadata": " Street Xining, Qinghai Beijing, China<\/strong> -1 Kimpe Sud"
+      is_ocr_reviewed: 1,
+      group: [ ],
+      text: "",
+      annotations: "",
+      metadata: ""
     }
   ],
-  "contract_type": [
-    "Joint Venture Agreement"
+  contract_type: [
+    "Production or Profit Sharing Agreement"
   ],
-  "company_name": {
-    "1": "China National Overseas Engineering Corporation",
-    "0": "G\u00e9n\u00e9rale des Carri\u00e8res et des Mines",
-    "2": "Soci\u00e9t\u00e9 de D\u00e9veloppement Industriel et Minier du Congo",
-    "3": "Western MIning Sprl"
-  },
-  "corporate_group": [],
-  "from": "0",
-  "per_page": "25"
+  company_name: [
+    "Johson Gold Mining Corporation",
+    "Rapu-Rapu Minerals Incorporated"
+  ],
+  corporate_group: [ ],
+  from: 0,
+  per_page: "2"
 }
 ```
