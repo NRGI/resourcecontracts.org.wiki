@@ -38,7 +38,8 @@ It gives all the contracts in the system with the basic metadata. The purpose is
          "is_ocr_reviewed":Boolean
       }
    ]
-}```
+}
+```
 
 **HTTP GET**
 
