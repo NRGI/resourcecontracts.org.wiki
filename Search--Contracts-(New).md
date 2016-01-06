@@ -22,30 +22,33 @@ It searches query term in the all the contracts metadata, annotation and text an
 **Response Attribute**
 
 ```
-{  
-   country: Array,
-   year: Array,
-   resource: Array
-   results: [{  
-      contract_id: String,
-      contract_name:String,
-      signature_year: String,
-      contract_type: String,
-      resource: Array 
-      country: String,
-      file_size: Integer,
+{
+  total: integer,
+  country: Array,
+  year: Array,
+  resource: Array,
+  results: [
+    {
+      id: Integer,
+      open_contracting_id: String,
+      name: String,
+      year_signed: Integer,
+      contract_type: Array,
+      resource: Array,
+      country_code: String,
       language: String,
+      category: Array,
+      is_ocr_reviewed: Integer,
       group: Array,
       text: String,
       annotations: String,
       metadata: String
-   }],
-   contract_type: Array,
-   company_name: Array,
-   corporate_group: Array, 
-   per_page: Integer,
-   total: Integer,
-   from: Integer
+    },
+  contract_type: Array,
+  company_name: Array,
+  corporate_group: Array,
+  from: Integer,
+  per_page: Integer
 }
 ```
 **HTTP GET**
