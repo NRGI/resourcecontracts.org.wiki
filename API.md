@@ -15,3 +15,5 @@ API Endpoint: http://api.resourcecontracts.org
 [[Get Contract Text | Get Contract Text]] `/contract/{id}/text?page={page_no}`
 
 [[Search Contract Pdf Text | Search Contract Pdf Text]] `/contract/{id}/searchtext`
+
+[[New | new]]
