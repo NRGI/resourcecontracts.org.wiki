@@ -22,107 +22,118 @@ It searches query term in the all the contracts metadata, annotation and text an
 **Response Attribute**
 
 ```
-{  
-   country: Array,
-   year: Array,
-   resource: Array
-   results: [{  
-      contract_id: String,
-      contract_name:String,
-      signature_year: String,
-      contract_type: String,
-      resource: Array 
-      country: String,
-      file_size: Integer,
+{
+  total: integer,
+  country: Array,
+  year: Array,
+  resource: Array,
+  results: [
+    {
+      id: Integer,
+      open_contracting_id: String,
+      name: String,
+      year_signed: Integer,
+      contract_type: Array,
+      resource: Array,
+      country_code: String,
       language: String,
+      category: Array,
+      is_ocr_reviewed: Integer,
       group: Array,
       text: String,
       annotations: String,
       metadata: String
-   }],
-   contract_type: Array,
-   company_name: Array,
-   corporate_group: Array, 
-   per_page: Integer,
-   total: Integer,
-   from: Integer
+    },
+  contract_type: Array,
+  company_name: Array,
+  corporate_group: Array,
+  from: Integer,
+  per_page: Integer
 }
 ```
 **HTTP GET**
 
 Request
 
-`curl -GET "http://end-point-uri/contracts/search?q=co&group=metadata,annotations&year=2006&from=0&per_page=25"`
+`curl -GET "http://end-point-uri/contracts/search?group=metadata,annotations,text&country_code=ph&per_page=2"`
 
 Response
 
 HTTP Status Code 200
 
 ```
-{  
-   "total":2,
-   "per_page":25,
-   "from":"0",
-   "country":{  
-      "1":"CO",
-      "0":"KH"
-   		},
-   "year":[  
-      2006
-   ],
-   "resource":{  
-      "1":"Hydrocarbons",
-      "0":"Teak (Tectona grandis)"
-   },
-   "results":[  
-      {  
-         "contract_id":1025,
-         "contract_name":"Global Agricultural Development (Cambodia) Co Ltd_Cambodia",
-         "signature_year":2006,
-         "contract_type":"Concession",
-         "resource":[  
-            "Teak (Tectona grandis)"
-         ],
-         "country":"KH",
-         "file_size":512637,
-         "language":"en",
-         "group":[  
-            "Metadata"
-         ],
-         "text":"",
-         "annotations":"",
-         "metadata":") Co<\/strong>"
-      },
-      {  
-         "contract_id":776,
-         "contract_name":"ANH, Harken - Colombia, 2006",
-         "signature_year":2006,
-         "contract_type":"Service Contract",
-         "resource":[  
-            "Hydrocarbons"
-         ],
-         "country":"CO",
-         "file_size":289135,
-         "language":"en",
-         "group":[  
-            "Metadata"
-         ],
-         "text":"",
-         "annotations":"",
-         "metadata":" CO<\/strong>"
-      }
-   ],
-   "contract_type":[  
-      "Concession",
-      "Service Contract"
-   ],
-   "company_name":[  
-      "Global Agricultural Development (Cambodia) Co"
-   ],
-   "corporate_group":[  
-
-   ]
-   
+{
+  total: 93,
+  country: [
+    "PH"
+  ],
+  year: [
+    1999,
+    2001
+  ],
+  resource: [
+    "Copper",
+    "Gold",
+    "Silver"
+  ],
+  results: [
+    {
+      id: 1084,
+      open_contracting_id: "ocds-591adf-PH3030287885RC",
+      name: "Johson Gold Mining Corporation - Annex of MPSA No. 139-99-V, 1999",
+      year_signed: 1999,
+      contract_type: [
+        "Production or Profit Sharing Agreement"
+      ],
+      resource: [
+        "Copper",
+        "Gold",
+        "Silver"
+      ],
+      country_code: "PH",
+      language: "en",
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1,
+      group: [ ],
+      text: "",
+      annotations: "",
+      metadata: ""
+    },
+    {
+      id: 1185,
+      open_contracting_id: "ocds-591adf-PH6493643447RC",
+      name: "Rapu-Rapu Minerals, Incorporated - MPSA No. 168-2001-V, 2001",
+      year_signed: 2001,
+      contract_type: [
+        "Production or Profit Sharing Agreement"
+      ],
+      resource: [
+        "Copper",
+        "Gold"
+      ],
+      country_code: "PH",
+      language: "en",
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1,
+      group: [ ],
+      text: "",
+      annotations: "",
+      metadata: ""
+    }
+  ],
+  contract_type: [
+    "Production or Profit Sharing Agreement"
+  ],
+  company_name: [
+    "Johson Gold Mining Corporation",
+    "Rapu-Rapu Minerals Incorporated"
+  ],
+  corporate_group: [ ],
+  from: 0,
+  per_page: "2"
 }
-
 ```
