@@ -19,22 +19,25 @@ It gives all the contracts in the system with the basic metadata. The purpose is
 **Response Attributes**
 
 ```
-{   
-   results: [{  
-      contract_id: Integer,
-      contract_name: String,
-      country: String,
-      country_code: String,
-      signature_date: String,
-      contract_type: String,
-      language: String,
-      resources: Array, 
-      category: Array (OLC or RC),
-      file_size: Integer
-   }],
-   per_page: Integer,
-   total: Integer,
-   from: Integer
+{  
+   total:Integer,
+   per_page:Integer,
+   from:Integer,
+   results:[  
+      {  
+         id:Integer,
+         open_contracting_id:String,
+         name:String,
+         country_code:String,
+         year_signed:Integer,
+         date_signed:String,
+         contract_type:Array,
+         language:String,
+         resource:Array,
+         category: Array (RC or OLC),
+         is_ocr_reviewed:Boolean
+      }
+   ]
 }
 ```
 
@@ -51,46 +54,50 @@ HTTP Status Code 200
 
 ```
 {
-	total: 2,
-	per_page: 25,
-	from: 0,
-	results: [
-				{
-					contract_id: 1,
-					contract_name: "Iraqi Kurdistan Akri-Bijeel-Block Kalegran LTD PSC",
-					country: "Iraq",
-					country_code: "IQ",
-					signature_date: "2007-11-06",
-					contract_type: "Production or Profit Sharing Agreement",
-					language: "en",
-					resources: [
-					"Hydrocarbons"
-					],
-					file_size: 10871673,
-					category: [
-					"rc"
-					]
-				},
-				{
-					contract_id: 2,
-					contract_name: "Group ZETAH, Procedure Comptable - Congo-Brazzaville, 1996",
-					country: "Congo",
-					country_code: "CG",
-					signature_date: null,
-					contract_type: "Production Sharing Contract",
-					language: "en",
-					resources: [
-					"Hydrocarbons"
-					],
-					file_size: 8836254,
-					category: [
-					"rc"
-					]
-				}
-			]
-}				
-
-
+  total: 2,
+  per_page: 25,
+  from: 0,
+  results: [
+    {
+      id: 701,
+      open_contracting_id: "ocds-591adf-SL0498783225RC",
+      name: "African Minerals, Tonkolili, Sierra Leone, 2010",
+      country_code: "SL",
+      year_signed: 2010,
+      date_signed: "2010-06-08",
+      contract_type: [
+        "Concession Agreement"
+      ],
+      language: "en",
+      resource: [
+        "Iron Ore"
+      ],
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1
+    },
+    {
+      id: 698,
+      open_contracting_id: "ocds-591adf-SL8360674726RC",
+      name: "London Mining Company Limited, Sierra Leone, 2012",
+      country_code: "SL",
+      year_signed: 2012,
+      date_signed: "2014-03-02",
+      contract_type: [
+        "-"
+      ],
+      language: "en",
+      resource: [
+        "Iron Ore"
+      ],
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1
+    }
+}
+    
 ```
 
 *Parameterized Request*
@@ -104,44 +111,51 @@ HTTP Status Code 200
 
 ```
 {
-	total: 2,
-	per_page: 5,
-	from: "0",
-	results: [
-	{
-			contract_id: 866,
-			contract_name: "Golden Ventures - Liberia, 2005",
-			country: "Liberia",
-			country_code: "LR",
-			signature_date: "2007-02-10",
-			contract_type: "Exploration Permit/License",
-			language: "en",
-			resources: [
-			"Gold",
-			"Diamonds",
-			"Other minerals"
-			],
-			file_size: 1774472,
-			category: [
-			"rc"
-			]
-	},
-	{
-			contract_id: 874,
-			contract_name: "Deveton Mining - Liberia, 2005",
-			country: "Liberia",
-			country_code: "LR",
-			signature_date: "2006-10-09",
-			contract_type: "Exploration Permit/License",
-			language: "en",
-			resources: [
-			"Gold",
-			"Diamonds"
-			],
-			file_size: 1428997,
-			category: [
-			"rc"
-			]
-	}
+  total: 2,
+  per_page: 5,
+  from: 0,
+  results: [
+    {
+      id: 1015,
+      open_contracting_id: "ocds-591adf-LR1084030457RC",
+      name: "TRex Resources - Liberia, 2005",
+      country_code: "LR",
+      year_signed: 2005,
+      date_signed: "2005-10-26",
+      contract_type: [
+        "Exploration Permit/License"
+      ],
+      language: "en",
+      resource: [
+        "Diamonds",
+        "Gold",
+        "Other minerals"
+      ],
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1
+    },
+    {
+      id: 1016,
+      open_contracting_id: "ocds-591adf-LR0516995502RC",
+      name: "Liberty Gold and Diamond Mining - Liberia, 2005",
+      country_code: "LR",
+      year_signed: 2005,
+      date_signed: "2005-10-26",
+      contract_type: [
+        "Exploration Permit/License"
+      ],
+      language: "en",
+      resource: [
+        "Diamonds",
+        "Gold"
+      ],
+      category: [
+        "rc"
+      ],
+      is_ocr_reviewed: 1
+    }
+  ]
 }
 ```
