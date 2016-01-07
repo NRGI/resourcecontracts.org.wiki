@@ -95,10 +95,12 @@ or
     }
   ],
   parent: [
+    {
     id: Integer,
     open_contracting_id: String,
     name: String,
     is_published: Boolean
+    }
   ],
   supporting: [
     {
@@ -207,7 +209,7 @@ HTTP Status Code: 200
   ],
   parent: [
     {
-      id: "70",
+      id: 70,
       open_contracting_id: "ocds-591adf-PH8329561979RC",
       name: "Johson Gold Mining Corporation - MPSA No. 139-99-V, 1999",
       is_published: 1
