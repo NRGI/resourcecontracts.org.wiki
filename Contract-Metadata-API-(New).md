@@ -6,7 +6,6 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 `/contract/{id}/metadata`
 or
-
 `/contract/{open_contracting_id}/metadata`
 
 **Resource Properties**
