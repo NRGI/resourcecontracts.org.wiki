@@ -2,7 +2,6 @@
 
 [[Resource Contracts API | API]]
 
-[[New API | New-Api]]
 
 [[Resource Contracts database schema | schema]]
 
