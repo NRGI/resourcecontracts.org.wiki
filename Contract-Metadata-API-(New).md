@@ -5,13 +5,15 @@ It gives the metadata of contract like contract title, year of signature, countr
 **Resource URI**
 
 `/contract/{id}/metadata`
+or
+`/contract/{open_contracting_id}/metadata`
 
 **Resource Properties**
 
 |Property|Description   |
 |---|---|
 |id   |An integer that uniquely identifies the contract.   |
-
+|open_contracting_id |A string that uniquely identifies the contract. |
 
 **Response Attribute**
 
