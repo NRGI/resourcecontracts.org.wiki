@@ -17,76 +17,95 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 ```
 {
-  contract_id: Integer,
-  created_at: String,
-  contract_name: String,
-  concession: [
-  {
-  license_name: "",
-  license_identifier: ""
-  }
-  ],
-  contract_identifier: String,
+  id: Integer,
+  open_contracting_id: String,
+  name: String,
+  identifier: String,
+  number_of_pages: Integer,
   language: String,
   country: {
     code: String,
     name: String
   },
-  resource_law: Array,
   resource: Array,
   government_entity: [
     {
-      entity: String,
+      name: String,
       identifier: String
     }
   ],
-  type_of_contract: String,
-  signature_date: String,
-  document_type: String,
-  translation_from_original: String,
-  translation_parent: String,
-  participation_share: String,
-  company: [
+  contract_type: Array,
+  date_signed: String,
+  year_signed: Integer,
+  type: String,
+  participation: [
+    {
+      company: {
+        name: String,
+        address: String,
+        founding_date: String,
+        corporate_grouping: String,
+        opencorporates_link: String,
+        identifier: {
+          id: String,
+          creator: {
+            name: String,
+            spatial: String
+          }
+        }
+      },
+      is_operator: Boolean,
+      share: String
+    }
+  ],
+  project: {
+    name: String,
+    identifier: String
+  },
+  concession: [
     {
       name: String,
-      jurisdiction_of_incorporation: String,
-      registration_agency: String,
-      company_founding_date: String,
-      company_address: String,
-      company_number: String,
-      parent_company: String,
-      open_corporate_id: String
+      identifier: String
     }
   ],
-  license_name: String,
-  license_identifier: String,
-  project_title: String,
-  project_identifier: String,
-  source_url: String,
-  open_contracting_id: String,
-  disclosure_mode: String,
-  date_retrieval: String,
+  url: {
+    source: String,
+    amla: String
+  },
+  publisher_type: String,
+  retrieved_at: String,
+  created_at: String,
   category: Array,
-  signature_year: String,
-  file_size: Integer,
-  show_pdf_text: Integer,
-  amla_url: String,
-  file_url: String
-  total_pages: String,
-  parent_document: [
+  note: String,
+  is_associated_document: Boolean,
+  deal_number: String,
+  matrix_page: String,
+  is_ocr_reviewed: Boolean,
+  file: [
     {
-      id: String,
-      contract_name: String,
-      status: String
+      url: String,
+      byte_size: Integer,
+      media_type: String
+    },
+    {
+      url: String,
+      media_type: String
     }
   ],
-  supporting_contracts:[
-    {
-      id: String,
-      contract_name: String,
-      status: String
-    }
+  parent: [
+    id: Integer,
+    open_contracting_id: String,
+    name: String,
+    is_published: Boolean
   ],
+  supporting: [
+    {
+      id: Integer,
+      open_contracting_id: String,
+      name: String,
+      is_published: Boolean
+    }
+  ]
 }
 ```
 
@@ -94,83 +113,104 @@ It gives the metadata of contract like contract title, year of signature, countr
 
 Request
 
-`curl -GET http://end-point-uri/contract/1199/metadata`
+`curl -GET http://end-point-uri/contract/1084/metadata`
 
 Response
 
 HTTP Status Code: 200
 ```
 {
-  total_pages: "2",
-  created_at: "2015-10-06T04:43:51",
-  contract_id: "1199",
-  resource_raw: [
-    "Oil"
-  ],
-  disclosure_mode: "Corporate",
-  type_of_contract: "Concession Agreement",
-  concession: [
-    {
-      license_name: "",
-      license_identifier: ""
-    }
-  ],
-  contract_name: "Amendment to Poland Petrobaltic B3 Concession Agreement 1994",
-  file_size: 1583692,
-  show_pdf_text: 1,
-  source_url: "http://www.lotos.pl/1610/grupa_kapitalowa/nasze_spolki/lotos_petrobaltic/koncesje/koncesja_b4",
-  open_contracting_id: "ocds-591adf-PL6717919961RC",
+  id: 1084,
+  open_contracting_id: "ocds-591adf-PH3030287885RC",
+  name: "Johson Gold Mining Corporation - Annex of MPSA No. 139-99-V, 1999",
+  identifier: "ph_Paracale-Gold-Project",
+  number_of_pages: 22,
+  language: "en",
+  country: {
+    code: "PH",
+    name: "Philippines"
+  },
   resource: [
-    "Oil"
+    "Copper",
+    "Gold",
+    "Silver"
   ],
-  contract_identifier: "Poland B3",
-  word_file: "https://rc-stage.s3-us-west-2.amazonaws.com/1199/1199-amendment-to-poland-petrobaltic-b3-concession-agreement-1994.txt",
   government_entity: [
     {
-      entity: "Ministry of Environment, Natural Resources and Forestry",
+      name: "Department of Environment and Natural Resources - Mines and Geosciences Bureau",
       identifier: ""
     }
   ],
-  document_type: "Contract",
-  file_url: "https://rc-stage.s3-us-west-2.amazonaws.com/1199/1199-amendment-to-poland-petrobaltic-b3-concession-agreement-1994.pdf",
-  project_identifier: "B3",
-  country: {
-    name: "Poland",
-    code: "PL"
+  contract_type: [
+    "Production or Profit Sharing Agreement"
+  ],
+  date_signed: "1999-09-20",
+  year_signed: 1999,
+  type: "Contract Annexe",
+  participation: [
+    {
+      company: {
+        name: "Johson Gold Mining Corporation",
+        address: "130 Adelita Chico Street Phase II, BF Homes, Parañaque City",
+        founding_date: "1994-05-06",
+        corporate_grouping: "",
+        opencorporates_link: "",
+        identifier: {
+          id: "Securities and Exchange Commission No. AS094-1117, Tax Identification No. 003-872-699",
+          creator: {
+            name: "Securities and Exchange Commission",
+            spatial: "PH"
+          }
+        }
+      },
+      is_operator: 1,
+      share: 1
+    }
+  ],
+  project: {
+    name: "Paracale Gold Project",
+    identifier: "ph_Paracale-Gold-Project"
   },
+  concession: [
+    {
+      name: "",
+      identifier: ""
+    }
+  ],
+  url: {
+    source: "",
+    amla: ""
+  },
+  publisher_type: "Government",
+  retrieved_at: "",
+  created_at: "2015-09-08T11:05:47",
   category: [
     "rc"
   ],
-  date_retrieval: "2015-10-06",
-  project_title: "",
-  amla_url: "",
-  company: [
+  note: "",
+  is_associated_document: 1,
+  deal_number: "",
+  matrix_page: "",
+  is_ocr_reviewed: 1,
+  file: [
     {
-      jurisdiction_of_incorporation: "PL",
-      open_corporate_id: "",
-      company_address: "",
-      name: "Przedsiębiorstwo Poszukiwań i Eksploatacji Złóż Ropy i Gazu ("
-      Petrobaltic
-      ")",
-      registration_agency: "",
-      company_founding_date: "2001-07-30",
-      company_number: "0000030965",
-      parent_company: "",
-      operator: "1",
-      participation_share: ""
+      url: "https://rc-stage.s3-us-west-2.amazonaws.com/1084/1084-annexes-mpsa-no-139-99-v.pdf",
+      byte_size: 15399294,
+      media_type: "application/pdf"
+    },
+    {
+      url: "https://rc-stage.s3-us-west-2.amazonaws.com/1084/1084-annexes-mpsa-no-139-99-v.txt",
+      media_type: "text/plain"
     }
   ],
-  signature_year: "1994",
-  language: "pl",
-  signature_date: "1994-07-29",
-  parent_document: [
+  parent: [
     {
-      id: "1193",
-      contract_name: "Poland Petrobaltic B3 Concession Agreement 1994",
-      status: "published"
+      id: "70",
+      open_contracting_id: "ocds-591adf-PH8329561979RC",
+      name: "Johson Gold Mining Corporation - MPSA No. 139-99-V, 1999",
+      is_published: 1
     }
   ],
-  supporting_contracts: []
+  supporting: [ ]
 }
-
 ```
