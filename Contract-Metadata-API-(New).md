@@ -96,12 +96,12 @@ or
   ],
   parent: [
     {
-    id: Integer,
-    open_contracting_id: String,
-    name: String,
-    is_published: Boolean
+      id: Integer,
+      open_contracting_id: String,
+      name: String,
+      is_published: Boolean
     }
-  ],
+  ]
   supporting: [
     {
       id: Integer,
