@@ -134,7 +134,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1
+      is_ocr_reviewed: true
     },
     {
       id: 1016,
@@ -154,7 +154,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1
+      is_ocr_reviewed: true
     }
   ]
 }
