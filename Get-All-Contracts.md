@@ -35,7 +35,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
          language:String,
          resource:Array,
          category: Array (RC or OLC),
-         is_ocr_reviewed:Boolean
+         is_ocr_reviewed:Boolean (True or False)
       }
    ]
 }
@@ -75,7 +75,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1
+      is_ocr_reviewed: true
     },
     {
       id: 698,
@@ -94,7 +94,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1
+      is_ocr_reviewed: true
     }
 }
     
