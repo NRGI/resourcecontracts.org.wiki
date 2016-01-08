@@ -167,7 +167,7 @@ HTTP Status Code: 200
           }
         }
       },
-      is_operator: 1,
+      is_operator: true,
       share: 1
     }
   ],
