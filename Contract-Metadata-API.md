@@ -192,10 +192,10 @@ HTTP Status Code: 200
     "rc"
   ],
   note: "",
-  is_associated_document: 1,
+  is_associated_document: true,
   deal_number: "",
   matrix_page: "",
-  is_ocr_reviewed: 1,
+  is_ocr_reviewed: true,
   file: [
     {
       url: "https://rc-stage.s3-us-west-2.amazonaws.com/1084/1084-annexes-mpsa-no-139-99-v.pdf",
@@ -212,7 +212,7 @@ HTTP Status Code: 200
       id: 70,
       open_contracting_id: "ocds-591adf-PH8329561979RC",
       name: "Johson Gold Mining Corporation - MPSA No. 139-99-V, 1999",
-      is_published: 1
+      is_published: true
     }
   ],
   supporting: [ ]
