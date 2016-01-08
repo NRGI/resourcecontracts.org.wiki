@@ -187,7 +187,7 @@ HTTP Status Code: 200
   },
   publisher_type: "Government",
   retrieved_at: "",
-  created_at: "2015-09-08T11:05:47",
+  created_at: "2015-09-08T11:05:47Z",
   category: [
     "rc"
   ],
