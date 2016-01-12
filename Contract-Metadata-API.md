@@ -47,7 +47,7 @@ or
         address: String,
         founding_date: String,
         corporate_grouping: String,
-        opencorporates_link: String,
+        opencorporates_url: String,
         identifier: {
           id: String,
           creator: {
@@ -158,7 +158,7 @@ HTTP Status Code: 200
         address: "130 Adelita Chico Street Phase II, BF Homes, Parañaque City",
         founding_date: "1994-05-06",
         corporate_grouping: "",
-        opencorporates_link: "",
+        opencorporates_url: "",
         identifier: {
           id: "Securities and Exchange Commission No. AS094-1117, Tax Identification No. 003-872-699",
           creator: {
