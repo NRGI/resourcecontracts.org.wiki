@@ -102,7 +102,7 @@ or
       is_published: Boolean
     }
   ]
-  supporting: [
+  associated: [
     {
       id: Integer,
       open_contracting_id: String,
@@ -215,6 +215,6 @@ HTTP Status Code: 200
       is_published: true
     }
   ],
-  supporting: [ ]
+  associated: [ ]
 }
 ```
