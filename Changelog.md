@@ -63,3 +63,38 @@ Major Changes
  * Updated API to include the Note field [#605](../issues/605)
 * Data fixes
  * Contracts with no document type mentioned now tagged as Contract [#707](../issues/707)
+
+
+#### Sprint 12
+
+Major Changes
+
+* Admin
+    * Metadata Commenting UI updated from popup to inline [#566](../issues/#566)
+    * Annotation related
+        * Fixed showing incorrect page number when visiting an annotation link. [#711](../issues/#711)
+        * Annotation module improved to support linking annotation to multiple pages[#694](../issues/#694)
+        * Section field added in annotation.[#694](../issues/#694)
+        * Fixed annotation selection box cut off issue. [#693](../issues/#693)
+        * Annotation popup shown when user click on annotation links.  [#584](../issues/#584)[#471](../issues/#471)
+        * Annotation box cut off issue fixed.   [#568](../issues/#568)
+        * OCR text removed from annotation list in contract view page. [#567](../issues/#567)
+        * Migration of existing annotation list for section and parent annotation
+        * Html5 spellcheck added in annotation editor box. [#291](../issues/#291)
+        * Listed missing annotation on left side of contract view page [#563](../issues/#563)
+        * Added "publish all" button to annotators [#360](../issues/#360)
+    * Added Logging for MTurk API calls. [#672](../issues/#672)
+    * Added Contract Year as Metadata category [#695](../issues/#695)
+    * Changed the label Project Title to Project Name. [#712](../issues/#712)
+* API 
+    * Changes in API which rename field name of metadata, changes the data type of metadata as per recommendations
+    Improving searchability. (Labels :Metadata Model Review) 
+    * Dealing with spelling mistakes ,word suggestion using fuzzy matching.
+    * Improvement in fulltext search - "AND" as default operator, use of "" wraps certain tokens to signify phrase, | signifies as OR operation between tokens and + signifies AND operation, * signifies a prefix query
+* Subsites 
+    * Updates in subsites as per change in API metadata model
+    * Annotation UI popup and page no fixes.
+    * Minor Fixes in subsite
+    * Changed the PDF loading message.
+    * Changes in subsite to improve searchability. 
+* Prepared Docker for country site [#744](../issues/#744)
