@@ -88,7 +88,7 @@ Major Changes
     * Changed the label Project Title to Project Name. [#712](../issues/#712)
 * API 
     * Changes in API which rename field name of metadata, changes the data type of metadata as per recommendations
-    Improving searchability. (Labels :Metadata Model Review) 
+    Improving searchability. [Labels :Metadata Model Review](https://github.com/NRGI/resourcecontracts.org/issues?q=label%3A%22Metadata+-+model+review%22+is%3Aclosed)
     * Dealing with spelling mistakes ,word suggestion using fuzzy matching.
     * Improvement in fulltext search - "AND" as default operator, use of "" wraps certain tokens to signify phrase, | signifies as OR operation between tokens and + signifies AND operation, * signifies a prefix query
 * Subsites 
