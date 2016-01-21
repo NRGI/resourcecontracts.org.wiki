@@ -73,13 +73,10 @@ Major Changes
     * Metadata Commenting UI updated from popup to inline [#566](../issues/#566)
     * Annotation related
         * Fixed showing incorrect page number when visiting an annotation link. [#711](../issues/#711)
-        * Annotation module improved to support linking annotation to multiple pages[#694](../issues/#694)
-        * Section field added in annotation.[#694](../issues/#694)
         * Fixed annotation selection box cut off issue. [#693](../issues/#693)
         * Annotation popup shown when user click on annotation links.  [#584](../issues/#584)[#471](../issues/#471)
         * Annotation box cut off issue fixed.   [#568](../issues/#568)
         * OCR text removed from annotation list in contract view page. [#567](../issues/#567)
-        * Migration of existing annotation list for section and parent annotation
         * Html5 spellcheck added in annotation editor box. [#291](../issues/#291)
         * Listed missing annotation on left side of contract view page [#563](../issues/#563)
         * Added "publish all" button to annotators [#360](../issues/#360)
