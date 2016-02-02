@@ -71,6 +71,29 @@ Or we could now present this as follows
 
 Here's how annotation is added/inserted to the document.
 
+----
+
+Add first annotation in page 10 
+
+![image](https://cloud.githubusercontent.com/assets/120488/12748368/df2f1ce8-c9d1-11e5-9eea-521b1db5fc45.png)
+
+Going to page 12, add new annotation 
+
+![image](https://cloud.githubusercontent.com/assets/120488/12748385/04caf652-c9d2-11e5-8ba5-4c2d0714637d.png)
+
+--
+
+![image](https://cloud.githubusercontent.com/assets/120488/12748411/225eaf10-c9d2-11e5-854d-87a463cbce92.png)
+
+--
+
+![image](https://cloud.githubusercontent.com/assets/120488/12748423/3a156914-c9d2-11e5-9d97-e8f157659e2b.png)
+
+--
+
+![image](https://cloud.githubusercontent.com/assets/120488/12748426/427a41c4-c9d2-11e5-89da-a6161c01a9e4.png)
+
+----
 
 #### Annotation Viewer
 
