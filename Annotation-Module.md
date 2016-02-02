@@ -18,10 +18,6 @@ Several issues have been raised about linking annotation to multiple pages. Once
 
 > But I want the annotation to link physically to Arts 7 and 50.
 
-#### Current annotation structure
-
-
-
 ### Potential Solution
 
 Topic contains multiple categories. Each category may have one or more annotation. Each annotation may be linked to multiple pages at multiple instances.
@@ -68,6 +64,21 @@ Or we could now present this as follows
         - annotations-text-2-here
           - Environment Monitoring
             - Pg 10 (Art-10), 10 (Art-10)
+
+### User Interface
+
+#### Annotation Editor
+
+Here's how annotation is added/inserted to the document.
+
+
+#### Annotation Viewer
+
+Here's how annotations are viewed in a list. 
+
+
+Here's how annotation is viewed in the document.
+
 
 ### Terminology
 
