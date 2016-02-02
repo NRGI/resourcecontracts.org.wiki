@@ -33,5 +33,14 @@ Topic contains multiple categories. Each category may have one or more annotatio
 * Water use
 * Environmental protections
 
-Say "**Environment monitoring**" has two different kinds of annotations linked to 5 pages. First annotation is linked to 3 pages and second to 2 pages.
+Say "**Environment monitoring**" has two different kinds of annotations linked to 5 pages. First annotation is linked to 3 pages and second to 2 pages. However first annotation may linked to different sections of 3 different pages. 
+
+This should be the structure of the first annotations
+
+Topic | Category | Annotation | Section | Page
+--------------- | -------------- | ------------- | -------- | -------
+Environment | Environmental monitoring | annotation-text-1-here | annex-1 | 10
+ | | | annex-3 | 12
+ | | | Arts-50 | 50
+
 
