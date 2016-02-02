@@ -58,4 +58,13 @@ Environment
     - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
   - annotations-text-2-here
     - Pg 10 (Art-10), 10 (Art-10)
+
+Or we could now present this as follows 
+Environment
+- annotations-text-1-here
+  - Environment Monitoring
+    - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
+- annotations-text-2-here
+  - Environment Monitoring
+    - Pg 10 (Art-10), 10 (Art-10)
  
