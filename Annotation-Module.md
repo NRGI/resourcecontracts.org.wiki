@@ -41,12 +41,21 @@ Topic | Category | Annotation | Section | Page
 --------------- | -------------- | ------------- | -------- | -------
 Environment | Environmental monitoring | annotation-text-1-here | annex-1 | 10
  | | | annex-3 | 12
- | | | Arts-50 | 50
+ | | | Art-50 | 50
 
 Here "annotation-text-1-here" is the annotation text - which is linked to 3 different sections of 3 different pages. It could be in the same page (but in different locations) as well as in the case of the second annotation.
 
 Topic | Category | Annotation | Section | Page
 --------------- | -------------- | ------------- | -------- | -------
 Environment | Environmental monitoring | annotation-text-2-here | Art-10 | 3
- | | | Arts-10 | 3
+ | | | Art-10 | 3
 
+Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number will be linked to specific annotation locations in the content (either text or pdf).
+
+Environment
+- Environment Monitoring
+  - annotations-text-1-here
+    - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
+  - annotations-text-2-here
+    - Pg 10 (Art-10), 10 (Art-10)
+ 
