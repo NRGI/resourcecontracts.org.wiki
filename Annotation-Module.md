@@ -18,5 +18,20 @@ Several issues have been raised about linking annotation to multiple pages. Once
 
 > But I want the annotation to link physically to Arts 7 and 50.
 
+#### Current annotation structure
+
+
+
 ### Potential Solution
+
+Topic contains multiple categories. Each category may have one or more annotation. Each annotation may be linked to multiple pages at multiple instances.
+
+"**Environment**" Topic has 4 categories viz
+
+* Environmental impact assessment and management plan
+* Environmental monitoring
+* Water use
+* Environmental protections
+
+Say "**Environment monitoring**" has two different kinds of annotations linked to 5 pages. First annotation is linked to 3 pages and second to 2 pages.
 
