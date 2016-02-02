@@ -52,19 +52,21 @@ Environment | Environmental monitoring | annotation-text-2-here | Art-10 | 3
 
 Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number will be linked to specific annotation locations in the content (either text or pdf).
 
-Environment
-- Environment Monitoring
-  - annotations-text-1-here
-    - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
-  - annotations-text-2-here
-    - Pg 10 (Art-10), 10 (Art-10)
+    Environment
+        - Environment Monitoring
+          - annotations-text-1-here
+            - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
+          - annotations-text-2-here
+            - Pg 10 (Art-10), 10 (Art-10)
 
 Or we could now present this as follows 
-Environment
-- annotations-text-1-here
-  - Environment Monitoring
-    - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
-- annotations-text-2-here
-  - Environment Monitoring
-    - Pg 10 (Art-10), 10 (Art-10)
+
+    Environment
+        - annotations-text-1-here
+          - Environment Monitoring
+            - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
+        - annotations-text-2-here
+          - Environment Monitoring
+            - Pg 10 (Art-10), 10 (Art-10)
+
  
