@@ -21,7 +21,9 @@ email | clip_id | clip_data
 test@gmail.com | a7b3ff0a90c91026fc871ff2b013224b | { annotation_id:514, annotation_id: 314}
 new@gmail.com | a68a1f4704f9a498e8525156ad7e849a |{ annotation_id:891, annotation_id: 514, annotation_id: 71}
 
-Then the system will send email to the user with the link of the saved clips like http://rc.org/clips/a7b3ff0a90c91026fc871ff2b013224b. 
+Then the system will send email to the user with the link of the saved clips like http://rc.org/clips/a7b3ff0a90c91026fc871ff2b013224b. Clicking on the link will retreive all the saved clips in the local storage. 
 
 
 ##### Use of proper user authentication (username/password)
+
+This requires the development of proper user module. The user will be able to register and login. They will be required to login to the system to do the save and share of the clips. Whenever the user logs-in, the saved clips will be retreived from the server into the local storage. 
