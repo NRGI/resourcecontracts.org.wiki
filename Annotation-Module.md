@@ -73,21 +73,23 @@ Here's how annotation is added/inserted to the document.
 
 ----
 
-Add first annotation ( in Environment Monitoring) in page 10 
+Add first annotation ( in Environment Monitoring) in page 1 
 
-![image](https://cloud.githubusercontent.com/assets/120488/12748368/df2f1ce8-c9d1-11e5-9eea-521b1db5fc45.png)
+![image](https://cloud.githubusercontent.com/assets/120488/12781563/3ee3bfc4-ca9d-11e5-9608-1fb6c19796ef.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/12781570/536406d4-ca9d-11e5-83b7-f361ef819994.png)
 
 --
 
-Going to page 12, add new annotation 
+Add new annotation in the same page
 
-![image](https://cloud.githubusercontent.com/assets/120488/12748385/04caf652-c9d2-11e5-8ba5-4c2d0714637d.png)
+![image](https://cloud.githubusercontent.com/assets/120488/12781591/6f1a8718-ca9d-11e5-835d-1fb08cd454ce.png)
 
 --
 
 Select "Environment Monitoring", the list of annotations under "Environment Monitoring" will be listed. You will see the message that "Parent annotation text will be used" so you can't add/edit text there.
 
-![image](https://cloud.githubusercontent.com/assets/120488/12748411/225eaf10-c9d2-11e5-854d-87a463cbce92.png)
+![image](https://cloud.githubusercontent.com/assets/120488/12781605/7fdb9c2c-ca9d-11e5-8f09-1a417fd8412f.png)
 
 --
 
