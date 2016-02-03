@@ -6,3 +6,5 @@
 [[Mechanical Turk Workflow]]
 
 [[Annotation Module]]
+
+[[Clipping Module]]
