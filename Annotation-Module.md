@@ -79,35 +79,30 @@ Add first annotation ( in Environment Monitoring) in page 1
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781570/536406d4-ca9d-11e5-83b7-f361ef819994.png)
 
---
+---
 
 Add new annotation in the same page
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781591/6f1a8718-ca9d-11e5-835d-1fb08cd454ce.png)
 
---
+---
 
 Select "Environment Monitoring", the list of annotations under "Environment Monitoring" will be listed. You will see the message that "Parent annotation text will be used" so you can't add/edit text there.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781605/7fdb9c2c-ca9d-11e5-8f09-1a417fd8412f.png)
 
---
+---
 
-Now if you look at page 12, you will see link to parent annotation
+Now if you look at page 1, you will see link to parent annotation
 
-![image](https://cloud.githubusercontent.com/assets/120488/12748423/3a156914-c9d2-11e5-9d97-e8f157659e2b.png)
+![image](https://cloud.githubusercontent.com/assets/120488/12805161/3cafe1fe-cb21-11e5-811f-1660cba48adf.png)
 
---
+---
 
 Similarly in page 11, you will see link to child annotation. 
 
-![image](https://cloud.githubusercontent.com/assets/120488/12748426/427a41c4-c9d2-11e5-89da-a6161c01a9e4.png)
+![image](https://cloud.githubusercontent.com/assets/120488/12805173/57aeeb4e-cb21-11e5-8228-c1473af24434.png)
 
---
-
-Similarly adding more child annotations will show the links of parent and siblings as well when viewing annotation. 
-
-![image](https://cloud.githubusercontent.com/assets/120488/12748539/0cd87792-c9d3-11e5-88f1-171ff5fdb9c2.png)
 
 ----
 
