@@ -121,12 +121,14 @@ Here's how annotation is viewed in the document.
 
 ### Terminology
 
-**Annotation** - Any note that can be added to the text or pdf content. 
+**Annotation** - Any note that can be added to the text or pdf content and contains different metadata like page, Article Reference.
 
-**Section** - Annotation may be added to different articles of the content, to different annexes of different pages. These are called section.
+**Annotation Text** - The content part of the annotation which is written during annotation creation.
+
+**Article Reference** - Annotation may be added to different articles of the content, to different annexes of different pages. These are called Article Reference (used to be called Section before)
 
 **Category** - Each of the added annotation belongs to one and only one category. There are 95 categories defined so far. 
 
 **Topic** - Each of the category belongs to one of these topics. Topics group the categories. There are 6 topics defined, which group 95 categories.
 
-**Parent Annotation** - If the annotation points to more than one locations (could be in the same page or different pages) in the document, then the annotation that is created first is parent annotation; because subsequent annotations would link to that annotation.
+**Parent Annotation** - There will be no concept of parent annotation now. There will be only one "Annotation Text" for each category
