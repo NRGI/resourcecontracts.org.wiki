@@ -73,9 +73,13 @@ Here's how annotation is added/inserted to the document.
 
 ----
 
-Add first annotation ( in Environment Monitoring) in page 1 
+Add first annotation in page 1
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781563/3ee3bfc4-ca9d-11e5-9608-1fb6c19796ef.png)
+
+---
+
+Choose "Environment Monitoring" and other info - Annotation Text and Section Info.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781570/536406d4-ca9d-11e5-83b7-f361ef819994.png)
 
@@ -87,22 +91,21 @@ Add new annotation in the same page
 
 ---
 
-Select "Environment Monitoring", the list of annotations under "Environment Monitoring" will be listed. You will see the message that "Parent annotation text will be used" so you can't add/edit text there.
+Select "Environment Monitoring", the text from "Environmental Monitoring" will be pulled from previously entered annotation. The text could be edited from the second annotation as well.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781605/7fdb9c2c-ca9d-11e5-8f09-1a417fd8412f.png)
 
 ---
 
-Now if you look at page 1, you will see link to parent annotation
+Now if you look at page 1, you will see link to both the pages where you have annotated. 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12805161/3cafe1fe-cb21-11e5-811f-1660cba48adf.png)
 
 ---
 
-Similarly in page 11, you will see link to child annotation. 
+Now if you may add any number of annotations under "Environmental monitoring" and all the pages for which that annotation category used will be listed with links.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12805173/57aeeb4e-cb21-11e5-8228-c1473af24434.png)
-
 
 ----
 
