@@ -20,7 +20,7 @@ Several issues have been raised about linking annotation to multiple pages. Once
 
 ### Potential Solution
 
-Topic contains multiple categories. Each category may have one or more annotation. Each annotation may be linked to multiple pages at multiple instances.
+Topic contains multiple categories. Each category may have only one or more annotation. Each annotation may be linked to multiple pages and it will used the same annotation-text throughout. 
 
 "**Environment**" Topic has 4 categories viz
 
@@ -29,41 +29,31 @@ Topic contains multiple categories. Each category may have one or more annotatio
 * Water use
 * Environmental protections
 
-Say "**Environment monitoring**" has two different kinds of annotations linked to 5 pages. First annotation is linked to 3 pages and second to 2 pages. However first annotation may linked to different sections of 3 different pages. 
+Say "**Environment monitoring**" has 4 annotations linked to 3 pages. 
 
 This should be the structure of the first annotation.
 
 Topic | Category | Annotation | Section | Page
 --------------- | -------------- | ------------- | -------- | -------
-Environment | Environmental monitoring | annotation-text-1-here | annex-1 | 10
- | | | annex-3 | 12
- | | | Art-50 | 50
+Environment | Environmental monitoring | annotation-text-1-here | Art 1 | 1
+ | | | Art 10 | 1
+ | | | Annex-1 | 2
+ | | |  | 10
 
-Here "annotation-text-1-here" is the annotation text - which is linked to 3 different sections of 3 different pages. It could be in the same page (but in different locations) as well as in the case of the second annotation.
-
-Topic | Category | Annotation | Section | Page
---------------- | -------------- | ------------- | -------- | -------
-Environment | Environmental monitoring | annotation-text-2-here | Art-10 | 3
- | | | Art-10 | 3
 
 Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number will be linked to specific annotation locations in the content (either text or pdf).
 
     Environment
         - Environment Monitoring
           - annotations-text-1-here
-            - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
-          - annotations-text-2-here
-            - Pg 10 (Art-10), 10 (Art-10)
+            - Pg 1 (Art 1, Art 10), 2 (Annex-1), 10
 
 Or we could now present this as follows 
 
     Environment
         - annotations-text-1-here
           - Environment Monitoring
-            - Pg 10 (annex-1), 12 (annex-3), 50 (Art-50)
-        - annotations-text-2-here
-          - Environment Monitoring
-            - Pg 10 (Art-10), 10 (Art-10)
+            - Pg 1 (Art 1, Art 10), 2 (Annex-1), 10
 
 ### User Interface
 
