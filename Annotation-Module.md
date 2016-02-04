@@ -31,7 +31,7 @@ Topic contains multiple categories. Each category may have only one or more anno
 
 Say "**Environment monitoring**" has 4 annotations linked to 3 pages. 
 
-This should be the structure of the first annotation.
+This should be the structure of the annotation.
 
 Topic | Category | Annotation | Section | Page
 --------------- | -------------- | ------------- | -------- | -------
@@ -40,6 +40,18 @@ Environment | Environmental monitoring | annotation-text-1-here | Art 1 | 1
  | | | Annex-1 | 2
  | | |  | 10
 
+In the database, the structure should be something like this
+
+Id | Topic | Category | Annotation 
+---- | --------------- | -------------- | ----
+1 | Environment | Environmental monitoring | annotation-text-1-here 
+
+Annotation-Id | Section | Page
+---| --- | ---
+1 | Art 1 | 1
+1 | Art 10 | 1
+1 | Annex-1 | 2
+1 | | 10
 
 Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number will be linked to specific annotation locations in the content (either text or pdf).
 
