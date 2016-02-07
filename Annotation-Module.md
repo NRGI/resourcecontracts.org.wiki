@@ -18,24 +18,24 @@ Several issues have been raised about linking annotation to multiple pages. Once
 
 > But I want the annotation to link physically to Arts 7 and 50.
 
-### Potential Solution
+### Solution
 
-Topic contains multiple categories. Each category may have only one or more annotation. Each annotation may be linked to multiple pages and it will used the same annotation-text throughout. 
+Topic contains multiple categories. Each category may have only one annotation. Each annotation may be linked to multiple pages and it will use the same annotation-text throughout. 
 
 "**Environment**" Topic has 4 categories viz
 
 * Environmental impact assessment and management plan
 * Environmental monitoring
 * Water use
-* Environmental protections
+* Environmental protection
 
-Say "**Environment monitoring**" has 4 annotations linked to 3 pages. 
+Say "**Environment Protection**" has 4 annotations linked to 3 pages. 
 
 This should be the structure of the annotation.
 
 Topic | Category | Annotation | Section | Page
 --------------- | -------------- | ------------- | -------- | -------
-Environment | Environmental monitoring | annotation-text-1-here | Art 1 | 1
+Environment | Environmental protection | annotation-text-1-here | Art 1 | 1
  | | | Art 10 | 1
  | | | Annex-1 | 2
  | | |  | 10
@@ -44,7 +44,7 @@ In the database, the structure should be something like this
 
 Id | Topic | Category | Annotation 
 ---- | --------------- | -------------- | ----
-1 | Environment | Environmental monitoring | annotation-text-1-here 
+1 | Environment | Environmental Protection | annotation-text-1-here 
 
 Annotation-Id | Section | Page
 ---| --- | ---
@@ -53,10 +53,10 @@ Annotation-Id | Section | Page
 1 | Annex-1 | 2
 1 | | 10
 
-Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number will be linked to specific annotation locations in the content (either text or pdf).
+Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number/page reference will be linked to specific annotation locations in the content (either text or pdf).
 
     Environment
-        - Environment Monitoring
+        - Environment Protection
           - annotations-text-1-here
             - Pg 1 (Art 1, Art 10), 2 (Annex-1), 10
 
@@ -64,7 +64,7 @@ Or we could now present this as follows
 
     Environment
         - annotations-text-1-here
-          - Environment Monitoring
+          - Environment Protection
             - Pg 1 (Art 1, Art 10), 2 (Annex-1), 10
 
 ### User Interface
@@ -131,4 +131,6 @@ Here's how annotation is viewed in the document.
 
 **Topic** - Each of the category belongs to one of these topics. Topics group the categories. There are 6 topics defined, which group 95 categories.
 
-**Parent Annotation** - There will be no concept of parent annotation now. There will be only one "Annotation Text" for each category
+**Annotation box** - the yellow rectangular marker that locates each annotation on the PDF version of the contract.
+
+**Parent Annotation** - There is no concept of parent annotation now. There will be only one "Annotation Text" for each category. This was the case when we had different annotation data model before.
