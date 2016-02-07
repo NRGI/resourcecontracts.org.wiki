@@ -33,7 +33,7 @@ Say "**Environment Protection**" has 4 annotations linked to 3 pages.
 
 This should be the structure of the annotation.
 
-Topic | Category | Annotation | Section | Page
+Topic | Category | Annotation | Article-reference | Page
 --------------- | -------------- | ------------- | -------- | -------
 Environment | Environmental protection | annotation-text-1-here | Art 1 | 1
  | | | Art 10 | 1
@@ -46,14 +46,14 @@ Id | Topic | Category | Annotation
 ---- | --------------- | -------------- | ----
 1 | Environment | Environmental Protection | annotation-text-1-here 
 
-Annotation-Id | Section | Page
+Annotation-Id | Article-reference | Page
 ---| --- | ---
 1 | Art 1 | 1
 1 | Art 10 | 1
 1 | Annex-1 | 2
 1 | | 10
 
-Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number/page reference will be linked to specific annotation locations in the content (either text or pdf).
+Once the annotation is structured in above model, we can then show the annotations in the list as follows. Page number/Article-reference will be linked to specific annotation locations in the content (either text or pdf).
 
     Environment
         - Environment Protection
@@ -81,7 +81,7 @@ Add first annotation in page 1
 
 ---
 
-Choose "Environment Monitoring" and other info - Annotation Text and Section Info.
+Choose "Environment Protection" and other info - Annotation Text and Article Reference.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781570/536406d4-ca9d-11e5-83b7-f361ef819994.png)
 
@@ -93,7 +93,7 @@ Add new annotation in the same page
 
 ---
 
-Select "Environment Monitoring", the text from "Environmental Monitoring" will be pulled from previously entered annotation. The text could be edited from the second annotation as well.
+Select "Environment Monitoring", the text from "Environmental Protection" will be pulled from previously entered annotation. The text could be edited from the second annotation as well.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781605/7fdb9c2c-ca9d-11e5-8f09-1a417fd8412f.png)
 
@@ -105,7 +105,7 @@ Now if you look at page 1, you will see link to both the pages where you have an
 
 ---
 
-Now if you may add any number of annotations under "Environmental monitoring" and all the pages for which that annotation category used will be listed with links.
+Now if you may add any number of annotations under "Environmental Protection" and all the pages for which that annotation category used will be listed with links.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12805173/57aeeb4e-cb21-11e5-8228-c1473af24434.png)
 
