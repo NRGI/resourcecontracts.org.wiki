@@ -105,7 +105,7 @@ Now if you look at page 1, you will see link to both the pages where you have an
 
 ---
 
-Now you may add any number of annotations under "Environmental Protection" and all the pages for which that annotation category used will be listed with links.
+Now you may add any number of annotations under "Environmental Protection" and all the pages and article-reference (annotated under that annotation category) will be listed with links.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12805173/57aeeb4e-cb21-11e5-8228-c1473af24434.png)
 
