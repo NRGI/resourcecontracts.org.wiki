@@ -93,7 +93,7 @@ Add new annotation in the same page
 
 ---
 
-Select "Environment Monitoring", the text from "Environmental Protection" will be pulled from previously entered annotation. The text could be edited from the second annotation as well.
+Select "Environment Protection", the text from "Environmental Protection" will be pulled from previously entered annotation. The text could be edited from the second annotation as well. The edited Annotation-text will be reflected in all the annotations for that category. 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12781605/7fdb9c2c-ca9d-11e5-8f09-1a417fd8412f.png)
 
@@ -105,7 +105,7 @@ Now if you look at page 1, you will see link to both the pages where you have an
 
 ---
 
-Now if you may add any number of annotations under "Environmental Protection" and all the pages for which that annotation category used will be listed with links.
+Now you may add any number of annotations under "Environmental Protection" and all the pages for which that annotation category used will be listed with links.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/12805173/57aeeb4e-cb21-11e5-8228-c1473af24434.png)
 
