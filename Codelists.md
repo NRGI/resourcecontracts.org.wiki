@@ -10,7 +10,8 @@ https://docs.google.com/spreadsheets/d/1tRRcib0VNynipkk83m4Be1vRaSslCKHzoIxmmC1o
 
 https://docs.google.com/spreadsheets/d/1tRRcib0VNynipkk83m4Be1vRaSslCKHzoIxmmC1oPLQ/edit#gid=215354368
 
-The resource codelist is using the list developed as art of the World Bank commisioned EITI scoping study, which was complated in 2015: https://eiti.org/files/scoping_study_for_eiti_data_standards_2015.pdf
+The resource codelist is using the list developed as art of the World Bank commisioned EITI scoping study, which was complated in 2015: 
+https://eiti.org/files/scoping_study_for_eiti_data_standards_2015.pdf
 
 ### Disclosure mode
 
