@@ -3,7 +3,7 @@
 Initially, while creating the contracts publishing block will look like this,
  ![](https://cloud.githubusercontent.com/assets/7577697/13457540/dc2da638-e090-11e5-8f84-e0308ed43b74.png)
   
-  * All the elements(Metadata,PDF Text and Annotations) are in draft state.
+  * All elements(Metadata,PDF Text and Annotations) are in the draft state.
   * Only the metadata is allowed to publish.
 
  
