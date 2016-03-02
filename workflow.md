@@ -1,13 +1,13 @@
 # Workflow of publishing contract
 
-Initially, on creating contracts the publishing block looks like this,
+Initially,while creating the contracts publishing block looks like this,
  ![](https://cloud.githubusercontent.com/assets/7577697/13457540/dc2da638-e090-11e5-8f84-e0308ed43b74.png)
   
   * All the elements(Metadata,PDF Text and Annotations) are in draft state.
   * Only the metadata is allowed to publish.
 
  
-After selecting the Text Type : Acceptable and publishing the metadata, publishing block looks like this,
+After selecting the Text Type : Acceptable and publishing the metadata, publishing block will look like this,
 
  ![](https://cloud.githubusercontent.com/assets/7577697/13458382/11c4c886-e095-11e5-856b-204fd3f6f061.png)
 
