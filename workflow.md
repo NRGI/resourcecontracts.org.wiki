@@ -7,19 +7,19 @@ Initially, on creating contracts the publishing block looks like this,
   * Only the metadata is allowed to publish.
 
  
-After chossing the Text Type : Acceptable and publishing the metadata, the publishing block looks like this,
+After selecting the Text Type : Acceptable and publishing the metadata, publishing block looks like this,
 
  ![](https://cloud.githubusercontent.com/assets/7577697/13458382/11c4c886-e095-11e5-856b-204fd3f6f061.png)
 
 * Metadata last published date is updated .
-* PDF Text can be allowed to hide/unhide in subsite with Show PDF Text toggle button .
-* To publish the PDF Text, Metadata must be in publised state , Text Type must be acceptable and Show PDF Text must be true.
-* Similary for publishing Annotations, Metadata and Annotations must be in  published.
+* PDF Text is allowed to hide/unhide in subsite with Show PDF Text toggle button .
+* To publish the PDF Text, Metadata must be in published state , Text Type must be acceptable and Show PDF Text must be true.
+* Similarly, for publishing the Annotations, Metadata and Annotations must be in published state. 
 * Now the PDF Text is allowed to Complete -> Publish or Reject .
 
  ![](https://cloud.githubusercontent.com/assets/7577697/13458602/49a1b1d2-e096-11e5-832d-68a9807e88e3.png)
 
-* When the Metadata and PDF Text is published, Publish All and Unpublish All button is displayed.
+* When the Metadata and PDF Text is published, Publish All and Unpublish All buttons are displayed.
 * PDF Text published date is updated.
 
 
