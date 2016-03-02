@@ -2,7 +2,7 @@ Initially, while creating the contracts publishing block will look like this,
  ![](https://cloud.githubusercontent.com/assets/7577697/13457540/dc2da638-e090-11e5-8f84-e0308ed43b74.png)
   
   * All elements(Metadata,PDF Text and Annotations) are in the draft state.
-  * Only the metadata is allowed to publish.
+  * Only metadata is allowed to publish.
 
  
 After selecting the Text Type : Acceptable and publishing the metadata, publishing block will look like this,
@@ -23,5 +23,5 @@ After selecting the Text Type : Acceptable and publishing the metadata, publishi
 
 ## Note
 
-* If any one of above element is edited , it goes in Draft state.
+* If any one of the above element is edited , it goes in the Draft state.
 * If the Text type is "Needs Editing" or "Needs Full Transcription", PDF Text cannot be published.
