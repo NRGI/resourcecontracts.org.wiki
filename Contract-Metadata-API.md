@@ -56,7 +56,7 @@ or
           }
         }
       },
-      is_operator: Boolean,
+      is_operator: Boolean (true or false),
       share: String
     }
   ],
@@ -70,19 +70,18 @@ or
       identifier: String
     }
   ],
-  url: {
-    source: String,
-    amla: String
-  },
+  source_url: String,
+  amla_url: String,
   publisher_type: String,
   retrieved_at: String,
   created_at: String,
-  category: Array,
   note: String,
-  is_associated_document: Boolean,
+  is_associated_document: Boolean (true or false),
   deal_number: String,
   matrix_page: String,
-  is_ocr_reviewed: Boolean,
+  is_ocr_reviewed: Boolean (true or false),
+  is_pages_missing: Boolean (true or false),
+  is_annexes_missing: Boolean (true or false),
   file: [
     {
       url: String,
@@ -181,21 +180,18 @@ HTTP Status Code: 200
       identifier: ""
     }
   ],
-  url: {
-    source: "",
-    amla: ""
-  },
+  source_url: "",
+  amla_url: "",
   publisher_type: "Government",
   retrieved_at: "",
   created_at: "2015-09-08T11:05:47Z",
-  category: [
-    "rc"
-  ],
   note: "",
   is_associated_document: true,
   deal_number: "",
   matrix_page: "",
   is_ocr_reviewed: true,
+  is_pages_missing: null,
+  is_annexes_missing: null,
   file: [
     {
       url: "https://rc-stage.s3-us-west-2.amazonaws.com/1084/1084-annexes-mpsa-no-139-99-v.pdf",
@@ -215,6 +211,6 @@ HTTP Status Code: 200
       is_published: true
     }
   ],
-  associated: [ ]
+  associated: []
 }
 ```
