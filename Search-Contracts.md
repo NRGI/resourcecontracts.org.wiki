@@ -23,7 +23,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 ```
 {
-  total: integer,
+  total: Integer,
   country: Array,
   year: Array,
   resource: Array,
@@ -38,10 +38,10 @@ It searches query term in the all the contracts metadata, annotation and text an
       country_code: String,
       language: String,
       category: Array,
-      is_ocr_reviewed: Integer,
+      is_ocr_reviewed: Boolean (true or false),
       group: Array,
       text: String,
-      annotations: String,
+      annotations: Array,
       metadata: String
     },
   contract_type: Array,
@@ -98,7 +98,7 @@ HTTP Status Code 200
       is_ocr_reviewed: 1,
       group: [ ],
       text: "",
-      annotations: "",
+      annotations: [],
       metadata: ""
     },
     {
@@ -121,7 +121,7 @@ HTTP Status Code 200
       is_ocr_reviewed: 1,
       group: [ ],
       text: "",
-      annotations: "",
+      annotations: [],
       metadata: ""
     }
   ],
