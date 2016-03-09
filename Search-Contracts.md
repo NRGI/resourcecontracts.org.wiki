@@ -95,7 +95,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1,
+      is_ocr_reviewed: true,
       group: [ ],
       text: "",
       annotations: [],
@@ -118,7 +118,7 @@ HTTP Status Code 200
       category: [
         "rc"
       ],
-      is_ocr_reviewed: 1,
+      is_ocr_reviewed: false,
       group: [ ],
       text: "",
       annotations: [],
