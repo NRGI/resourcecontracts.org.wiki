@@ -5,7 +5,6 @@
 
 [[Resource Contracts database schema | schema]]
 
-[[Contract publishing workflow | Workflow-of-publishing-contract]]
 
 [[Codelists]]
 
