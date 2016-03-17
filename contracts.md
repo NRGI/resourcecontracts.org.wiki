@@ -19,49 +19,59 @@ mturk_status |ENUM | Mechanical Turk processing status [options - null = mturk n
 
 JSON: Metadata
 ```
-{
-    "contract_name": string,
-    "contract_identifier": string,
-    "language": string|Languagecode,
-    "country": {
-        "code": string|Countrycode,
-        "name": string|Countryname
-    },
-    "resource": array,
-    "government_entity": string,
-    "government_identifier": string,
-    "type_of_contract": string,
-    "signature_date": date|yyyy-mm-dd,
-    "document_type": string,
-    "translation_from_original": Int [options 1=yes or 0=no],
-    "translation_parent": string,
-    "company": [
-                 {
-                    "name": string,
-                    "participation_share": int,
-                    "jurisdiction_of_incorporation": int|Countrycode,
-                    "registration_agency": string,
-                    "company_founding_date": date|yyyy-mm-dd,
-                    "company_address": string,
-                    "company_number": string,
-                    "parent_company": string,
-                    "open_corporate_id": string,
-                    "operator": int
-                 }
-              ],
-    "project_title": string,
-    "project_identifier": string,
-    "concession": [
-                     {
-                        "license_name": string,
-                        "license_identifier": string
-                     }
-                 ],
-    "source_url": string,
-    "disclosure_mode": string,
-    "date_retrieval": date|yyyy-mm-dd,
-    "category": array,
-    "signature_year": year,
-    "file_size": int
+{  
+   "contract_name": String,
+   "contract_identifier":String,
+   "language":String,
+   "country":{  
+      "code":String,
+      "name":String
+   },
+   "resource": Array,
+   "government_entity":[  
+      {  
+         "entity":String,
+         "identifier":String
+      }
+   ],
+   "document_type":String,
+   "type_of_contract": Array,
+   "signature_date":String,
+   "signature_year":String,
+   "company":[  
+      {  
+         "name":String,
+         "participation_share":String,
+         "jurisdiction_of_incorporation":String,
+         "registration_agency":String,
+         "company_founding_date":String,
+         "company_address":String,
+         "company_number":String,
+         "parent_company":String,
+         "open_corporate_id":String,
+         "operator":Boolean
+      }
+   ],
+   "project_title":String,
+   "project_identifier":String,
+   "concession":[  
+      {  
+         "license_name":String,
+         "license_identifier":String
+      }
+   ],
+   "source_url":String,
+   "disclosure_mode":String,
+   "date_retrieval":String,
+   "category": Array,
+   "deal_number":String,
+   "matrix_page":String,
+   "contract_note":String,
+   "is_supporting_document":Boolean,
+   "annexes_missing":Boolean,
+   "pages_missing":Boolean,
+   "show_pdf_text":Boolean,
+   "file_size":Integer,
+   "open_contracting_id":String
 }
 ```
