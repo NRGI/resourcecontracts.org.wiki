@@ -1,25 +1,54 @@
+
 Initially, while creating the contracts publishing block will look like this,
- ![](https://cloud.githubusercontent.com/assets/7577697/13457540/dc2da638-e090-11e5-8f84-e0308ed43b74.png)
-  
-  * All elements(Metadata,PDF Text and Annotations) are in the draft state.
-  * Only metadata is allowed to publish.
+ ![](https://cloud.githubusercontent.com/assets/7577697/13873769/c2c44b10-ed1b-11e5-8f5c-a37645767cbc.png)
+* All elements(Metadata,PDF Text and Annotations) are in the draft state.
 
+### Metadata 
+* When the process complete the workflow block looks like this .
+* Only metadata is allowed to complete.
+
+![](https://cloud.githubusercontent.com/assets/7577697/13873850/4b69e7f4-ed1c-11e5-8267-b8c80c314e09.png)
+
+* When completing the metadata, it is allowed either to Publish or Reject.
+
+  ![3](https://cloud.githubusercontent.com/assets/7577697/13874227/985ebdee-ed1e-11e5-9bc1-934ab9c21b89.png)
+
+* After publishing the metadata, it look like.
+
+ ![4](https://cloud.githubusercontent.com/assets/7577697/13874398/bbdee6b2-ed1f-11e5-9b8d-42330d276791.png)
+
+* Last Published date is updated .
+* PDF is also allowed in see in subsite.
+* Now, Metadata is allowed to unpublish and state is published.
+* Similarly, after rejecting : state=> "Rejected" .
+
+  ![5](https://cloud.githubusercontent.com/assets/7577697/13874507/768a89ee-ed20-11e5-8c00-d064310bbb5e.png)
+
+
+### PDF Text 
+
+* Choose Text Type: Acceptable .
+
+![6](https://cloud.githubusercontent.com/assets/7577697/13875179/7823db08-ed24-11e5-88d9-5f15e94a2ea8.png)
+
+* When the text type is "Acceptable" and Metadata is in "Published" state, then PDF Text is allowed to complete.
+
+![7](https://cloud.githubusercontent.com/assets/7577697/13875269/f8f027d2-ed24-11e5-8f39-289e88e96f1d.png)
+
+* After completing , it can be published or rejected . Same as Metadata.
+
+* After publishing PDF Text , Last Published date is updated.
+
+![8](https://cloud.githubusercontent.com/assets/7577697/13875625/1ce4928e-ed27-11e5-9566-83b5aefc2041.png)
+
+### Annotation
+
+* To complete Annotations, Metadata and PDF Text must be in published
+
+![9](https://cloud.githubusercontent.com/assets/7577697/13875725/a5e2114c-ed27-11e5-81b8-db171852f003.png)
+
+* Similarly on publishing 
  
-After selecting the Text Type : Acceptable and publishing the metadata, publishing block will look like this,
-
- ![](https://cloud.githubusercontent.com/assets/7577697/13458382/11c4c886-e095-11e5-856b-204fd3f6f061.png)
-
-* Metadata last published date is updated .
-* PDF Text is allowed to hide/unhide in subsite with Show PDF Text toggle button .
-* To publish the PDF Text, Metadata must be in published state , Text Type must be acceptable and Show PDF Text must be true.
-* Similarly, for publishing the Annotations, Metadata and Annotations must be in published state. 
-* Now the PDF Text is allowed to Complete -> Publish or Reject .
-
- ![](https://cloud.githubusercontent.com/assets/7577697/13458602/49a1b1d2-e096-11e5-832d-68a9807e88e3.png)
-
-* When the Metadata and PDF Text is published, Publish All and Unpublish All buttons are displayed.
-* PDF Text published date is updated.
-
 
 ## Note
 
