@@ -47,8 +47,11 @@ Initially, while creating the contracts publishing block will look like this,
 
 ![9](https://cloud.githubusercontent.com/assets/7577697/13875725/a5e2114c-ed27-11e5-81b8-db171852f003.png)
 
-* Similarly on publishing 
+* Similarly on publishing Annotations , the Last published date for annotation is updated and  block looks like
  
+
+![10](https://cloud.githubusercontent.com/assets/7577697/13875936/e63524c2-ed28-11e5-856b-cb803fe66fbb.png)
+
 
 ## Note
 
