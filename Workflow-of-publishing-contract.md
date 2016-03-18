@@ -18,7 +18,7 @@ Initially, while creating the contracts publishing block will look like this,
  ![4](https://cloud.githubusercontent.com/assets/7577697/13874398/bbdee6b2-ed1f-11e5-9b8d-42330d276791.png)
 
 * Last Published date is updated .
-* PDF is also allowed in see in subsite.
+* Metadata also includes the publishing of PDF.
 * Now, Metadata is allowed to unpublish and state is published.
 * Similarly, after rejecting : state=> "Rejected" .
 
@@ -51,6 +51,11 @@ Initially, while creating the contracts publishing block will look like this,
  
 
 ![10](https://cloud.githubusercontent.com/assets/7577697/13875936/e63524c2-ed28-11e5-856b-cb803fe66fbb.png)
+
+
+* When all the elements(Metadata, PDF Text and Annotation) is once published . Then "Publish All" and "Unpublish All" button is displayed.
+
+![11](https://cloud.githubusercontent.com/assets/7577697/13876026/733a5bb2-ed29-11e5-8d80-21b27b0f4edc.png)
 
 
 ## Note
