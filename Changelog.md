@@ -8,7 +8,7 @@ Major Changes
     * Search by hit id added in Mechanical Turk Interface [#760] (../issues/760)
     * All user have access to "publish all" [#360] (../issues/360)
     * Zoom ui updated [#356] (../issues/#356)
-    * Contract view page various bug fixes and improvements [#702] (../issues/702), [#693] (../issues/693),    [#584] (../issues/584),[#578] (../issues/578), [#443] (../issues/443) 
+    * Contract view page various bug fixes and improvements [#702] (../issues/702), [#693] (../issues/693),    [#584] (../issues/584), [#578] (../issues/578), [#443] (../issues/443) 
 
 * API 
     * Annotation search feature added in contract view page [#760] (../issues/760)
