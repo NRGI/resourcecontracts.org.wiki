@@ -8,7 +8,7 @@ Major Changes
     * Search by hit id added in Mechanical Turk Interface [#760] (../issues/760)
     * All user have access to "publish all" [#360] (../issues/360)
     * Zoom ui updated [#356] (../issues/#356)
-    * Contract view page various bug fixes and improvements. [#702] (../issues/702), [#693] (../issues/693),    [#584] (../issues/584),[#578] (../issues/578), [#443] (../issues/443) 
+    * Contract view page various bug fixes and improvements [#702] (../issues/702), [#693] (../issues/693),    [#584] (../issues/584),[#578] (../issues/578), [#443] (../issues/443) 
 
 * API 
     * Annotation search feature added in contract view page [#760] (../issues/760)
@@ -25,7 +25,7 @@ Major Changes
     * Removed category from metadata in api [#740] (../issues/740)
     * Associated documents (main and siblings contracts) updated in contract view page [#777] (../issues/777)
     * Zoom ui updated [#356] (../issues/356)
-    * Contract view page various bug fixes and improvements [#702] (../issues/#702),[#693] (../issues/693), [#584] (../issues/584),[#578] (../issues/578),[#443] (../issues/443),[#761] (../issues/761)
+    * Contract view page various bug fixes and improvements [#702] (../issues/#702), [#693] (../issues/693), [#584] (../issues/584), [#578] (../issues/578), [#443] (../issues/443), [#761] (../issues/761)
 
 * Databases
     * CSV generation of contract-type and document-type according to codelist to be deleted [#706] (../issues/700)
