@@ -3,9 +3,9 @@
 Major Changes
 
 * Admin
-    * Annotation pdf page no edit.[#573] (../issues/573)
+    * Annotation pdf page no edit [#573] (../issues/573)
     * Pages or annexes missing metadata added in admin [#715] (../issues/715)
-    * Search by hit id added in MTurk Interface. [#760] (../issues/760)
+    * Search by hit id added in Mechanical Turk Interface [#760] (../issues/760)
     * All user have access to "publish all" [#360] (../issues/360)
     * Zoom ui updated [#356] (../issues/#356)
     * Contract view page various bug fixes and improvements. [#702] (../issues/702), [#693] (../issues/693),    [#584] (../issues/584),[#578] (../issues/578), [#443] (../issues/443) 
