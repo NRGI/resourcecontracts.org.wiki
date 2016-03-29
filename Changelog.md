@@ -146,5 +146,3 @@ Major Changes
  * Activity logs now hyperlinked to appropriate contracts [#515](../issues/515)
  * Enabled mutliple contract type [#637](../issues/637)
  * Added more mandatory metadata fields [#59](../issues/59)
-
-[See all Sprint 11A issues here](https://github.com/NRGI/resourcecontracts.org/milestones/Sprint%20%2311:%20A.%20Fixes,%20internationalization%20and%20more)
