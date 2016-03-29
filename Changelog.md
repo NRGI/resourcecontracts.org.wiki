@@ -7,8 +7,7 @@
     * Mechanical Turk auto Reset for expired HIT Id [#795](../issues/795)
     * Validate before deleting a user in admin [#834](../issues/834)
     * Document type field changed to mandatory, Contract type field change to non-mandatory in contract form [#776] (../issues/776)
-    * Other Minor bug [3829] (../issues/829) , [626] (../issues/626)
-    * Other Minor fixes [#828](../issues/828), [#820](../issues/626),[#820](../issues/807), [#810](../issues/810), [#796](../issues/796), [#814](../issues/814), [#813](../issues/813), [#820](../issues/820)	
+    * Other Minor fixes [#828](../issues/828), [#820](../issues/626),[#820](../issues/807), [#810](../issues/810), [#796](../issues/796), [#814](../issues/814), [#813](../issues/813), [#820](../issues/820),  [3829] (../issues/829) , [626] (../issues/626)	
 
 * API
     * API documnetation updated in Wiki [#804] (../issues/804)
