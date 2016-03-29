@@ -1,24 +1,24 @@
 #### Sprint 14
 
-*Admin
-   * Auto-fit the width of the PDF contract to view [#782] (../issues/)
-   * Addition of missing pdfs form Migirated OLC contract that was missing last ten pages [#794](../issues/794)
-   * Tracking missed imports of annotations and migrating them [#771](../issues/771)
-   * Mechanical Turk auto Reset for expired HIT Id [#795](../issues/795)
-   * Validate before deleting a user in admin [#834](../issues/834)
-   * Document type field changed to mandatory, Contract type field change to non-mandatory in contract form [#776] (../issues/776)
-   * Minor bug [3829] (../issues/829) , [626] (../issues/626)
-   * Minor fixes [#828](../issues/828), [#820](../issues/626),[#820](../issues/807), [#810](../issues/810), [#796](../issues/796), [#814](../issues/814), [#813](../issues/813), [#820](../issues/820)	
+* Admin
+    * Auto-fit the width of the PDF contract to view [#782] (../issues/)
+    * Addition of missing pdfs form Migirated OLC contract that was missing last ten pages [#794](../issues/794)
+    * Tracking missed imports of annotations and migrating them [#771](../issues/771)
+    * Mechanical Turk auto Reset for expired HIT Id [#795](../issues/795)
+    * Validate before deleting a user in admin [#834](../issues/834)
+    * Document type field changed to mandatory, Contract type field change to non-mandatory in contract form [#776] (../issues/776)
+    * Minor bug [3829] (../issues/829) , [626] (../issues/626)
+    * Minor fixes [#828](../issues/828), [#820](../issues/626),[#820](../issues/807), [#810](../issues/810), [#796](../issues/796), [#814](../issues/814), [#813](../issues/813), [#820](../issues/820)	
 
-*API
-   * API documnetation updated in Wiki [#804] (../issues/804)
-   * File Properties updated in API [#736] (../issues/736)
+* API
+    * API documnetation updated in Wiki [#804] (../issues/804)
+    * File Properties updated in API [#736] (../issues/736)
 
-*Subsites
-   * Language and Document type added as a search option in advance search [#709](../issues/709), [#824](../issues/824)
-   * Subsite have admin abilities. To add page, change homepage, sidebar image, basic colors (../issues/784)
-   * Allow bulk downloads of annotations, in search page, contract view page [#552](../issues/552)
-   * Other Minor fixes [#800](../issues/800), [#783](../issues/783), [#691](../issues/691) [#692](../issues/692), [#843](../issues/843)
+* Subsites
+    * Language and Document type added as a search option in advance search [#709](../issues/709), [#824](../issues/824)
+    * Subsite have admin abilities. To add page, change homepage, sidebar image, basic colors (../issues/784)
+    * Allow bulk downloads of annotations, in search page, contract view page [#552](../issues/552)
+    * Other Minor fixes [#800](../issues/800), [#783](../issues/783), [#691](../issues/691) [#692](../issues/692), [#843](../issues/843)
 
 
 #### Sprint 13
