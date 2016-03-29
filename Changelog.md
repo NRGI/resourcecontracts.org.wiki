@@ -16,7 +16,7 @@
 
 * Subsites
     * Language and Document type added as a search option in advance search [#709](../issues/709), [#824](../issues/824)
-    * Subsite have admin abilities. To add page, change homepage, sidebar image, basic colors (../issues/784)
+    * Subsite have admin abilities. To add page, change homepage, sidebar image, basic colors [#784](../issues/784)
     * Allow bulk downloads of annotations, in search page, contract view page [#552](../issues/552)
     * Other Minor fixes [#800](../issues/800), [#783](../issues/783), [#691](../issues/691) [#692](../issues/692), [#843](../issues/843)
 
