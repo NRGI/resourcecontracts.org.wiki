@@ -9,7 +9,8 @@ API:
 
 Subsites:
  * New annotation module and UI implemented [#694](../issues/694)
- * Annotation bug fixes [#868](../issues/868), [#793](../issues/793)
+ * Annotation bug fixes [#868](../issues/868), [#793](../issues/793), [#858](../issues/858)
+ * Social media sharing button [#265](../issues/265)
  
 
 
