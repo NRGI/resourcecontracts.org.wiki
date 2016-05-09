@@ -1,3 +1,17 @@
+#### Sprint 15
+* Admin/
+ * New annotation module implemented []
+ * Annotation UI updated []
+
+API
+ * Annotation Group list API added 
+
+Subsites
+ * New annotation module and UI implemented []
+ 
+
+
+
 #### Sprint 14
 
 * Admin
