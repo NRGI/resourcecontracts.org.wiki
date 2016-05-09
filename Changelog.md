@@ -1,16 +1,15 @@
 #### Sprint 15
 * Admin:
- * New annotation module implemented [#868](../issues/868),
-   [#854](../issues/854),[#852](../issues/852)
- * Annotation UI updated [#791](../issues/791)
- * Annotation bug fixes  [#857](../issues/857),[#856](../issues/856)
+ * New annotation module implemented [#854](../issues/854), [#852](../issues/852)
+ * Annotation UI updated  [#791](../issues/791)
+ * Annotation bug fixes   [#857](../issues/857), [#856](../issues/856)
 
 API:
  * Annotation Group list API added 
 
 Subsites:
- * New annotation module and UI implemented []
- * Annotation bug fixes
+ * New annotation module and UI implemented 
+ * Annotation bug fixes [#868](../issues/868)
  
 
 
