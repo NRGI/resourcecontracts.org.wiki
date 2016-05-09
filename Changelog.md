@@ -9,7 +9,7 @@ API:
 
 Subsites:
  * New annotation module and UI implemented 
- * Annotation bug fixes [#868](../issues/868)
+ * Annotation bug fixes [#868](../issues/868), [#793](../issues/793)
  
 
 
