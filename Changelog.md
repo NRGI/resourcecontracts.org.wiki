@@ -8,7 +8,7 @@ API:
  * Annotation Group list API added 
 
 Subsites:
- * New annotation module and UI implemented 
+ * New annotation module and UI implemented [#694](../issues/694)
  * Annotation bug fixes [#868](../issues/868), [#793](../issues/793)
  
 
