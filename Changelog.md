@@ -1,13 +1,30 @@
+#### Sprint 16
+
+* Admin
+ * Metadata column [#918](../issues/918)
+ * Ability to re-size & move annotation marker [#882](../issues/882)
+ * Annotation box alignment issue [#898]
+ * Auto-fill feature issue [#899](../issue/899)
+ * Backend: PDF text label changed [#905](../issues/905)
+ * Need to refresh page after adding each annotation [#910](../issues/910)
+ * Save annotation [#911](../issues/9116)
+
+* Subsites:
+ * Reset button not working [#885](../issues/885)
+ * "Highlight" is not an annotation category and should not be in dropdown box [#886](../issues/886)
+ * Refined search language [#892](../issues/892)
+ * Other Minor Fixes [#907](../issues/907),[#902](../issues/902),[#912](../issues/912)
+
 #### Sprint 15
 * Admin:
  * New annotation module implemented [#854](../issues/854), [#852](../issues/852)
  * Annotation UI updated  [#791](../issues/791)
  * Annotation bug fixes   [#857](../issues/857), [#856](../issues/856)
 
-API:
+* API:
  * Annotation Group list API added 
 
-Subsites:
+* Subsites:
  * New annotation module and UI implemented [#694](../issues/694)
  * Annotation bug fixes [#868](../issues/868), [#793](../issues/793), [#858](../issues/858)
  * Social media sharing button [#265](../issues/265)
