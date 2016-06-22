@@ -13,7 +13,7 @@
  * Reset button not working [#885](../issues/885)
  * "Highlight" is not an annotation category and should not be in dropdown box [#886](../issues/886)
  * Refined search language [#892](../issues/892)
- * Other Minor Fixes [#907](../issues/907),[#902](../issues/902),[#912](../issues/912)
+ * Other Minor Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912)
 
 #### Sprint 15
 * Admin:
