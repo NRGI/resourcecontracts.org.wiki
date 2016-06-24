@@ -1,8 +1,8 @@
 #### Sprint 16
 
 * Admin:
- * Re-size & move annotation marker issue fixed [#882](../issues/882)
- * Annotations bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890)
+ * Re-size & movable annotation box feature added [#882](../issues/882)
+ * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890)
  * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905)
 
 * Subsites:
