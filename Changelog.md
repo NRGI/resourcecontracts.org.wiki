@@ -1,4 +1,16 @@
+#### Sprint 16
 
+* Admin
+ * Ability to re-size & move annotation marker [#882](../issues/882)
+ * Movement in alignment of Annotation box  issue [#898]
+ * Disable the auto-fill feature of the Article Reference in the annotaion edit box [#899](../issue/899)
+ * Need to refresh page after adding each annotation [#910](../issues/910)
+ * Other Minor issues [#911](../issues/911), [#905](../issues/905)
+
+* Subsites:
+ * Reset button in search page not working [#885](../issues/885)
+ * Support different special character for better refined search [#892](../issues/892)
+ * Other Minor Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886)
 
 #### Sprint 15
 * Admin:
