@@ -1,16 +1,12 @@
 #### Sprint 16
 
-* Admin
- * Ability to re-size & move annotation marker [#882](../issues/882)
- * Movement in alignment of Annotation box  issue [#898]
- * Disable the auto-fill feature of the Article Reference in the annotaion edit box [#899](../issue/899)
- * Need to refresh page after adding each annotation [#910](../issues/910)
- * Other Minor issues [#911](../issues/911), [#905](../issues/905)
+* Admin:
+ * Re-size & move annotation marker issue fixed [#882](../issues/882)
+ * Annotations bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890)
+ * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905)
 
 * Subsites:
- * Reset button in search page not working [#885](../issues/885)
- * Support different special character for better refined search [#892](../issues/892)
- * Other Minor Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886)
+ * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885)
 
 #### Sprint 15
 * Admin:
@@ -22,9 +18,9 @@
  * Annotation Group list API added 
 
 * Subsites:
- * New annotation module and UI implemented [#694](../issues/694)
+ * New annotation module and UI implemented 
  * Annotation bug fixes [#868](../issues/868), [#793](../issues/793), [#858](../issues/858)
- * Social media sharing button [#265](../issues/265)
+ * Social media sharing button [#694](../issues/694),[#265](../issues/265)
  
 
 
