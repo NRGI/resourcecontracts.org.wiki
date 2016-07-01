@@ -3,7 +3,7 @@
 * Admin:
  * Re-size & movable annotation box feature added [#882](../issues/882)
  * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890)
- * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905)
+ * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894)
 
 * Subsites:
  * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885)
