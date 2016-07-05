@@ -13,6 +13,7 @@
  * Checkbox added to search field for annotated contact [#891](../issues/891)
  * Displaying search results  [#888](../issues/888), [#610](../issues/610)
  * Appearance for OpenLandContracts on search engine changed [#633](../issues/633)
+ * French translations implemented [#909](../issues/909)
  * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885), [#894](../issues/894), [#668](../issues/668),
 [#785](../issues/785)
 
