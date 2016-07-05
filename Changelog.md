@@ -2,11 +2,21 @@
 
 * Admin:
  * Re-size & movable annotation box feature added [#882](../issues/882)
- * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890)
- * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894)
+ * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890),[#898]  (../issues/898),
+ * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894),[#817](../issues/817),[#](../issues/)
+ * Localisation on administration back-end interface[#897](../issues/897)
 
 * Subsites:
- * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885)
+ * Design issues on contract view page fixed [#889](../issues/889),[#918](../issues/918),[#900](../issues/900),
+   [#900](../issues/900),[#894](../issues/894),
+ * Fixing design issues on search and contract detail page [#890](../issues/890)
+ * Checkbox added to search field for annotated contact [#891](../issues/891)
+ * Displaying search results  [#888](../issues/888), [#610](../issues/610)
+ * Appearance for OpenLandContracts on search engine changed [#633](../issues/633)
+ * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885), [#894](../issues/894), [#668](../issues/668),
+[#785](../issues/785)
+
+ 
 
 #### Sprint 15
 * Admin:
