@@ -7,7 +7,7 @@ This document present the planned schedule and roadmap for the development of [R
 - Implement functionality to capture and show GeoLocation (Admin and subsites)
 - Integration with ResourceProjects.org (Admin and subsites)
 - Integrate EITI category in Annotations View (subsites)
-- Email Subscription on contracts based on the country, resources
+- Email Subscription on contracts based on the country, resources (subsites)
 - Improve contract PDF view in subsites (scrollable pdf instead of paginated pdf)
 - Ease the process of regular quality checking of data (admin) [define process and develop dashboard]
 - Implement internal newsletter to inform the selected system users on the contracts status (admin) [how many uploaded, in different countries, this week, last week, last month] 
