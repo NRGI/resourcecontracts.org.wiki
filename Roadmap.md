@@ -1,4 +1,4 @@
-This document present the planned schedule and roadmap for the future development of ResourceContracts.org.
+This document present the planned schedule and roadmap for the future of [ResourceContracts.org](ResourceContracts.org).
 
 - Implement Home Page Design (subsites)
 - Improve publishing workflow in admin to ease the publishing process (admin)
