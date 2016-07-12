@@ -1,6 +1,6 @@
 This document present the planned schedule and roadmap for the development of [ResourceContracts.org](ResourceContracts.org).
 
-- Implement Home Page Design (subsites) #783 #862
+- Implement Home Page Design (subsites) https://github.com/NRGI/resourcecontracts.org/issues/873
 - Improve publishing workflow in admin to ease the publishing process (admin)
 - Add New Relic Monitoring to diagnose and monitor the performance of the system in real time (admin, api, subsites)
 - Implement hovering over category to show the annotation description on hover (subsites)
