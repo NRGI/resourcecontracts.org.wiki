@@ -5,7 +5,7 @@
  * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890),[#898]  (../issues/898),
  * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894),[#817](../issues/817)
  * Localisation on administration back-end interface[#897](../issues/897)
- * Error when downloading word doc from backend [#931](../issues/931)
+ * Error fixed for downloading document from backend [#931](../issues/931)
 
 * Subsites:
  * Design issues on contract view page fixed [#889](../issues/889),[#918](../issues/918),[#900](../issues/900),
@@ -16,7 +16,7 @@
  * Appearance for OpenLandContracts on search engine changed [#633](../issues/633)
  * French translations implemented [#909](../issues/909)
  * Refining search for special character for better filtering of results. [#892](../issues/892)
- * Changing "Other" cluster category to "Legal Rules" [#725](../issues/725)
+ *  "Other" cluster category changed to "Legal Rules" [#725](../issues/725)
  * Mobile design updated as per new updates  [#896](../issues/896),
  * Minor issues Fixes [#907](../issues/907), [#902](../issues/902), [#912](../issues/912),  [#886](../issues/886), [#885](../issues/885), [#894](../issues/894), [#668](../issues/668),
 [#785](../issues/785), [#928](../issues/985), [#915](../issues/915), [#825](../issues/825), [#51](./issues/51)
