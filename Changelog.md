@@ -3,7 +3,7 @@
 * Admin:
  * Re-size & movable annotation box feature added [#882](../issues/882)
  * Annotation bug fixes  [#899](../issue/899), [#910](../issues/910), [#898](../issues/890),[#898]  (../issues/898),
- * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894),[#817](../issues/817),[#](../issues/)
+ * Other Minor issues fixes [#911](../issues/911), [#905](../issues/905), [#880](../issues/880), [#894](../issues/894),[#817](../issues/817)
  * Localisation on administration back-end interface[#897](../issues/897)
  * Error when downloading word doc from backend [#931](../issues/931)
 
