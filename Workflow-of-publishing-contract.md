@@ -1,62 +1,60 @@
 
 Initially, while creating the contracts publishing block will look like this,
- ![](https://cloud.githubusercontent.com/assets/7577697/13873769/c2c44b10-ed1b-11e5-8f5c-a37645767cbc.png)
+ ![0](https://cloud.githubusercontent.com/assets/7577697/16947329/34144794-4dce-11e6-98fc-d59a3fe05733.png)
+
+After the completion of text extraction from pdf.
+
+![1](https://cloud.githubusercontent.com/assets/7577697/16947357/5f86607e-4dce-11e6-84b3-42786f2cf89c.png)
+
 * All elements(Metadata,PDF Text and Annotations) are in the draft state.
 
 ### Metadata 
 * When the process complete the workflow block looks like this .
 * Only metadata is allowed to complete.
-
-![](https://cloud.githubusercontent.com/assets/7577697/13873850/4b69e7f4-ed1c-11e5-8267-b8c80c314e09.png)
+![2](https://cloud.githubusercontent.com/assets/7577697/16947402/8c6269b2-4dce-11e6-82eb-84bc87686c23.png)
 
 * When completing the metadata, it is allowed either to Publish or Reject.
 
-  ![3](https://cloud.githubusercontent.com/assets/7577697/13874227/985ebdee-ed1e-11e5-9bc1-934ab9c21b89.png)
+![3](https://cloud.githubusercontent.com/assets/7577697/16947496/22e8cf8e-4dcf-11e6-9097-6123db722488.png)
 
 * After publishing the metadata, it look like.
 
- ![4](https://cloud.githubusercontent.com/assets/7577697/13874398/bbdee6b2-ed1f-11e5-9b8d-42330d276791.png)
+![5](https://cloud.githubusercontent.com/assets/7577697/16947523/45e4d514-4dcf-11e6-85be-433045c84c94.png)
 
 * Last Published date is updated .
 * Metadata also includes the publishing of PDF.
 * Now, Metadata is allowed to unpublish and state is published.
+* On unpublishing metadata,it goes to "Draft" state.
+![7](https://cloud.githubusercontent.com/assets/7577697/16947701/44b1ce08-4dd0-11e6-8763-ce5adab57fae.png)
+
 * Similarly, after rejecting : state=> "Rejected" .
 
-  ![5](https://cloud.githubusercontent.com/assets/7577697/13874507/768a89ee-ed20-11e5-8c00-d064310bbb5e.png)
-
+![6](https://cloud.githubusercontent.com/assets/7577697/16947581/a77f858a-4dcf-11e6-8aae-977fb7ac1e67.png)
 
 ### PDF Text 
 
 * Choose Text Type: Acceptable .
 
-![6](https://cloud.githubusercontent.com/assets/7577697/13875179/7823db08-ed24-11e5-88d9-5f15e94a2ea8.png)
+![9](https://cloud.githubusercontent.com/assets/7577697/16947776/9d9351e0-4dd0-11e6-9c8c-31bc8b684ab9.png)
 
 * When the text type is "Acceptable" and Metadata is in "Published" state, then PDF Text is allowed to complete.
 
-![7](https://cloud.githubusercontent.com/assets/7577697/13875269/f8f027d2-ed24-11e5-8f39-289e88e96f1d.png)
+![12](https://cloud.githubusercontent.com/assets/7577697/16947833/fde5dd38-4dd0-11e6-8a14-f3b9e8b53814.png)
 
-* After completing , it can be published or rejected . Same as Metadata.
-
+* After completing , it can be published or rejected . The steps to complete,publish or reject are same as metadata.
 * After publishing PDF Text , Last Published date is updated.
-
-![8](https://cloud.githubusercontent.com/assets/7577697/13875625/1ce4928e-ed27-11e5-9566-83b5aefc2041.png)
+![13](https://cloud.githubusercontent.com/assets/7577697/16947871/45af71c4-4dd1-11e6-8326-9e37b373bdd6.png)
 
 ### Annotation
 
-* To complete Annotations, Metadata and PDF Text must be in published
-
-![9](https://cloud.githubusercontent.com/assets/7577697/13875725/a5e2114c-ed27-11e5-81b8-db171852f003.png)
-
+* To complete Annotations, Metadata must be in published. And the steps are same as metadata to complete,publish or reject.
 * Similarly on publishing Annotations , the Last published date for annotation is updated and  block looks like
  
-
-![10](https://cloud.githubusercontent.com/assets/7577697/13875936/e63524c2-ed28-11e5-856b-cb803fe66fbb.png)
-
+![10](https://cloud.githubusercontent.com/assets/7577697/16947928/95b7bc94-4dd1-11e6-8546-780499af1cc6.png)
 
 * When all the elements(Metadata, PDF Text and Annotation) is once published . Then "Publish All" and "Unpublish All" button is displayed.
 
-![11](https://cloud.githubusercontent.com/assets/7577697/13876026/733a5bb2-ed29-11e5-8d80-21b27b0f4edc.png)
-
+![11](https://cloud.githubusercontent.com/assets/7577697/16947963/cee24cfa-4dd1-11e6-9a75-e1001d9d089f.png)
 
 ## Note
 
