@@ -2,15 +2,14 @@
 Initially, while creating the contracts publishing block will look like this,
  ![0](https://cloud.githubusercontent.com/assets/7577697/16947329/34144794-4dce-11e6-98fc-d59a3fe05733.png)
 
-After the completion of text extraction from pdf.
+After the completion of text extraction process from pdf.
 
 ![1](https://cloud.githubusercontent.com/assets/7577697/16947357/5f86607e-4dce-11e6-84b3-42786f2cf89c.png)
 
 * All elements(Metadata,PDF Text and Annotations) are in the draft state.
 
 ### Metadata 
-* When the process complete the workflow block looks like this .
-* Only metadata is allowed to complete.
+* Initially only metadata is allowed to complete.
 ![2](https://cloud.githubusercontent.com/assets/7577697/16947402/8c6269b2-4dce-11e6-82eb-84bc87686c23.png)
 
 * When completing the metadata, it is allowed either to Publish or Reject.
