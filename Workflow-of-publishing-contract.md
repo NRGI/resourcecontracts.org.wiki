@@ -12,7 +12,7 @@ View of the block after completion of text extraction process from pdf.
 * Initially only metadata is allowed to complete.
 ![2](https://cloud.githubusercontent.com/assets/7577697/16947402/8c6269b2-4dce-11e6-82eb-84bc87686c23.png)
 
-* After the completion of metadata, either it an be Published or Rejected using the buttons present.
+* After the completion of metadata, either it can either be Published or Rejected using the buttons present.
 
 ![3](https://cloud.githubusercontent.com/assets/7577697/16947496/22e8cf8e-4dcf-11e6-9097-6123db722488.png)
 
@@ -23,7 +23,7 @@ View of the block after completion of text extraction process from pdf.
 * Last Published date is updated .
 * Metadata also includes the publishing of PDF.
 * Now, Metadata is allowed to unpublish and state is published.
-* On unpublishing metadata,it goes to "Draft" state.
+* On unpublishing metadata,it goes to "Draft" state as shown below:
 ![7](https://cloud.githubusercontent.com/assets/7577697/16947701/44b1ce08-4dd0-11e6-8763-ce5adab57fae.png)
 
 * Similarly, after rejecting : state => "Rejected" .
