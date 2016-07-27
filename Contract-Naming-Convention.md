@@ -1,5 +1,4 @@
-some description why naming conversion.
-
+Name of the contract should provide some idea about contract itself, So generating name for the contract using metadata is a simple convention of it. 
 
 For Main and associated documents:
 
@@ -11,10 +10,8 @@ Rules:
 -  When a document has two contract types, these are separated by a comma (,).
 - Contract names should not include information that is not captured in the metadata, except for special exceptions.
 - If one field is missing, there shouldn’t be a blank space left or an extra dash or comma; name should just jump to the next category.
-- Regarding the number at the end of the contract:
-  - It should always start at 001.
-  - Number will append for next contract when there are two contract that have the exact same number
-    (for eg contract A, contract A, 001, contract A, 002 ... so on)
+- When the name of a contract generated matches with the name of any previous contract, a three-digit number starting from 001 is appended in the name of second one.
+- The system will increase the number by 1 and append in the name of next contract with same name as the first.          For e.g. if Contract A; Contract A, 001; Contract A, 002 and so on.  
 
 Note : 
  - Manual edits will be possible for each contracts.
