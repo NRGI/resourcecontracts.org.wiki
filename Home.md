@@ -13,3 +13,5 @@
 [[Changelog]]
 
 [[Open Contracting Identifier]]
+
+[[Contract Naming Convention]]
