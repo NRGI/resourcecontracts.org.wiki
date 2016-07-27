@@ -1,4 +1,4 @@
-Name of the contract should provide some idea about contract itself. To standardize contract names and unique name for a contract we have guideline for naming convention.
+Name of the contract should provide some idea about contract itself. To standardize contract names we have guideline for contract naming.
 
 ##For Main and associated documents:
 
