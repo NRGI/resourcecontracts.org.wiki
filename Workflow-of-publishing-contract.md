@@ -64,6 +64,7 @@ View of the block after completion of text extraction process from pdf.
 ![13](https://cloud.githubusercontent.com/assets/7577697/17805966/bbfc9b82-6621-11e6-879b-94a82b3010cb.png)
 
 * On clicking "Unpublish All" button it unpublish each element. And the state of each element goes to "completed".
+![14](https://cloud.githubusercontent.com/assets/7577697/17805967/bc12491e-6621-11e6-9d68-af61627fa58e.png)
 
 ## Note
 
