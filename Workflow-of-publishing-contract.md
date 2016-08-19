@@ -2,14 +2,14 @@
 After creating a contract, publishing block will look like the image below:
  ![1](https://cloud.githubusercontent.com/assets/7577697/17805953/ba737dc6-6621-11e6-95fc-88625259ac03.png)
 
-View of the block after completion of text extraction process from pdf.
+While text extraction process from the contract(which is in PDF format)is not complete, the publishing block will change to:
 
 ![2](https://cloud.githubusercontent.com/assets/7577697/17805955/bae18ab4-6621-11e6-9274-cc48ca2e19aa.png)
 
-* All elements(Metadata,PDF Text and Annotations) are in draft state.
+* Notice that all of the three elements -- Metadata,PDF Text and Annotations -- will be in draft states.
 
 ### Metadata 
-* Initially only metadata is allowed to complete.
+* After the extraction process is complete, a 'Complete' button will appear in 'Action' column of Metadata. Unless you complete the action by clicking the button, you can not publish metadata and other two elements as well. 
 
 ![3](https://cloud.githubusercontent.com/assets/7577697/17805956/bb4e9852-6621-11e6-885c-0a571fdd052b.png)
 
