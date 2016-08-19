@@ -2,7 +2,7 @@
 After creating a contract, publishing block will look like the image below:
  ![1](https://cloud.githubusercontent.com/assets/7577697/17805953/ba737dc6-6621-11e6-95fc-88625259ac03.png)
 
-While text extraction process from the contract(which is in PDF format)is not complete, the publishing block will change to:
+When text extraction process from the contract(which is in PDF format)is not complete, the publishing block will change to:
 
 ![2](https://cloud.githubusercontent.com/assets/7577697/17805955/bae18ab4-6621-11e6-9274-cc48ca2e19aa.png)
 
