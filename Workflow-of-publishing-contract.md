@@ -1,9 +1,8 @@
 
-At first, while creating contracts publishing block looks as shown below:
+After creating a contract, publishing block will look like the image below:
  ![1](https://cloud.githubusercontent.com/assets/7577697/17805953/ba737dc6-6621-11e6-95fc-88625259ac03.png)
 
 View of the block after completion of text extraction process from pdf.
-
 
 ![2](https://cloud.githubusercontent.com/assets/7577697/17805955/bae18ab4-6621-11e6-9274-cc48ca2e19aa.png)
 
