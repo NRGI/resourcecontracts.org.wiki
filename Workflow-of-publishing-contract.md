@@ -1,61 +1,69 @@
 
 At first, while creating contracts publishing block looks as shown below:
- ![1](https://cloud.githubusercontent.com/assets/7577697/16981562/de95cda2-4e8a-11e6-9c9c-39f2f7032238.png)
+ ![1](https://cloud.githubusercontent.com/assets/7577697/17805953/ba737dc6-6621-11e6-95fc-88625259ac03.png)
 
 View of the block after completion of text extraction process from pdf.
 
-![2](https://cloud.githubusercontent.com/assets/7577697/16981563/dee9e202-4e8a-11e6-88a2-476a1f4276b4.png)
+
+![2](https://cloud.githubusercontent.com/assets/7577697/17805955/bae18ab4-6621-11e6-9274-cc48ca2e19aa.png)
 
 * All elements(Metadata,PDF Text and Annotations) are in draft state.
 
 ### Metadata 
 * Initially only metadata is allowed to complete.
-![3](https://cloud.githubusercontent.com/assets/7577697/16981564/deedbbfc-4e8a-11e6-8faf-93fb6c74c071.png)
+
+![3](https://cloud.githubusercontent.com/assets/7577697/17805956/bb4e9852-6621-11e6-885c-0a571fdd052b.png)
 
 * After the completion of metadata, either it can either be Published or Rejected using the buttons present.
 
-![4](https://cloud.githubusercontent.com/assets/7577697/16981566/deeef15c-4e8a-11e6-9c8a-96e80401f819.png)
+![4](https://cloud.githubusercontent.com/assets/7577697/17806085/35382ec6-6622-11e6-8b62-c8d6bae5f862.png)
 
 * After publishing the metadata, the block looks as shown below:
 
-![5](https://cloud.githubusercontent.com/assets/7577697/16981565/deeec952-4e8a-11e6-80a3-08f30249baf7.png)
+![5](https://cloud.githubusercontent.com/assets/7577697/17805958/bb807db8-6621-11e6-9955-5602cd3e3511.png)
 
-* Last Published date is updated .
+
+* Published date and publisher is updated .
+* Link is added to published info , which checks the availability of specific element in subsite (resourcecontracts.org or openlandcontracts.org).
 * Metadata also includes the publishing of PDF.
 * Now, Metadata is allowed to unpublish and state is published.
-* On unpublishing metadata,it goes to "Draft" state as shown below:
-
-![6](https://cloud.githubusercontent.com/assets/7577697/16981567/deef81ee-4e8a-11e6-8885-3ac3100fb585.png)
+* On unpublishing metadata.
+    * Metadata is deleted from elasticsearch.
+    * If the state is "published" then it goes one step backward to "completed" else the state is same as earlier.
+    
+![6](https://cloud.githubusercontent.com/assets/7577697/17805959/bb80dcf4-6621-11e6-8089-55f99b3679f1.png)
 
 * Similarly, after rejecting : state => "Rejected" .
 
-![7](https://cloud.githubusercontent.com/assets/7577697/16981568/df2428e0-4e8a-11e6-8497-0ff6cfd78f43.png)
+![7](https://cloud.githubusercontent.com/assets/7577697/17805961/bb990824-6621-11e6-93f6-fefd126c1248.png)
 
 ### PDF Text 
 
 * Choose Text Type: Acceptable .
 
-![8](https://cloud.githubusercontent.com/assets/7577697/16981569/df41a104-4e8a-11e6-93dd-9c1cf4b2aeff.png)
+![8](https://cloud.githubusercontent.com/assets/7577697/17805960/bb8e37e6-6621-11e6-8ba6-ec6843baaae2.png)
 
 * When the text type is "Acceptable" and Metadata is in "Published" state, then PDF Text is allowed to complete.
 
-![9](https://cloud.githubusercontent.com/assets/7577697/16981570/df44d8f6-4e8a-11e6-81a9-bf9d82537f25.png)
+![9](https://cloud.githubusercontent.com/assets/7577697/17805962/bbbad256-6621-11e6-8330-5677d17a468b.png)
 
 * After completion of PDF Text, it can be published or rejected . The steps to complete,publish or reject are  same as metadata.
+![10](https://cloud.githubusercontent.com/assets/7577697/17805963/bbe7245a-6621-11e6-9b82-58cc6f9228dd.png)
 * After publishing PDF Text , Last Published date is updated.
-![10](https://cloud.githubusercontent.com/assets/7577697/16981571/df4e78c0-4e8a-11e6-824e-8391610d9f6d.png)
+![11](https://cloud.githubusercontent.com/assets/7577697/17805964/bbedfce4-6621-11e6-9b20-d9d38fdf6fc4.png)
 
 ### Annotation
 
 * To complete Annotations, Metadata must be published. And the steps are as same as metadata to complete annotations and then to publish or reject.
 * Similarly on publishing Annotations , the Last published date for annotation is updated and  block looks as:
  
-![11](https://cloud.githubusercontent.com/assets/7577697/16981573/df55e434-4e8a-11e6-81ad-e728ca69b2e9.png)
+![12](https://cloud.githubusercontent.com/assets/7577697/17805965/bbf3d934-6621-11e6-930e-e410d6b75c8c.png)
 
 * When all the elements(Metadata, PDF Text and Annotation) is once published . Then "Publish All" and "Unpublish All" button is displayed.
 
-![12](https://cloud.githubusercontent.com/assets/7577697/16981572/df54588a-4e8a-11e6-82dd-e0ec12366be1.png)
+![13](https://cloud.githubusercontent.com/assets/7577697/17805966/bbfc9b82-6621-11e6-879b-94a82b3010cb.png)
 
+* On clicking "Unpublish All" button it unpublish each element. And the state of each element goes to "completed".
 
 ## Note
 
