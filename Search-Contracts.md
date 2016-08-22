@@ -7,7 +7,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 |Parameter|Description   |
 |---|---|
 |query   | Query text to search for in the contracts metadata, annotation and text. |
-|country| Filters the search result by country which can be multiple and is separated by pipe  i.e country=NP|US. (Optional)|
+|country| Filters the search result by country which can be multiple and is separated by pipe  i.e country=NP\|US. (Optional)|
 |year| Filters the search result by year which can be multiple and is separated by pipe i.e year=2010|2011. (Optional)|
 |resource| Filters the search result by resource which can be multiple and is separated by pipe i.e year=coal|oil. (Optional)|
 |group| Search group to search the Query text, could be one or all of the following options - metadata, annotation, and text. Its mandatory. i.e /contracts/search?group=annotations,text&q={query}|
