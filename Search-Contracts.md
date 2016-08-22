@@ -8,8 +8,8 @@ It searches query term in the all the contracts metadata, annotation and text an
 |---|---|
 |query   | Query text to search for in the contracts metadata, annotation and text. |
 |country| Filters the search result by country which can be multiple and is separated by pipe  i.e country=NP\|US. (Optional)|
-|year| Filters the search result by year which can be multiple and is separated by pipe i.e year=2010|2011. (Optional)|
-|resource| Filters the search result by resource which can be multiple and is separated by pipe i.e year=coal|oil. (Optional)|
+|year| Filters the search result by year which can be multiple and is separated by pipe i.e year=2010\|2011. (Optional)|
+|resource| Filters the search result by resource which can be multiple and is separated by pipe i.e year=coal\|oil. (Optional)|
 |group| Search group to search the Query text, could be one or all of the following options - metadata, annotation, and text. Its mandatory. i.e /contracts/search?group=annotations,text&q={query}|
 |contract_type| It filters the result according to contract type. |
 |company_name| It filters the result according to the company name. |
@@ -55,7 +55,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 
 Request
 
-`curl -GET "http://end-point-uri/contracts/search?group=metadata,annotations,text&country_code=ph&per_page=2"`
+`curl -GET "http://end-point-uri/contracts/search?group=metadata|annotations|text&country_code=ph&per_page=2"`
 
 Response
 
