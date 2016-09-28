@@ -1,4 +1,4 @@
-Clipping Feature is primarily designed to pin (or clip) different annotations of different contracts so that they could be compared, shared, downloaded or printed. With this module, one can browse different contracts, select the annotation(s) one is interested in (meaning clip those annotation), and then view those clipped annotations in one place.
+Clipping Feature is primarily designed to pin (or clip) different annotations of different contracts so that they could be compared, shared, downloaded or printed. With this module, one can browse different contracts, select the interested annotation(s) (meaning clip those annotation), and then view those clipped annotations in one place.
 
 ## Local Storage
 
