@@ -51,5 +51,5 @@ The save action allows the selected clipped annotation to save in database from 
 
 Print button allows you to print clipped annotation .
 
-## Clear Clips
+### Clear Clips
  On clicking clear clips button delete all the clips from local storage.
