@@ -4,6 +4,8 @@ Clipping Feature is primarily designed to pin (or clip) different annotations of
 
 This is the most easy option as the clipped annotations will be saved locally. There would be no concept of saving as such, since the once the annotation are added to the storage, they will be saved in the local storage, unless the browser cache is cleared. Sharing such annotation means that these clips need to be sent to server, prepare a page listing all those clips and generate unique URL. That url will then be shared by the user. However if the user changes the computer, the user has to again clip those annotations. Or If some other users uses the computer where the clips are done, then those clips will appear
 
+
+
 Feature of clipping are explained below :
 
 ### View Clip
