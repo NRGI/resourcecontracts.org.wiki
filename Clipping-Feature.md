@@ -18,7 +18,7 @@ Feature of clipping are explained below :
 
 ### Clip Button
 * In contract view page or summary page, clip mode can be enable or disable by clicking the clip icon as mentioned above. 
-*When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon (clip icon with + sign). 
+* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon (clip icon with + sign). 
 * Similarly, all of the annotation can be clipped at once by clicking clip all text just above the annotation lists. Same thing goes with contract summary page.
 
 ![clip_off](https://cloud.githubusercontent.com/assets/8087920/18777824/f97169c2-8190-11e6-800e-1f5f1819c324.png)
