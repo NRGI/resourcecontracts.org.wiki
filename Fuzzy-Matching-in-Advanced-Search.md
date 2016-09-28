@@ -19,6 +19,7 @@ So it also display the result for "_stabilization_" .
 113 results are found.
 
 * When stabilisation is searched by wrapping "stabilisation" 
+
   http://rc-site-demo.elasticbeanstalk.com/rc/public/search?q=%22stabilisation%22
 
 ![wraptext](https://cloud.githubusercontent.com/assets/7577697/18911508/2e369db6-859d-11e6-8899-d94f43278c89.png)
@@ -27,6 +28,7 @@ So it also display the result for "_stabilization_" .
 
 
 * Similarly, on searching stabilisation it with country=Guinea.
+
   http://rc-site-demo.elasticbeanstalk.com/rc/public/search?q=stabilisation&country=gn
 
 ![withoutwrap](https://cloud.githubusercontent.com/assets/7577697/18911976/a6ffc3c4-859f-11e6-9a73-6b498a6292fd.png)
