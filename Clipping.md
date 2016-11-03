@@ -4,4 +4,8 @@ Clips are not visible from the homepage. But once you open the contract page (co
 
 ![image](https://cloud.githubusercontent.com/assets/120488/19959070/031f3ee4-a1cc-11e6-858d-bca51ca1c836.png)
 
-Click on the icon ![image](https://cloud.githubusercontent.com/assets/120488/19958945/13d45950-a1cb-11e6-87aa-c0ec83c4434c.png) will show the clipping feature as follows. 
+Click on the icon ![image](https://cloud.githubusercontent.com/assets/120488/19958945/13d45950-a1cb-11e6-87aa-c0ec83c4434c.png) will enable the clipping feature and you will be able to collect the annotations of your interest.
+
+![image](https://cloud.githubusercontent.com/assets/120488/19959160/b2e8ae32-a1cc-11e6-896d-5394e8d132d6.png)
+
+You may clip the annotations of one contract/document at a time. Click on `1. Clip All` to clip all the annotations, you may click `2 `![image](https://cloud.githubusercontent.com/assets/120488/19959209/1a104566-a1cd-11e6-95e2-b8f8559c1e34.png) to clip individual annotation. 
