@@ -9,3 +9,8 @@ Click on the icon ![image](https://cloud.githubusercontent.com/assets/120488/199
 ![image](https://cloud.githubusercontent.com/assets/120488/19959160/b2e8ae32-a1cc-11e6-896d-5394e8d132d6.png)
 
 You may clip the annotations of one contract/document at a time. Click on `Clip All` (_see 1 above_) to clip all the annotations, you may click ![image](https://cloud.githubusercontent.com/assets/120488/19959209/1a104566-a1cd-11e6-95e2-b8f8559c1e34.png) (_see 2_) to clip individual annotation. 
+
+As you start clipping, you will see the count of clips being updated in `View Clips(xx)` in top-left of page. The clipped annotations will show different icon ![image](https://cloud.githubusercontent.com/assets/120488/19959307/c59a1c5e-a1cd-11e6-9e96-3f01b2e926c6.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/19959265/7edfc55c-a1cd-11e6-9ace-2941403c5c56.png)
+
