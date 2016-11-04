@@ -1,10 +1,13 @@
 ## Introduction 
 
-The clipping (do we call it clipping or comparison) module is primarily designed to clip annotations of different contracts so that they can be compared, shared, downloaded or printed. With this module, one can browse different contracts, select the interested annotation(s)and then view those clipped annotations in one place.
+The clipping (do we call it clipping or comparison) module is primarily designed to clip annotations of different contracts so that they can be compared, shared, downloaded or printed. With this module, one can browse different contracts, select the interested annotation(s) and then view those clipped annotations in one location. The output is a downloadable Excel file that can be used to analyse the annotations content. 
 
-Clipping is the feature to collect the annotations (made to the contracts) in one place so that one can download and analyse the annotations content in excel file. 
+Clips are not visible from the homepage but once you open the contract view page or contract summary page the icon is displayed ![image](https://cloud.githubusercontent.com/assets/120488/19958945/13d45950-a1cb-11e6-87aa-c0ec83c4434c.png) on the top left of the page in the toolbar. 
 
-Clips are not visible from the homepage. But once you open the contract page (contract view page or contract summary page), you will see this icon ![image](https://cloud.githubusercontent.com/assets/120488/19958945/13d45950-a1cb-11e6-87aa-c0ec83c4434c.png) on the top left of the page in the toolbar
+## Clip Button
+* In contract view page or summary page, clip mode can be enable or disable by clicking the clip icon as mentioned above. 
+* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon (clip icon with + sign). 
+* Similarly, all of the annotation can be clipped at once by clicking clip all text just above the annotation lists. Same thing goes with contract summary page.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/19959070/031f3ee4-a1cc-11e6-858d-bca51ca1c836.png)
 
