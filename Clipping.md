@@ -1,3 +1,7 @@
+## Introduction 
+
+The clipping (do we call it clipping or comparison) module is primarily designed to clip annotations of different contracts so that they can be compared, shared, downloaded or printed. With this module, one can browse different contracts, select the interested annotation(s)and then view those clipped annotations in one place.
+
 Clipping is the feature to collect the annotations (made to the contracts) in one place so that one can download and analyse the annotations content in excel file. 
 
 Clips are not visible from the homepage. But once you open the contract page (contract view page or contract summary page), you will see this icon ![image](https://cloud.githubusercontent.com/assets/120488/19958945/13d45950-a1cb-11e6-87aa-c0ec83c4434c.png) on the top left of the page in the toolbar
