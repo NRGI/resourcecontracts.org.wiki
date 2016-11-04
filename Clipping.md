@@ -21,3 +21,13 @@ As you start clipping, you will see the count of clips being updated in `View Cl
 
 ![image](https://cloud.githubusercontent.com/assets/120488/19959265/7edfc55c-a1cd-11e6-9ace-2941403c5c56.png)
 
+
+## Save
+The save action allows the selected clipped annotation to be save in database from localstorage by generating a unique URL. On saving the clipped annotation Share button is enabled. Share button allows to share the unique clip URL in Facebook, twitter, google plus or email.
+
+## Print
+Print button allows you to print clipped annotation.
+
+## Clear Clips
+On clicking clear clips button delete all the clips from local storage.
+
