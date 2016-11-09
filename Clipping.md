@@ -21,14 +21,15 @@ As you start clipping, you will see the count of clips being updated in `View Cl
 
 ![image](https://cloud.githubusercontent.com/assets/120488/19959265/7edfc55c-a1cd-11e6-9ace-2941403c5c56.png)
 
+## Download
+Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
 
 ## Share
-
-Share button allows to share the unique clip URL in Facebook, Twitter or email.
+Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
 ## Print
-Print button allows you to print clipped annotation.
+Print allows for the printing of the clipped annotation.
 
 ## Clear Clips
-On clicking clear clips button delete all the clips from local storage.
+On clicking the clear clips button all the clips will be removed. 
 
