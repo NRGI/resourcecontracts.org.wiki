@@ -13,19 +13,19 @@ The clipping (do we call it clipping or comparison) module is primarily designed
 * When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon (clip icon with + sign).
 * Similarly, all of the annotation can be clipped at once by clicking clip all text just above the annotation lists. Same thing goes with contract summary page.
 
-###Clip Page
+### Clip Page
 * Click the "view clip" button which takes to clip list page .
 * Clip Page contain Download, save and print buttons at the right side of the page can be clicked to download, save and print the selected clips respectively.
 * Check and uncheck box are available in leftmost corner of clip list .
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
 
-### Download
+### Clip Download
 Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
 
-### Share
+### Clip Share
 Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
-### Print
+### Clip Print
 Print allows for the printing of the clipped annotation.
 
 ### Clear Clips
