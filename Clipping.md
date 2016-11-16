@@ -35,7 +35,8 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 ### Clip Share
 * Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
-![](http://i66.tinypic.com/1622v0g.jpg)
+![](http://i68.tinypic.com/286u3cg.jpg)
+
 ### Clip Print
 * Printing allows for the printing of the clipped annotations.
 
