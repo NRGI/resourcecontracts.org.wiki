@@ -4,17 +4,17 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ### Activate Clipping
 * Activate the clipping function by clicking on the clip button to the right of the download and share buttons. 
-* Proceed by selecting the relevant annotation category. 
+* Clip icons are now visible next to each annotation category. 
 
 ![](http://i67.tinypic.com/2r2ureo.jpg)
 
-
+### Select Annotations
+* Proceed by selecting the relevant annotation category(s). 
+* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon.
+* Similarly, all of the annotations can be clipped at once by clicking clip all text just above the annotation lists.
 * On the header of contract list page there is a visible blue button called "view clips" along with the total number of clips wrapped in a bracket.
 
-### Clip Button
-* In contract view page or summary page, clip mode can be enable or disable by clicking the clip icon.
-* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon (clip icon with + sign).
-* Similarly, all of the annotations can be clipped at once by clicking clip all text just above the annotation lists.
+![](http://i63.tinypic.com/20iudg2.jpg)
 
 ### Clip Page
 * Click the "view clips" button which takes you to clip list page.
