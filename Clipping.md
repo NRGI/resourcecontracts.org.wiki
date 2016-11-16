@@ -16,10 +16,10 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ![](http://i63.tinypic.com/20iudg2.jpg)
 
-### Clip Page
-* Click the "view clips" button which takes you to clip list page.
-* Clip Page contain download, share and print buttons at the right side of the page can be clicked to download, share and print the selected clips respectively.
-* Check and uncheck box are available in leftmost corner of clip list .
+### Clip List Page
+* Click the "view clips" button will navigate to the clip list page.
+* The clip list page contains download, share and print buttons at the right of the page.
+* Check and uncheck box are available in leftmost corner of clip list.
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
 
 ![](http://i68.tinypic.com/11ak2si.jpg)
