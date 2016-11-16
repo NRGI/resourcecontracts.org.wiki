@@ -41,7 +41,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Printing allows for the printing of the clipped annotations.
 
 ### Clipping Use Cases
-* Comparisons across countries: How do provisions on royalties compare across countries?
+* Comparisons across countries: How do provisions on royalties compare across jurisdictions?
 * Comparison across one company operating in different countries: What is the the income tax rate paid by a company in different jurisdictions? 
 * Easier contract navigation: Enable more CSOs to utilize the actual content from contracts.
 * Negotiations: Regional collective action towards contract disclosure combined with the ResourceContracts clipping functionality will put governments on a more equal footing with companies in terms of well-informed contract negotiations. 
