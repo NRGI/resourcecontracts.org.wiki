@@ -7,7 +7,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Activate the clipping function by clicking on the clip icon. 
 * Proceed by selecting the relevant annotation category. 
 
-![](http://tinypic.com/r/i4k5cl/9)
+![](http://i65.tinypic.com/i4k5cl.jpg)
 
 ### Hide Clip
 * The hide text just off the button triggers the view clip button to disappear form the header.
