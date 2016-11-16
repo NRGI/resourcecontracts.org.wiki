@@ -20,6 +20,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * The clip list page contains download, print and share buttons at the right of the page.
 * Check and uncheck box are available in leftmost corner of clip list.
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
+* Clicking on the "Clear All Clips" text will remove all saved clips. 
 
 ![](http://i68.tinypic.com/30j3995.jpg)
 
@@ -39,9 +40,6 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ### Clip Print
 * Printing allows for the printing of the clipped annotations.
-
-### Clear Clips
-* On clicking the clear clips button all the clips will be removed. 
 
 ### Clipping Use Cases
 * Comparisons across countries: How do provisions on royalties compare across countries?
