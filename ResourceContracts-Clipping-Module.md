@@ -8,7 +8,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ![](http://i67.tinypic.com/6h7s4n.jpg)
 
-### Select Annotations
+### Annotation Clipping
 * When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon. The clip icon will change from grey to blue when selected. 
 * Similarly all the annotations can be clipped simultaneously by clicking the "Clip All" text above the annotation lists.
 * A selected annotation can be removed from the "Clip List" by clicking on the relevant clip icon which will change the clip icon colour from blue to grey. 
@@ -25,19 +25,19 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ![](http://i68.tinypic.com/1rq0xu.jpg)
 
-### Hide Clip
+### Hide Clips
 * The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
 * In order to activate the button visible again, it is necessary to go to contract view page or summary page and click the clip icon at right side of page beside the download and share button.
 
-### Clip Download
+### Download Clips
 * Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
 
-### Clip Share
+### Share Clips
 * Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
 ![](http://i65.tinypic.com/2nbwvuh.jpg)
 
-### Clip Print
+### Print Clips
 * Printing allows for the printing of the clipped annotations.
 
 ### Clipping Use Cases
