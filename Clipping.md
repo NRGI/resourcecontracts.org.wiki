@@ -6,8 +6,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Activate the clipping function by clicking on the clip button to the right of the download and share buttons. 
 * Proceed by selecting the relevant annotation category. 
 
-http://i67.tinypic.com/2r2ureo.jpg
-
+![](http://i67.tinypic.com/2r2ureo.jpg)
 
 
 * On the header of contract list page there is a visible blue button called "view clips" along with the total number of clips wrapped in a bracket.
