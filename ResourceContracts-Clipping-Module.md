@@ -10,13 +10,13 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ### Select Annotations
 * When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon.
-* Similarly all the annotations can be clipped simultaneously by clicking clip all text just above the annotation lists.
-* On the header of contract list page there is a visible blue button called "view clips" along with the total number of clips wrapped in a bracket.
+* Similarly all the annotations can be clipped simultaneously by clicking the "Clip All" text above the annotation lists.
+* On the header of contract list page a visible blue "View Clips" button, along with the total number of clips wrapped in a bracket, is displayed.
 
 ![](http://i63.tinypic.com/20iudg2.jpg)
 
 ### Clip List Page
-* Clicking on the "View Clips" button will navigate to the clip list page.
+* Clicking on the "View Clips" button will navigate to the "Clip List Page.
 * The clip list page contains download, print and share buttons at the right of the page.
 * Check and uncheck box are available in leftmost corner of clip list.
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
