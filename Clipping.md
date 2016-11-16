@@ -33,3 +33,8 @@ Print allows for the printing of the clipped annotation.
 ### Clear Clips
 On clicking the clear clips button all the clips will be removed. 
 
+### Use Cases
+* Comparisons across countries: Ask questions such as - How do provisions on royalties compare across countries?
+* Easier navigation of the contracts: Enable more CSOs to utilize the actual content from contracts.
+* Negotiations: Regional collective action towards contract disclosure combined with the ResourceContracts clipping functionality will put governments on a more equal footing with companies in terms of well-informed contract negotiations
+
