@@ -21,7 +21,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Check and uncheck box are available in leftmost corner of clip list.
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
 
-![](http://i68.tinypic.com/11ak2si.jpg)
+![](http://i68.tinypic.com/30j3995.jpg)
 
 ### Hide Clip
 * The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
