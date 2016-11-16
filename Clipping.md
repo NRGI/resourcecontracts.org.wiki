@@ -3,10 +3,10 @@
 The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.org/) module is primarily designed to clip annotations of different contracts to be compared, shared, downloaded or printed. Users can browse different contracts, select the relevant annotation(s) and then view those clipped annotations in one location. The output is a downloadable file that can be used to analyse the annotations content. 
 
 ### Activate Clipping
-* Activate the clipping function by clicking on the clip button. 
+* Activate the clipping function by clicking on the clip button to the right of the download and share buttons. 
 * Proceed by selecting the relevant annotation category. 
 
-![](http://i65.tinypic.com/i4k5cl.jpg)
+http://i67.tinypic.com/2r2ureo.jpg
 
 
 
