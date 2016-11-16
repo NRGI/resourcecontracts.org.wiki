@@ -9,36 +9,37 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 ![](http://i67.tinypic.com/2r2ureo.jpg)
 
 ### Select Annotations
-* Proceed by selecting the relevant annotation category(s). 
-* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the add to clip view icon.
-* Similarly, all of the annotations can be clipped at once by clicking clip all text just above the annotation lists.
+* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon.
+* Similarly all the annotations can be clipped simultaneously by clicking clip all text just above the annotation lists.
 * On the header of contract list page there is a visible blue button called "view clips" along with the total number of clips wrapped in a bracket.
 
 ![](http://i63.tinypic.com/20iudg2.jpg)
 
 ### Clip List Page
-* Click the "view clips" button will navigate to the clip list page.
-* The clip list page contains download, share and print buttons at the right of the page.
+* Clicking on the "View Clips" button will navigate to the clip list page.
+* The clip list page contains download, print and share buttons at the right of the page.
 * Check and uncheck box are available in leftmost corner of clip list.
 * Clipped annotation can be viewed individually in popup by clicking on view icon on right of each table row.
 
 ![](http://i68.tinypic.com/11ak2si.jpg)
 
 ### Hide Clip
-* The hide text just off the button triggers the view clip button to disappear form the header.
-* In order to make the button visible again, it is necessary to go to contract view page or summary page and click the clip icon at right side of page beside the download and share button.
+* The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
+* In order to activate the button visible again, it is necessary to go to contract view page or summary page and click the clip icon at right side of page beside the download and share button.
 
 ### Clip Download
-Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
+* Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
+
+![](http://i68.tinypic.com/6rk0uc.jpg)
 
 ### Clip Share
-Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
+* Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
 ### Clip Print
-Print allows for the printing of the clipped annotation.
+* Printing allows for the printing of the clipped annotations.
 
 ### Clear Clips
-On clicking the clear clips button all the clips will be removed. 
+* On clicking the clear clips button all the clips will be removed. 
 
 ### Use Cases
 * Comparisons across countries: How do provisions on royalties compare across countries?
