@@ -9,8 +9,9 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 ![](http://i67.tinypic.com/2r2ureo.jpg)
 
 ### Select Annotations
-* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon.
+* When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon. The clip icon will change from grey to blue when selected. 
 * Similarly all the annotations can be clipped simultaneously by clicking the "Clip All" text above the annotation lists.
+* A selected annotation can be removed from the "Clip List" by clicking on the relevant clip icon which will change the clip icon colour from blue to grey. 
 * On the header of contract list page a visible blue "View Clips" button, along with the total number of clips wrapped in a bracket, is displayed.
 
 ![](http://i63.tinypic.com/20iudg2.jpg)
