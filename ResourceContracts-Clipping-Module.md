@@ -32,8 +32,6 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 ### Clip Download
 * Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
 
-![](http://i68.tinypic.com/6rk0uc.jpg)
-
 ### Clip Share
 * Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
