@@ -36,14 +36,13 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Share allows for the sharing of the unique clip URL in Facebook, Twitter or email.
 
 ![](http://i66.tinypic.com/1622v0g.jpg)
-
 ### Clip Print
 * Printing allows for the printing of the clipped annotations.
 
 ### Clear Clips
 * On clicking the clear clips button all the clips will be removed. 
 
-### Use Cases
+### Clipping Use Cases
 * Comparisons across countries: How do provisions on royalties compare across countries?
 * Comparison across a company operating in different countries: What is the the income tax rate paid by a company in different jurisdictions? 
 * Easier navigation of the contracts: Enable more CSOs to utilize the actual content from contracts.
