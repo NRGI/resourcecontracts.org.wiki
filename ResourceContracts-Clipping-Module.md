@@ -6,7 +6,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Activate the clipping function by clicking on the clip button to the right of the download and share buttons. 
 * Clip icons are now visible next to each annotation category. 
 
-
+![](http://i67.tinypic.com/6h7s4n.jpg)
 
 ### Select Annotations
 * When clip mode is on, annotations listed on the left sidebar can be clipped individually by clicking the clip icon. The clip icon will change from grey to blue when selected. 
