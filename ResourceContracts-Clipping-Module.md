@@ -27,7 +27,7 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ### Hide Clips
 * The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
-* In order to activate the button visible again, it is necessary to go to contract view page or summary page and click the clip icon at right side of page beside the download and share button.
+* In order to reactivate the button, navigate to the contract view page or summary page and click the clip icon.
 
 ### Download Clips
 * Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
