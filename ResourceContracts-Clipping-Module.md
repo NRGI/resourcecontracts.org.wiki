@@ -17,6 +17,10 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 
 ![](http://i66.tinypic.com/6nxgfp.jpg)
 
+### Hide Clips
+* The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
+* In order to reactivate the button, navigate to the contract view page or summary page and click the clip icon.
+
 ### Clip List Page
 * Clicking on the "View Clips" button will navigate to the "Clip List Page.
 * The clip list page contains download, print and share buttons at the right of the page.
@@ -25,10 +29,6 @@ The clipping, or comparison, [ResourceContracts](http://www.resourcecontracts.or
 * Clicking on the "Clear All Clips" text will remove all saved clips. 
 
 ![](http://i68.tinypic.com/1rq0xu.jpg)
-
-### Hide Clips
-* The hide text to the right of the "View Clips" button triggers the removal of the view clip button from the header.
-* In order to reactivate the button, navigate to the contract view page or summary page and click the clip icon.
 
 ### Download Clips
 * Download allows for the downloading of the clipped annotation in CSV or PDF formats. 
