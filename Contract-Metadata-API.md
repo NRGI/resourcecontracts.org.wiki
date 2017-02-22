@@ -19,7 +19,7 @@ or
 
 ```
 {
-  id: Integer,
+id: Integer,
   open_contracting_id: String,
   name: String,
   identifier: String,
@@ -72,7 +72,10 @@ or
   ],
   source_url: String,
   amla_url: String,
-  publisher_type: String,
+  publisher: {
+	type:string,
+	note:string
+  },
   retrieved_at: String,
   created_at: String,
   note: String,
@@ -82,6 +85,7 @@ or
   is_ocr_reviewed: Boolean (true or false),
   is_pages_missing: Boolean (true or false),
   is_annexes_missing: Boolean (true or false),
+  is_contract_signed: Boolean (true or false),
   file: [
     {
       url: String,
@@ -109,8 +113,7 @@ or
       is_published: Boolean
     }
   ]
-}
-```
+}```
 
 **HTTP GET**
 
