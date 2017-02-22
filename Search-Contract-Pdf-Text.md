@@ -17,6 +17,9 @@ It provides the contract pdf search result for the given contract.
 {
    results: [{  
       page_no: Integer,
+      contract_id: Integer,
+      open_contracting_id: String,
+      type: String,
       text: String
    }],
    total:Integer
