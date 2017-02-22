@@ -19,7 +19,7 @@ or
 
 ```
 {
-id: Integer,
+  id: Integer,
   open_contracting_id: String,
   name: String,
   identifier: String,
