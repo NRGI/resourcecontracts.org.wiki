@@ -113,8 +113,8 @@ or
       is_published: Boolean
     }
   ]
-}```
-
+}
+```
 **HTTP GET**
 
 Request
