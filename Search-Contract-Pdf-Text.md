@@ -44,12 +44,16 @@ HTTP Status Code 200
          {
             page_no: 27,
             contract_id: 977,
-            text: " Impôt sur les Sociétés et la soumettra au Congo avec toute la documentation requise à titre de pièces justificatives de ses obligations en matière d'Impôt sur les Sociétés Afin de permettre"
+            open_contracting_id: "ocds-591adf-2394038626",
+            text: " Impôt sur les Sociétés et la soumettra au Congo avec toute la documentation requise à titre de pièces justificatives de ses obligations en matière d'Impôt sur les Sociétés Afin de permettre",
+            type: "text"
          },
          {
             page_no: 22,
             contract_id: 977,
-            text: "22 CHAPITRE VI - VERIFICATION DES COMPTES ARTICLE 22 Le Congo peut vérifier la comptabilité des Coûts Pétroliers, soit par ses propres agents, soit par l'intermédiaire"
+            open_contracting_id: "ocds-591adf-2394038626",
+            text: "22 CHAPITRE VI - VERIFICATION DES COMPTES ARTICLE 22 Le Congo peut vérifier la comptabilité des Coûts Pétroliers, soit par ses propres agents, soit par l'intermédiaire",
+            type: "text"
          }
    ]
 
