@@ -17,7 +17,8 @@ It gives the page-wise text of contract pdf. There's an optional page filter, wh
 {
   results: [{  
       contract_id: Integer,
-      id: Integer
+      id: Integer,
+      open_contracting_id: String,
       text: String,
       pdf_url: String
       page_no: Integer,
