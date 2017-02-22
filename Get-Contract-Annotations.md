@@ -42,9 +42,13 @@ Response Attribute
       id: Integer
       quote: String,
       text: String,
-      tags: Array,
       category: String,
+      category_key: String,
+      article_reference: String,
+      cluster: String,
       page_no: Integer,
+      open_contracting_id: String,
+      annotation_id: Integer,
       shapes: [{  
          type: String,
          geometry: {
