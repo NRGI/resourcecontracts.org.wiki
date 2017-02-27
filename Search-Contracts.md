@@ -130,8 +130,8 @@ HTTP Status Code 200
     "Production or Profit Sharing Agreement"
   ],
   company_name: {
-    "Johson Gold Mining Corporation",
-    "Rapu-Rapu Minerals Incorporated"
+    "0":"Johson Gold Mining Corporation",
+    "1":"Rapu-Rapu Minerals Incorporated"
   },
   corporate_group: [ ],
   from: 0,
