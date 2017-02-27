@@ -17,7 +17,7 @@ Response Attribute
 {
   results: [{  
       contract_id: Integer,
-      id: Integer
+      id: String
       quote: String,
       text: String,
       tags: Array,
