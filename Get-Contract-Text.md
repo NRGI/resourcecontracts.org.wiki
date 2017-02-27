@@ -44,6 +44,7 @@ HTTP Status Code 200
       {  
          "contract_id":999,
          "id":"33559",
+         "open_contracting_id": "ocds-591adf-9547768832", 
          "text":"valuation, development and production operations arrangement 
             \nand it shall cover Petroleum Operations in the Contract Area. The rights and obligations of 
             \nthe Parties under this Agreement shall take effect from the Effective Date. Albpetrol shall 
