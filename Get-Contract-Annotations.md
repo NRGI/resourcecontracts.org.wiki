@@ -138,29 +138,31 @@ HTTP Status Code 200
 
 ```
 {
-   total: 2,
+   total: 1,
    result: [
-      {
-      contract_id: 999,
-      id: "4418",
-      quote: null,
-      text: "Peru",
-      tags: [ ],
-      category: "Country",
-      page_no: 1,
-      shapes: [
-         {
-            type: "rect",
-            geometry: {
-                  x: 0.59428571428571,
-                  width: 0.054285714285714,
-                  y: 0.16057007125891,
-                  height: 0.030106888361045
-                     }
-         }
-            ]
-      }
-  ]
+   {
+     contract_id: 999,
+     open_contracting_id: "ocds-591adf-9547768832",
+     id: "6160",
+     annotation_id: 16118,
+     quote: null,
+     text: "2013",
+     category: "Year of contract signature",
+     category_key: "year-of-contract-signature",
+     article_reference: "",
+     page_no: 1,
+     cluster: "General",
+     shapes: [
+     {
+        type: "rect",
+        geometry: {
+           x: 0.37285714285714,
+           width: 0.06,
+           y: 0.59210213776722,
+           height: 0.032114014251782
+        }
+    }]
+   }]
 }
 
 ```
