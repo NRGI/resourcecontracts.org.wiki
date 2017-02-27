@@ -46,7 +46,7 @@ It searches query term in the all the contracts metadata, annotation and text an
     },
   ],
   contract_type: Array,
-  company_name: Array,
+  company_name: Object,
   corporate_group: Array,
   from: Integer,
   per_page: Integer
@@ -129,10 +129,10 @@ HTTP Status Code 200
   contract_type: [
     "Production or Profit Sharing Agreement"
   ],
-  company_name: [
+  company_name: {
     "Johson Gold Mining Corporation",
     "Rapu-Rapu Minerals Incorporated"
-  ],
+  },
   corporate_group: [ ],
   from: 0,
   per_page: "2"
