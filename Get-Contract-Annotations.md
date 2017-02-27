@@ -22,7 +22,12 @@ Response Attribute
       text: String,
       tags: Array,
       category: String,
+      category_key: String,
+      article_reference: String,
+      cluster: String,
       page_no: Integer,
+      open_contracting_id: String,
+      annotation_id: Integer,
       ranges: [{  
          start: String,
          startOffset: Integer,
