@@ -77,14 +77,18 @@ HTTP Status Code 200
 {
    total: 2,
    result: [
-      {
+   {
       contract_id: 999,
+      open_contracting_id: "ocds-591adf-9547768832",
       id: "4418",
+      annotation_id: 16118,
       quote: null,
       text: "Peru",
-      tags: [ ],
       category: "Country",
+      category_key: "year-of-contract-signature",
+      article_reference: "",
       page_no: 1,
+      cluster: "General",
       shapes: [
          {
             type: "rect",
@@ -93,32 +97,34 @@ HTTP Status Code 200
                   width: 0.054285714285714,
                   y: 0.16057007125891,
                   height: 0.030106888361045
-                     }
+           }
          }
-            ]
-      },
-       {
-      contract_id: 999,
-      id: "4420",
-      quote: null,
-      text: "2013",
-      tags: [ ],
-      category: "Year of contract signature",
-      page_no: 1,
-      shapes: [
-         {
-            type: "rect",
-            geometry: {
-                  x: 0.59428571428571,
-                  width: 0.054285714285714,
-                  y: 0.16057007125891,
-                  height: 0.030106888361045
-                     }
-         }
-            ]
-      }
-
       ]
+   },
+   {
+      contract_id: 999,
+      open_contracting_id: "ocds-591adf-9547768832",
+      id: "810",
+      annotation_id: 16116,
+      quote: null,
+      text: "Peru",
+      category: "Country",
+      category_key: "country",
+      article_reference: "",
+      page_no: 1,
+      cluster: "General",
+      shapes: [
+        {
+          type: "rect",
+          geometry: {
+            x: 0.59428571428571,
+            width: 0.054285714285714,
+            y: 0.16057007125891,
+            height: 0.030106888361045
+          }
+        }
+      ]
+   }]
 }
 
 ```
