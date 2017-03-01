@@ -38,7 +38,7 @@ It searches query term in the all the contracts metadata, annotation and text an
 		country_code: String,
 		language: String,
 		category: Array,
-		is_ocr_reviewed: Boolean (true or false),
+		is_ocr_reviewed: Boolean,
 		group: Array,
 		text: String,
 		annotations: Array,
