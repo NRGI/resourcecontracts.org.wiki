@@ -35,7 +35,7 @@ It gives all the contracts in the system with the basic metadata. The purpose is
          language:String,
          resource:Array,
          category: Array (RC or OLC),
-         is_ocr_reviewed:Boolean (True or False)
+         is_ocr_reviewed:Boolean
       }
    ]
 }
