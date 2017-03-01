@@ -79,13 +79,13 @@ or
   retrieved_at: String,
   created_at: String,
   note: String,
-  is_associated_document: Boolean (true or false),
+  is_associated_document: Boolean,
   deal_number: String,
   matrix_page: String,
-  is_ocr_reviewed: Boolean (true or false),
-  is_pages_missing: Boolean (true or false),
-  is_annexes_missing: Boolean (true or false),
-  is_contract_signed: Boolean (true or false),
+  is_ocr_reviewed: Boolean,
+  is_pages_missing: Boolean,
+  is_annexes_missing: Boolean,
+  is_contract_signed: Boolean,
   file: [
     {
       url: String,
