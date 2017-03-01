@@ -56,7 +56,7 @@ or
           }
         }
       },
-      is_operator: Boolean (true or false),
+      is_operator: Boolean,
       share: String
     }
   ],
