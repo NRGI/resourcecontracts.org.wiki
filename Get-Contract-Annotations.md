@@ -2,7 +2,7 @@ It gives all the annotations for the given contract, there is a page filter opti
 
 **Resource URI**
 
-`contract/{id}/annotations?page={page_no}`
+`/contract/{id}/annotations?page={page_no}`
 
 **Resource Properties**
 
