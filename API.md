@@ -10,7 +10,7 @@ API Endpoint: http://api.resourcecontracts.org/
 
 [[Get Contract Metadata | Contract Metadata API]] `/contract/{id}/metadata`
 
-[[Get Contract Annotations | Get Contract Annotations]] `contract/{id}/annotations?page={page_no}`
+[[Get Contract Annotations | Get Contract Annotations]] `/contract/{id}/annotations?page={page_no}`
 
 [[Get Contract Text | Get Contract Text]] `/contract/{id}/text?page={page_no}`
 
