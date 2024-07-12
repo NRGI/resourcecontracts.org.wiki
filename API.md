@@ -43,6 +43,9 @@ API Endpoint: https://api.resourcecontracts.org/
 **Grouped Full Text Search with Query Params**  
 `/contracts/group?q={query}&annotated={annotated}&recent={recent}&country_code={country_code}&year={year}&from={from}&per_page={per_page}&resource={resource}&corporate_group={corporate_group}&company_name={company_name}&contract_type={contract_type}&document_type={document_type}&language={language}&annotation_category={annotation_category}&sortby={sortby}&order={order}&group={group}&all={all}&download={download}&and={and}`
 
+Example:
+`https://api.resourcecontracts.org/contracts/group?group=metadata|text|annotations&q=&sort_by=contract_name&country_code=ao`
+
 **Get Annotation by ID**  
 `/annotation/{id}`
 
